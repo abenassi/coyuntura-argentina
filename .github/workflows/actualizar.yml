@@ -1,0 +1,64 @@
+name: Actualizar y publicar el tablero
+
+on:
+  schedule:
+    - cron: "0 22 * * *"   # todos los días a las 19 h de Argentina
+  workflow_dispatch:        # y cuando quieras, con el botón "Run workflow"
+  push:
+    branches: [main]
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Traer datos de Argentina Data MCP
+        if: github.event_name != 'push'
+        env:
+          ARGENTINA_DATA_API_KEY: ${{ secrets.ARGENTINA_DATA_API_KEY }}
+        run: |
+          if [ -z "$ARGENTINA_DATA_API_KEY" ]; then
+            echo "::warning::Falta el secreto ARGENTINA_DATA_API_KEY: se publica con los datos guardados en data/snapshot.json"
+          else
+            python scripts/fetch_data.py
+          fi
+
+      - name: Guardar los datos nuevos en el repo
+        if: github.event_name != 'push'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/snapshot.json
+          git diff --cached --quiet || git commit -m "Datos del $(date -u +%Y-%m-%d)"
+          git push || echo "No se pudo guardar el snapshot (se publica igual)"
+
+      - name: Armar la página
+        run: python scripts/build.py
+
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4
