@@ -70,6 +70,8 @@ class MCPClient:
             "Accept": "application/json, text/event-stream",
             "Authorization": f"Bearer {self.api_key}",
             "MCP-Protocol-Version": "2025-06-18",
+            # Cloudflare rechaza el user agent por defecto de urllib (error 1010).
+            "User-Agent": "tablero-coyuntura/1.0 (+https://github.com/abenassi/coyuntura-argentina)",
         }
         if self.session_id:
             headers["Mcp-Session-Id"] = self.session_id
