@@ -31,7 +31,11 @@ jobs:
         env:
           ARGENTINA_DATA_API_KEY: ${{ secrets.ARGENTINA_DATA_API_KEY }}
         run: |
-          if [ -z "$ARGENTINA_DATA_API_KEY" ]; then
+          if [ -z "$ARGENTINA_DATA_API_KEY" ] && [ "$GITHUB_REPOSITORY" = "abenassi/coyuntura-argentina" ]; then
+            # En el repo original, sin key el tablero se congelaría sin un solo rojo: que falle.
+            echo "::error::Falta el secreto ARGENTINA_DATA_API_KEY"
+            exit 1
+          elif [ -z "$ARGENTINA_DATA_API_KEY" ]; then
             echo "::warning::Falta el secreto ARGENTINA_DATA_API_KEY: se publica con los datos guardados en data/snapshot.json"
           else
             python scripts/fetch_data.py
@@ -44,7 +48,7 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add data/snapshot.json
           git diff --cached --quiet || git commit -m "Datos del $(date -u +%Y-%m-%d)"
-          git push || echo "No se pudo guardar el snapshot (se publica igual)"
+          git push || echo "::warning::No se pudo guardar el snapshot en el repo (se publica igual)"
 
       - name: Armar la página
         run: python scripts/build.py
