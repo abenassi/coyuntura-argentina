@@ -915,9 +915,9 @@ def build() -> Path:
 {seccion_reservas_empleo(snap)}
 <footer><div class="wrap">
 <h2>Hacé tu propio tablero</h2>
-<p>Todo el código es abierto. Para tener tu versión, con tus propios indicadores:</p>
+<p>Todo el código es abierto. Para tener tu versión, con tus propios indicadores (el <a href="{REPO_URL}#readme">README</a> lo explica paso a paso, también para pedírselo a Claude):</p>
 <ol>
-<li>Conseguí tu key gratis en <a href="https://argentinadata.mymcps.dev">argentinadata.mymcps.dev</a> (el plan gratis alcanza: el tablero usa 7 consultas por día).</li>
+<li>Sacá tu key en <a href="https://argentinadata.mymcps.dev">argentinadata.mymcps.dev</a>. El tablero usa 7 consultas por día; el termómetro necesita el plan Pro, y con el plan gratis anda todo lo demás.</li>
 <li>Hacé un fork de <a href="{REPO_URL}">{esc(REPO_URL.replace("https://", ""))}</a>.</li>
 <li>En tu fork, cargá la key como secreto <code>ARGENTINA_DATA_API_KEY</code> (Settings → Secrets and variables → Actions).</li>
 <li>Activá GitHub Pages con «GitHub Actions» como origen (Settings → Pages). Listo: se actualiza solo todos los días.</li>
