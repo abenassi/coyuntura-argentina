@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-11T23:36:45Z",
+ "generado": "2026-12-12T00:23:39Z",
  "origen": "Argentina Data MCP (https://argentinadata.mymcps.dev/mcp)",
  "calls": {
   "coyuntura": {
@@ -309,6 +309,125 @@
    "tipo": "blue",
    "datos": [
     {
+     "fecha": "2023-06-01",
+     "compra": 489,
+     "venta": 494,
+     "n_observaciones": 20,
+     "periodo_hasta": "2023-06-30"
+    },
+    {
+     "fecha": "2023-07-01",
+     "compra": 545,
+     "venta": 550,
+     "n_observaciones": 21,
+     "periodo_hasta": "2023-07-31"
+    },
+    {
+     "fecha": "2023-08-01",
+     "compra": 725,
+     "venta": 735,
+     "n_observaciones": 21,
+     "periodo_hasta": "2023-08-31"
+    },
+    {
+     "fecha": "2023-09-01",
+     "compra": 790,
+     "venta": 800,
+     "n_observaciones": 21,
+     "periodo_hasta": "2023-09-30"
+    },
+    {
+     "fecha": "2023-10-01",
+     "compra": 870,
+     "venta": 920,
+     "n_observaciones": 19,
+     "periodo_hasta": "2023-10-31"
+    },
+    {
+     "fecha": "2023-11-01",
+     "compra": 855,
+     "venta": 905,
+     "n_observaciones": 20,
+     "periodo_hasta": "2023-11-30"
+    },
+    {
+     "fecha": "2023-12-01",
+     "compra": 975,
+     "venta": 1025,
+     "n_observaciones": 19,
+     "periodo_hasta": "2023-12-31"
+    },
+    {
+     "fecha": "2024-01-01",
+     "compra": 1145,
+     "venta": 1195,
+     "n_observaciones": 22,
+     "periodo_hasta": "2024-01-31"
+    },
+    {
+     "fecha": "2024-02-01",
+     "compra": 1000,
+     "venta": 1030,
+     "n_observaciones": 19,
+     "periodo_hasta": "2024-02-29"
+    },
+    {
+     "fecha": "2024-03-01",
+     "compra": 980,
+     "venta": 1010,
+     "n_observaciones": 19,
+     "periodo_hasta": "2024-03-31"
+    },
+    {
+     "fecha": "2024-04-01",
+     "compra": 1010,
+     "venta": 1040,
+     "n_observaciones": 20,
+     "periodo_hasta": "2024-04-30"
+    },
+    {
+     "fecha": "2024-05-01",
+     "compra": 1195,
+     "venta": 1225,
+     "n_observaciones": 22,
+     "periodo_hasta": "2024-05-31"
+    },
+    {
+     "fecha": "2024-06-01",
+     "compra": 1335,
+     "venta": 1365,
+     "n_observaciones": 17,
+     "periodo_hasta": "2024-06-30"
+    },
+    {
+     "fecha": "2024-07-01",
+     "compra": 1340,
+     "venta": 1370,
+     "n_observaciones": 22,
+     "periodo_hasta": "2024-07-31"
+    },
+    {
+     "fecha": "2024-08-01",
+     "compra": 1275,
+     "venta": 1305,
+     "n_observaciones": 22,
+     "periodo_hasta": "2024-08-31"
+    },
+    {
+     "fecha": "2024-09-01",
+     "compra": 1205,
+     "venta": 1235,
+     "n_observaciones": 21,
+     "periodo_hasta": "2024-09-30"
+    },
+    {
+     "fecha": "2024-10-01",
+     "compra": 1150,
+     "venta": 1180,
+     "n_observaciones": 22,
+     "periodo_hasta": "2024-10-31"
+    },
+    {
      "fecha": "2024-11-01",
      "compra": 1085,
      "venta": 1115,
@@ -492,18 +611,22 @@
      "periodo_incompleto": true
     }
    ],
-   "registros": 26,
+   "registros": 43,
    "frecuencia": "mensual",
    "funcion_colapso": "last",
-   "observaciones_totales": 469,
+   "observaciones_totales": 816,
    "nota_colapso": "Cada punto es el colapso 'last' de los días del período y va rotulado con el PRIMER día del período (fecha=2026-02-01 significa \"febrero 2026\" completo, no el valor del 1 de febrero); el último día nominal del período está en periodo_hasta. n_observaciones es la cantidad de días con fila en la serie que entraron al bucket (suman observaciones_totales; cuenta días, no valores por columna: mep y ccl traen compra nula todos los días, así que un bucket puede devolver compra=null con n_observaciones alto) y periodo_incompleto marca los buckets cuyo período no está cubierto entero por el rango consultado: no son comparables con los completos. Los huecos DENTRO de un período no se marcan ahí — se leen en n_observaciones y en cobertura.",
    "cobertura": {
-    "desde": "2024-11-01",
+    "desde": "2023-06-01",
     "hasta": "2026-12-11",
-    "dias_habiles_del_rango": 514,
-    "dias_devueltos": 467,
-    "dias_habiles_faltantes_total": 47,
+    "dias_habiles_del_rango": 865,
+    "dias_devueltos": 814,
+    "dias_habiles_faltantes_total": 51,
     "dias_habiles_faltantes": [
+     "2023-08-08",
+     "2023-10-04",
+     "2023-11-06",
+     "2024-03-28",
      "2024-11-07",
      "2024-11-14",
      "2024-11-25",
@@ -552,9 +675,89 @@
      "2026-04-01",
      "2026-10-14"
     ],
-    "cobertura_pct": 90.86,
+    "cobertura_pct": 94.1,
     "dias_no_habiles_con_dato": 2,
     "dias_sin_mercado": [
+     {
+      "fecha": "2023-06-19",
+      "motivo": "Feriado Puente Turístico"
+     },
+     {
+      "fecha": "2023-06-20",
+      "motivo": "Paso a la Inmortalidad del General Manuel Belgrano"
+     },
+     {
+      "fecha": "2023-08-21",
+      "motivo": "Paso a la Inmortalidad del Gral. José de San Martín (17/8)"
+     },
+     {
+      "fecha": "2023-10-13",
+      "motivo": "Feriado Puente Turístico"
+     },
+     {
+      "fecha": "2023-10-16",
+      "motivo": "Día del Respeto a la Diversidad Cultural (12/10)"
+     },
+     {
+      "fecha": "2023-11-20",
+      "motivo": "Día de la Soberanía Nacional"
+     },
+     {
+      "fecha": "2023-12-08",
+      "motivo": "Día de la Inmaculada Concepción de María"
+     },
+     {
+      "fecha": "2023-12-25",
+      "motivo": "Navidad"
+     },
+     {
+      "fecha": "2024-01-01",
+      "motivo": "Año nuevo"
+     },
+     {
+      "fecha": "2024-02-12",
+      "motivo": "Carnaval"
+     },
+     {
+      "fecha": "2024-02-13",
+      "motivo": "Carnaval"
+     },
+     {
+      "fecha": "2024-03-29",
+      "motivo": "Viernes Santo"
+     },
+     {
+      "fecha": "2024-04-01",
+      "motivo": "Feriado puente turístico"
+     },
+     {
+      "fecha": "2024-04-02",
+      "motivo": "Día del Veterano y de los Caídos en la Guerra de Malvinas"
+     },
+     {
+      "fecha": "2024-05-01",
+      "motivo": "Día del Trabajador"
+     },
+     {
+      "fecha": "2024-06-17",
+      "motivo": "Paso a la Inmortalidad del General Martín Güemes"
+     },
+     {
+      "fecha": "2024-06-20",
+      "motivo": "Paso a la Inmortalidad del General Manuel Belgrano"
+     },
+     {
+      "fecha": "2024-06-21",
+      "motivo": "Feriado puente turístico"
+     },
+     {
+      "fecha": "2024-07-09",
+      "motivo": "Día de la Independencia"
+     },
+     {
+      "fecha": "2024-10-11",
+      "motivo": "Feriado puente turístico"
+     },
      {
       "fecha": "2024-11-18",
       "motivo": "Día de la Soberanía Nacional"
@@ -704,7 +907,7 @@
       "motivo": "Día de la Inmaculada Concepción de María"
      }
     ],
-    "nota": "Esta serie cotiza lunes a viernes. Faltan 47 de los 514 días hábiles (lun-vie) de la ventana 2024-11-01 a 2026-12-11: cualquier promedio, volatilidad o conteo de días calculado sobre esta serie NO cubre esos días. Hubo 37 días hábiles sin mercado en la ventana (feriados, Día del Bancario o feriado bancario, en dias_sin_mercado): no tienen cotización propia, no se devuelven en 'datos' y no cuentan como días hábiles en cobertura_pct."
+    "nota": "Esta serie cotiza lunes a viernes. Faltan 51 de los 865 días hábiles (lun-vie) de la ventana 2023-06-01 a 2026-12-11: cualquier promedio, volatilidad o conteo de días calculado sobre esta serie NO cubre esos días. Hubo 57 días hábiles sin mercado en la ventana (feriados, Día del Bancario o feriado bancario, en dias_sin_mercado): no tienen cotización propia, no se devuelven en 'datos' y no cuentan como días hábiles en cobertura_pct."
    },
    "warnings": [
     "La fila del 2025-08-30 (sábado) no corresponde al calendario de esta serie (solo cotiza lunes a viernes). Tratala como anomalía, no como rueda de fin de semana.",
@@ -717,6 +920,125 @@
   "oficial": {
    "tipo": "oficial",
    "datos": [
+    {
+     "fecha": "2023-06-01",
+     "compra": 260.16,
+     "venta": 270.16,
+     "n_observaciones": 20,
+     "periodo_hasta": "2023-06-30"
+    },
+    {
+     "fecha": "2023-07-01",
+     "compra": 277.92,
+     "venta": 287.92,
+     "n_observaciones": 21,
+     "periodo_hasta": "2023-07-31"
+    },
+    {
+     "fecha": "2023-08-01",
+     "compra": 356.63,
+     "venta": 366.63,
+     "n_observaciones": 22,
+     "periodo_hasta": "2023-08-31"
+    },
+    {
+     "fecha": "2023-09-01",
+     "compra": 347,
+     "venta": 367,
+     "n_observaciones": 21,
+     "periodo_hasta": "2023-09-30"
+    },
+    {
+     "fecha": "2023-10-01",
+     "compra": 347.94,
+     "venta": 367.94,
+     "n_observaciones": 20,
+     "periodo_hasta": "2023-10-31"
+    },
+    {
+     "fecha": "2023-11-01",
+     "compra": 358.37,
+     "venta": 378.37,
+     "n_observaciones": 20,
+     "periodo_hasta": "2023-11-30"
+    },
+    {
+     "fecha": "2023-12-01",
+     "compra": 790.44,
+     "venta": 847.11,
+     "n_observaciones": 19,
+     "periodo_hasta": "2023-12-31"
+    },
+    {
+     "fecha": "2024-01-01",
+     "compra": 816.08,
+     "venta": 875.65,
+     "n_observaciones": 22,
+     "periodo_hasta": "2024-01-31"
+    },
+    {
+     "fecha": "2024-02-01",
+     "compra": 828.21,
+     "venta": 888.7,
+     "n_observaciones": 19,
+     "periodo_hasta": "2024-02-29"
+    },
+    {
+     "fecha": "2024-03-01",
+     "compra": 843.36,
+     "venta": 901.63,
+     "n_observaciones": 19,
+     "periodo_hasta": "2024-03-31"
+    },
+    {
+     "fecha": "2024-04-01",
+     "compra": 862.77,
+     "venta": 920.57,
+     "n_observaciones": 20,
+     "periodo_hasta": "2024-04-30"
+    },
+    {
+     "fecha": "2024-05-01",
+     "compra": 876.94,
+     "venta": 934.94,
+     "n_observaciones": 22,
+     "periodo_hasta": "2024-05-31"
+    },
+    {
+     "fecha": "2024-06-01",
+     "compra": 892.57,
+     "venta": 950.78,
+     "n_observaciones": 17,
+     "periodo_hasta": "2024-06-30"
+    },
+    {
+     "fecha": "2024-07-01",
+     "compra": 913,
+     "venta": 971.53,
+     "n_observaciones": 22,
+     "periodo_hasta": "2024-07-31"
+    },
+    {
+     "fecha": "2024-08-01",
+     "compra": 932.28,
+     "venta": 991.42,
+     "n_observaciones": 22,
+     "periodo_hasta": "2024-08-31"
+    },
+    {
+     "fecha": "2024-09-01",
+     "compra": 946.46,
+     "venta": 1004.94,
+     "n_observaciones": 21,
+     "periodo_hasta": "2024-09-30"
+    },
+    {
+     "fecha": "2024-10-01",
+     "compra": 962.82,
+     "venta": 1020.75,
+     "n_observaciones": 22,
+     "periodo_hasta": "2024-10-31"
+    },
     {
      "fecha": "2024-11-01",
      "compra": 981.65,
@@ -901,24 +1223,112 @@
      "periodo_incompleto": true
     }
    ],
-   "registros": 26,
+   "registros": 43,
    "frecuencia": "mensual",
    "funcion_colapso": "last",
-   "observaciones_totales": 506,
+   "observaciones_totales": 855,
    "nota_colapso": "Cada punto es el colapso 'last' de los días del período y va rotulado con el PRIMER día del período (fecha=2026-02-01 significa \"febrero 2026\" completo, no el valor del 1 de febrero); el último día nominal del período está en periodo_hasta. n_observaciones es la cantidad de días con fila en la serie que entraron al bucket (suman observaciones_totales; cuenta días, no valores por columna: mep y ccl traen compra nula todos los días, así que un bucket puede devolver compra=null con n_observaciones alto) y periodo_incompleto marca los buckets cuyo período no está cubierto entero por el rango consultado: no son comparables con los completos. Los huecos DENTRO de un período no se marcan ahí — se leen en n_observaciones y en cobertura.",
    "cobertura": {
-    "desde": "2024-11-01",
+    "desde": "2023-06-01",
     "hasta": "2026-12-11",
-    "dias_habiles_del_rango": 505,
-    "dias_devueltos": 503,
+    "dias_habiles_del_rango": 854,
+    "dias_devueltos": 852,
     "dias_habiles_faltantes_total": 2,
     "dias_habiles_faltantes": [
      "2024-11-28",
      "2024-12-12"
     ],
-    "cobertura_pct": 99.6,
+    "cobertura_pct": 99.77,
     "dias_no_habiles_con_dato": 3,
     "dias_sin_mercado": [
+     {
+      "fecha": "2023-06-19",
+      "motivo": "Feriado Puente Turístico"
+     },
+     {
+      "fecha": "2023-06-20",
+      "motivo": "Paso a la Inmortalidad del General Manuel Belgrano"
+     },
+     {
+      "fecha": "2023-08-21",
+      "motivo": "Paso a la Inmortalidad del Gral. José de San Martín (17/8)"
+     },
+     {
+      "fecha": "2023-10-13",
+      "motivo": "Feriado Puente Turístico"
+     },
+     {
+      "fecha": "2023-10-16",
+      "motivo": "Día del Respeto a la Diversidad Cultural (12/10)"
+     },
+     {
+      "fecha": "2023-11-06",
+      "motivo": "Día del Bancario (bancos cerrados)"
+     },
+     {
+      "fecha": "2023-11-20",
+      "motivo": "Día de la Soberanía Nacional"
+     },
+     {
+      "fecha": "2023-12-08",
+      "motivo": "Día de la Inmaculada Concepción de María"
+     },
+     {
+      "fecha": "2023-12-25",
+      "motivo": "Navidad"
+     },
+     {
+      "fecha": "2024-01-01",
+      "motivo": "Año nuevo"
+     },
+     {
+      "fecha": "2024-02-12",
+      "motivo": "Carnaval"
+     },
+     {
+      "fecha": "2024-02-13",
+      "motivo": "Carnaval"
+     },
+     {
+      "fecha": "2024-03-28",
+      "motivo": "Jueves Santo (día no laborable)"
+     },
+     {
+      "fecha": "2024-03-29",
+      "motivo": "Viernes Santo"
+     },
+     {
+      "fecha": "2024-04-01",
+      "motivo": "Feriado puente turístico"
+     },
+     {
+      "fecha": "2024-04-02",
+      "motivo": "Día del Veterano y de los Caídos en la Guerra de Malvinas"
+     },
+     {
+      "fecha": "2024-05-01",
+      "motivo": "Día del Trabajador"
+     },
+     {
+      "fecha": "2024-06-17",
+      "motivo": "Paso a la Inmortalidad del General Martín Güemes"
+     },
+     {
+      "fecha": "2024-06-20",
+      "motivo": "Paso a la Inmortalidad del General Manuel Belgrano"
+     },
+     {
+      "fecha": "2024-06-21",
+      "motivo": "Feriado puente turístico"
+     },
+     {
+      "fecha": "2024-07-09",
+      "motivo": "Día de la Independencia"
+     },
+     {
+      "fecha": "2024-10-11",
+      "motivo": "Feriado puente turístico"
+     },
      {
       "fecha": "2024-11-06",
       "motivo": "Día del Bancario (bancos cerrados)"
@@ -1104,12 +1514,885 @@
       "motivo": "Día de la Inmaculada Concepción de María"
      }
     ],
-    "nota": "Esta serie cotiza lunes a viernes. Faltan 2 de los 505 días hábiles (lun-vie) de la ventana 2024-11-01 a 2026-12-11: cualquier promedio, volatilidad o conteo de días calculado sobre esta serie NO cubre esos días. Hubo 46 días hábiles sin mercado en la ventana (feriados, Día del Bancario o feriado bancario, en dias_sin_mercado): no tienen cotización propia, no se devuelven en 'datos' y no cuentan como días hábiles en cobertura_pct."
+    "nota": "Esta serie cotiza lunes a viernes. Faltan 2 de los 854 días hábiles (lun-vie) de la ventana 2023-06-01 a 2026-12-11: cualquier promedio, volatilidad o conteo de días calculado sobre esta serie NO cubre esos días. Hubo 68 días hábiles sin mercado en la ventana (feriados, Día del Bancario o feriado bancario, en dias_sin_mercado): no tienen cotización propia, no se devuelven en 'datos' y no cuentan como días hábiles en cobertura_pct."
    },
    "warnings": [
     "La fila del 2025-10-26 (domingo) tiene compra y venta idénticas a las del 2025-10-24. Esta serie no cotiza fines de semana: el valor parece copiado del día hábil anterior, no una rueda real.",
     "La fila del 2026-01-31 (sábado) tiene compra y venta idénticas a las del 2026-01-30. Esta serie no cotiza fines de semana: el valor parece copiado del día hábil anterior, no una rueda real.",
     "La fila del 2026-07-11 (sábado) no corresponde al calendario de esta serie (solo cotiza lunes a viernes). Tratala como anomalía, no como rueda de fin de semana."
+   ],
+   "fuente": "Ámbito Financiero",
+   "fuente_url": "https://mercados.ambito.com",
+   "freshness": "current"
+  },
+  "mep": {
+   "tipo": "mep",
+   "datos": [
+    {
+     "fecha": "2023-06-01",
+     "compra": null,
+     "venta": 484.69,
+     "n_observaciones": 20,
+     "periodo_hasta": "2023-06-30"
+    },
+    {
+     "fecha": "2023-07-01",
+     "compra": null,
+     "venta": 509.1,
+     "n_observaciones": 21,
+     "periodo_hasta": "2023-07-31"
+    },
+    {
+     "fecha": "2023-08-01",
+     "compra": null,
+     "venta": 670.83,
+     "n_observaciones": 22,
+     "periodo_hasta": "2023-08-31"
+    },
+    {
+     "fecha": "2023-09-01",
+     "compra": null,
+     "venta": 701.01,
+     "n_observaciones": 21,
+     "periodo_hasta": "2023-09-30"
+    },
+    {
+     "fecha": "2023-10-01",
+     "compra": null,
+     "venta": 852.85,
+     "n_observaciones": 20,
+     "periodo_hasta": "2023-10-31"
+    },
+    {
+     "fecha": "2023-11-01",
+     "compra": null,
+     "venta": 858.82,
+     "n_observaciones": 21,
+     "periodo_hasta": "2023-11-30"
+    },
+    {
+     "fecha": "2023-12-01",
+     "compra": null,
+     "venta": 995,
+     "n_observaciones": 19,
+     "periodo_hasta": "2023-12-31"
+    },
+    {
+     "fecha": "2024-01-01",
+     "compra": null,
+     "venta": 1175.67,
+     "n_observaciones": 22,
+     "periodo_hasta": "2024-01-31"
+    },
+    {
+     "fecha": "2024-02-01",
+     "compra": null,
+     "venta": 1032.24,
+     "n_observaciones": 19,
+     "periodo_hasta": "2024-02-29"
+    },
+    {
+     "fecha": "2024-03-01",
+     "compra": null,
+     "venta": 1016.09,
+     "n_observaciones": 19,
+     "periodo_hasta": "2024-03-31"
+    },
+    {
+     "fecha": "2024-04-01",
+     "compra": null,
+     "venta": 1040.89,
+     "n_observaciones": 20,
+     "periodo_hasta": "2024-04-30"
+    },
+    {
+     "fecha": "2024-05-01",
+     "compra": null,
+     "venta": 1215.93,
+     "n_observaciones": 22,
+     "periodo_hasta": "2024-05-31"
+    },
+    {
+     "fecha": "2024-06-01",
+     "compra": null,
+     "venta": 1347.96,
+     "n_observaciones": 17,
+     "periodo_hasta": "2024-06-30"
+    },
+    {
+     "fecha": "2024-07-01",
+     "compra": null,
+     "venta": 1293.33,
+     "n_observaciones": 22,
+     "periodo_hasta": "2024-07-31"
+    },
+    {
+     "fecha": "2024-08-01",
+     "compra": null,
+     "venta": 1279.96,
+     "n_observaciones": 22,
+     "periodo_hasta": "2024-08-31"
+    },
+    {
+     "fecha": "2024-09-01",
+     "compra": null,
+     "venta": 1215.03,
+     "n_observaciones": 21,
+     "periodo_hasta": "2024-09-30"
+    },
+    {
+     "fecha": "2024-10-01",
+     "compra": null,
+     "venta": 1131.46,
+     "n_observaciones": 22,
+     "periodo_hasta": "2024-10-31"
+    },
+    {
+     "fecha": "2024-11-01",
+     "compra": null,
+     "venta": 1075.76,
+     "n_observaciones": 20,
+     "periodo_hasta": "2024-11-30"
+    },
+    {
+     "fecha": "2024-12-01",
+     "compra": null,
+     "venta": 1170.41,
+     "n_observaciones": 21,
+     "periodo_hasta": "2024-12-31"
+    },
+    {
+     "fecha": "2025-01-01",
+     "compra": null,
+     "venta": 1164.79,
+     "n_observaciones": 22,
+     "periodo_hasta": "2025-01-31"
+    },
+    {
+     "fecha": "2025-02-01",
+     "compra": null,
+     "venta": 1228.48,
+     "n_observaciones": 20,
+     "periodo_hasta": "2025-02-28"
+    },
+    {
+     "fecha": "2025-03-01",
+     "compra": null,
+     "venta": 1313.97,
+     "n_observaciones": 18,
+     "periodo_hasta": "2025-03-31"
+    },
+    {
+     "fecha": "2025-04-01",
+     "compra": null,
+     "venta": 1183.37,
+     "n_observaciones": 19,
+     "periodo_hasta": "2025-04-30"
+    },
+    {
+     "fecha": "2025-05-01",
+     "compra": null,
+     "venta": 1191.72,
+     "n_observaciones": 20,
+     "periodo_hasta": "2025-05-31"
+    },
+    {
+     "fecha": "2025-06-01",
+     "compra": null,
+     "venta": 1211.1,
+     "n_observaciones": 19,
+     "periodo_hasta": "2025-06-30"
+    },
+    {
+     "fecha": "2025-07-01",
+     "compra": null,
+     "venta": 1359.76,
+     "n_observaciones": 22,
+     "periodo_hasta": "2025-07-31"
+    },
+    {
+     "fecha": "2025-08-01",
+     "compra": null,
+     "venta": 1357.34,
+     "n_observaciones": 20,
+     "periodo_hasta": "2025-08-31"
+    },
+    {
+     "fecha": "2025-09-01",
+     "compra": null,
+     "venta": 1494.02,
+     "n_observaciones": 22,
+     "periodo_hasta": "2025-09-30"
+    },
+    {
+     "fecha": "2025-10-01",
+     "compra": null,
+     "venta": 1477.46,
+     "n_observaciones": 22,
+     "periodo_hasta": "2025-10-31"
+    },
+    {
+     "fecha": "2025-11-01",
+     "compra": null,
+     "venta": 1476.42,
+     "n_observaciones": 18,
+     "periodo_hasta": "2025-11-30"
+    },
+    {
+     "fecha": "2025-12-01",
+     "compra": null,
+     "venta": 1480.74,
+     "n_observaciones": 21,
+     "periodo_hasta": "2025-12-31"
+    },
+    {
+     "fecha": "2026-01-01",
+     "compra": null,
+     "venta": 1460.32,
+     "n_observaciones": 21,
+     "periodo_hasta": "2026-01-31"
+    },
+    {
+     "fecha": "2026-02-01",
+     "compra": null,
+     "venta": 1419.54,
+     "n_observaciones": 18,
+     "periodo_hasta": "2026-02-28"
+    },
+    {
+     "fecha": "2026-03-01",
+     "compra": null,
+     "venta": 1422.84,
+     "n_observaciones": 20,
+     "periodo_hasta": "2026-03-31"
+    },
+    {
+     "fecha": "2026-04-01",
+     "compra": null,
+     "venta": 1442.43,
+     "n_observaciones": 20,
+     "periodo_hasta": "2026-04-30"
+    },
+    {
+     "fecha": "2026-05-01",
+     "compra": null,
+     "venta": 1434.42,
+     "n_observaciones": 19,
+     "periodo_hasta": "2026-05-31"
+    },
+    {
+     "fecha": "2026-06-01",
+     "compra": null,
+     "venta": 1521.37,
+     "n_observaciones": 21,
+     "periodo_hasta": "2026-06-30"
+    },
+    {
+     "fecha": "2026-07-01",
+     "compra": null,
+     "venta": 1517.67,
+     "n_observaciones": 21,
+     "periodo_hasta": "2026-07-31"
+    },
+    {
+     "fecha": "2026-08-01",
+     "compra": null,
+     "venta": 1535.52,
+     "n_observaciones": 20,
+     "periodo_hasta": "2026-08-31"
+    },
+    {
+     "fecha": "2026-09-01",
+     "compra": null,
+     "venta": 1542.56,
+     "n_observaciones": 22,
+     "periodo_hasta": "2026-09-30"
+    },
+    {
+     "fecha": "2026-10-01",
+     "compra": null,
+     "venta": 1573.62,
+     "n_observaciones": 21,
+     "periodo_hasta": "2026-10-31"
+    },
+    {
+     "fecha": "2026-11-01",
+     "compra": null,
+     "venta": 1656.65,
+     "n_observaciones": 18,
+     "periodo_hasta": "2026-11-30"
+    },
+    {
+     "fecha": "2026-12-01",
+     "compra": null,
+     "venta": 1658.46,
+     "n_observaciones": 7,
+     "periodo_hasta": "2026-12-31",
+     "periodo_incompleto": true
+    }
+   ],
+   "registros": 43,
+   "frecuencia": "mensual",
+   "funcion_colapso": "last",
+   "observaciones_totales": 862,
+   "nota_colapso": "Cada punto es el colapso 'last' de los días del período y va rotulado con el PRIMER día del período (fecha=2026-02-01 significa \"febrero 2026\" completo, no el valor del 1 de febrero); el último día nominal del período está en periodo_hasta. n_observaciones es la cantidad de días con fila en la serie que entraron al bucket (suman observaciones_totales; cuenta días, no valores por columna: mep y ccl traen compra nula todos los días, así que un bucket puede devolver compra=null con n_observaciones alto) y periodo_incompleto marca los buckets cuyo período no está cubierto entero por el rango consultado: no son comparables con los completos. Los huecos DENTRO de un período no se marcan ahí — se leen en n_observaciones y en cobertura.",
+   "cobertura": {
+    "desde": "2023-06-01",
+    "hasta": "2026-12-11",
+    "dias_habiles_del_rango": 862,
+    "dias_devueltos": 862,
+    "dias_habiles_faltantes_total": 0,
+    "dias_habiles_faltantes": [],
+    "cobertura_pct": 100,
+    "dias_sin_mercado": [
+     {
+      "fecha": "2023-06-19",
+      "motivo": "Feriado Puente Turístico"
+     },
+     {
+      "fecha": "2023-06-20",
+      "motivo": "Paso a la Inmortalidad del General Manuel Belgrano"
+     },
+     {
+      "fecha": "2023-08-21",
+      "motivo": "Paso a la Inmortalidad del Gral. José de San Martín (17/8)"
+     },
+     {
+      "fecha": "2023-10-13",
+      "motivo": "Feriado Puente Turístico"
+     },
+     {
+      "fecha": "2023-10-16",
+      "motivo": "Día del Respeto a la Diversidad Cultural (12/10)"
+     },
+     {
+      "fecha": "2023-11-20",
+      "motivo": "Día de la Soberanía Nacional"
+     },
+     {
+      "fecha": "2023-12-08",
+      "motivo": "Día de la Inmaculada Concepción de María"
+     },
+     {
+      "fecha": "2023-12-25",
+      "motivo": "Navidad"
+     },
+     {
+      "fecha": "2024-01-01",
+      "motivo": "Año nuevo"
+     },
+     {
+      "fecha": "2024-02-12",
+      "motivo": "Carnaval"
+     },
+     {
+      "fecha": "2024-02-13",
+      "motivo": "Carnaval"
+     },
+     {
+      "fecha": "2024-03-28",
+      "motivo": "Jueves Santo (día no laborable)"
+     },
+     {
+      "fecha": "2024-03-29",
+      "motivo": "Viernes Santo"
+     },
+     {
+      "fecha": "2024-04-01",
+      "motivo": "Feriado puente turístico"
+     },
+     {
+      "fecha": "2024-04-02",
+      "motivo": "Día del Veterano y de los Caídos en la Guerra de Malvinas"
+     },
+     {
+      "fecha": "2024-05-01",
+      "motivo": "Día del Trabajador"
+     },
+     {
+      "fecha": "2024-06-17",
+      "motivo": "Paso a la Inmortalidad del General Martín Güemes"
+     },
+     {
+      "fecha": "2024-06-20",
+      "motivo": "Paso a la Inmortalidad del General Manuel Belgrano"
+     },
+     {
+      "fecha": "2024-06-21",
+      "motivo": "Feriado puente turístico"
+     },
+     {
+      "fecha": "2024-07-09",
+      "motivo": "Día de la Independencia"
+     },
+     {
+      "fecha": "2024-10-11",
+      "motivo": "Feriado puente turístico"
+     },
+     {
+      "fecha": "2024-11-18",
+      "motivo": "Día de la Soberanía Nacional"
+     },
+     {
+      "fecha": "2024-12-25",
+      "motivo": "Navidad"
+     },
+     {
+      "fecha": "2025-01-01",
+      "motivo": "Año nuevo"
+     },
+     {
+      "fecha": "2025-03-03",
+      "motivo": "Carnaval"
+     },
+     {
+      "fecha": "2025-03-04",
+      "motivo": "Carnaval"
+     },
+     {
+      "fecha": "2025-03-24",
+      "motivo": "Día Nacional de la Memoria por la Verdad y la Justicia"
+     },
+     {
+      "fecha": "2025-04-02",
+      "motivo": "Día del Veterano y de los Caídos en la Guerra de Malvinas"
+     },
+     {
+      "fecha": "2025-04-17",
+      "motivo": "Jueves Santo (día no laborable)"
+     },
+     {
+      "fecha": "2025-04-18",
+      "motivo": "Viernes Santo"
+     },
+     {
+      "fecha": "2025-05-01",
+      "motivo": "Día del Trabajador"
+     },
+     {
+      "fecha": "2025-05-02",
+      "motivo": "Puente turístico no laborable"
+     },
+     {
+      "fecha": "2025-06-16",
+      "motivo": "Paso a la Inmortalidad del General Martín Güemes"
+     },
+     {
+      "fecha": "2025-06-20",
+      "motivo": "Paso a la Inmortalidad del General Manuel Belgrano"
+     },
+     {
+      "fecha": "2025-07-09",
+      "motivo": "Día de la Independencia"
+     },
+     {
+      "fecha": "2025-08-15",
+      "motivo": "Puente turístico no laborable"
+     },
+     {
+      "fecha": "2025-10-10",
+      "motivo": "Puente turístico no laborable"
+     },
+     {
+      "fecha": "2025-11-21",
+      "motivo": "Puente turístico no laborable"
+     },
+     {
+      "fecha": "2025-11-24",
+      "motivo": "Día de la Soberanía Nacional"
+     },
+     {
+      "fecha": "2025-12-08",
+      "motivo": "Día de la Inmaculada Concepción de María"
+     },
+     {
+      "fecha": "2025-12-25",
+      "motivo": "Navidad"
+     },
+     {
+      "fecha": "2026-01-01",
+      "motivo": "Año nuevo"
+     },
+     {
+      "fecha": "2026-02-16",
+      "motivo": "Carnaval"
+     },
+     {
+      "fecha": "2026-02-17",
+      "motivo": "Carnaval"
+     },
+     {
+      "fecha": "2026-03-23",
+      "motivo": "Puente turístico no laborable"
+     },
+     {
+      "fecha": "2026-03-24",
+      "motivo": "Día Nacional de la Memoria por la Verdad y la Justicia"
+     },
+     {
+      "fecha": "2026-04-02",
+      "motivo": "Día del Veterano y de los Caídos en la Guerra de Malvinas"
+     },
+     {
+      "fecha": "2026-04-03",
+      "motivo": "Viernes Santo"
+     },
+     {
+      "fecha": "2026-05-01",
+      "motivo": "Día del Trabajador"
+     },
+     {
+      "fecha": "2026-05-25",
+      "motivo": "Día de la Revolución de Mayo"
+     },
+     {
+      "fecha": "2026-06-15",
+      "motivo": "Paso a la Inmortalidad del General Martín Güemes (17/6)"
+     },
+     {
+      "fecha": "2026-07-09",
+      "motivo": "Día de la Independencia"
+     },
+     {
+      "fecha": "2026-07-10",
+      "motivo": "Puente turístico no laborable"
+     },
+     {
+      "fecha": "2026-08-17",
+      "motivo": "Paso a la Inmortalidad del Gral. José de San Martín"
+     },
+     {
+      "fecha": "2026-10-12",
+      "motivo": "Día del Respeto a la Diversidad Cultural"
+     },
+     {
+      "fecha": "2026-11-09",
+      "motivo": "Visita del papa León XIV"
+     },
+     {
+      "fecha": "2026-11-10",
+      "motivo": "Feriado bancario por la visita del papa León XIV"
+     },
+     {
+      "fecha": "2026-11-23",
+      "motivo": "Día de la Soberanía Nacional (20/11)"
+     },
+     {
+      "fecha": "2026-12-07",
+      "motivo": "Puente turístico no laborable"
+     },
+     {
+      "fecha": "2026-12-08",
+      "motivo": "Día de la Inmaculada Concepción de María"
+     }
+    ],
+    "nota": "Esta serie cotiza lunes a viernes. La serie cubre los 862 días hábiles (lun-vie) de la ventana 2023-06-01 a 2026-12-11. Hubo 60 días hábiles sin mercado en la ventana (feriados, Día del Bancario o feriado bancario, en dias_sin_mercado): no tienen cotización propia, no se devuelven en 'datos' y no cuentan como días hábiles en cobertura_pct."
+   },
+   "data_issues": [
+    {
+     "fecha": "2023-10-30",
+     "problema": "El CCL (853.07) quedó por debajo del MEP (859.75) ese día. Es inusual (el CCL suele cotizar igual o por encima del MEP) y puede deberse a un precio de cierre desfasado en la fuente. Verificá contra la fuente oficial antes de usarlo."
+    },
+    {
+     "fecha": "2023-11-08",
+     "problema": "El CCL (823.26) quedó por debajo del MEP (840.97) ese día. Es inusual (el CCL suele cotizar igual o por encima del MEP) y puede deberse a un precio de cierre desfasado en la fuente. Verificá contra la fuente oficial antes de usarlo."
+    },
+    {
+     "fecha": "2023-11-10",
+     "problema": "El CCL (877.02) quedó por debajo del MEP (881.71) ese día. Es inusual (el CCL suele cotizar igual o por encima del MEP) y puede deberse a un precio de cierre desfasado en la fuente. Verificá contra la fuente oficial antes de usarlo."
+    },
+    {
+     "fecha": "2023-11-15",
+     "problema": "El CCL (875.19) quedó por debajo del MEP (882.35) ese día. Es inusual (el CCL suele cotizar igual o por encima del MEP) y puede deberse a un precio de cierre desfasado en la fuente. Verificá contra la fuente oficial antes de usarlo."
+    },
+    {
+     "fecha": "2023-11-21",
+     "problema": "El CCL (881.85) quedó por debajo del MEP (930.44) ese día. Es inusual (el CCL suele cotizar igual o por encima del MEP) y puede deberse a un precio de cierre desfasado en la fuente. Verificá contra la fuente oficial antes de usarlo."
+    },
+    {
+     "fecha": "2023-11-22",
+     "problema": "El CCL (947.16) quedó por debajo del MEP (984.19) ese día. Es inusual (el CCL suele cotizar igual o por encima del MEP) y puede deberse a un precio de cierre desfasado en la fuente. Verificá contra la fuente oficial antes de usarlo."
+    },
+    {
+     "fecha": "2023-11-23",
+     "problema": "El CCL (962) quedó por debajo del MEP (1006.39) ese día. Es inusual (el CCL suele cotizar igual o por encima del MEP) y puede deberse a un precio de cierre desfasado en la fuente. Verificá contra la fuente oficial antes de usarlo."
+    },
+    {
+     "fecha": "2023-11-24",
+     "problema": "El CCL (925.18) quedó por debajo del MEP (972.75) ese día. Es inusual (el CCL suele cotizar igual o por encima del MEP) y puede deberse a un precio de cierre desfasado en la fuente. Verificá contra la fuente oficial antes de usarlo."
+    },
+    {
+     "fecha": "2023-11-27",
+     "problema": "El CCL (858.28) quedó por debajo del MEP (889.15) ese día. Es inusual (el CCL suele cotizar igual o por encima del MEP) y puede deberse a un precio de cierre desfasado en la fuente. Verificá contra la fuente oficial antes de usarlo."
+    },
+    {
+     "fecha": "2023-11-28",
+     "problema": "El CCL (848.9) quedó por debajo del MEP (867.12) ese día. Es inusual (el CCL suele cotizar igual o por encima del MEP) y puede deberse a un precio de cierre desfasado en la fuente. Verificá contra la fuente oficial antes de usarlo."
+    },
+    {
+     "fecha": "2023-11-29",
+     "problema": "El CCL (820.27) quedó por debajo del MEP (838.16) ese día. Es inusual (el CCL suele cotizar igual o por encima del MEP) y puede deberse a un precio de cierre desfasado en la fuente. Verificá contra la fuente oficial antes de usarlo."
+    },
+    {
+     "fecha": "2023-11-30",
+     "problema": "El CCL (836.84) quedó por debajo del MEP (858.82) ese día. Es inusual (el CCL suele cotizar igual o por encima del MEP) y puede deberse a un precio de cierre desfasado en la fuente. Verificá contra la fuente oficial antes de usarlo."
+    },
+    {
+     "fecha": "2023-12-01",
+     "problema": "El CCL (904.36) quedó por debajo del MEP (907.69) ese día. Es inusual (el CCL suele cotizar igual o por encima del MEP) y puede deberse a un precio de cierre desfasado en la fuente. Verificá contra la fuente oficial antes de usarlo."
+    },
+    {
+     "fecha": "2023-12-04",
+     "problema": "El CCL (890.78) quedó por debajo del MEP (913.05) ese día. Es inusual (el CCL suele cotizar igual o por encima del MEP) y puede deberse a un precio de cierre desfasado en la fuente. Verificá contra la fuente oficial antes de usarlo."
+    },
+    {
+     "fecha": "2023-12-05",
+     "problema": "El CCL (909.52) quedó por debajo del MEP (934.71) ese día. Es inusual (el CCL suele cotizar igual o por encima del MEP) y puede deberse a un precio de cierre desfasado en la fuente. Verificá contra la fuente oficial antes de usarlo."
+    },
+    {
+     "fecha": "2023-12-13",
+     "problema": "El CCL (1008.09) quedó por debajo del MEP (1037.29) ese día. Es inusual (el CCL suele cotizar igual o por encima del MEP) y puede deberse a un precio de cierre desfasado en la fuente. Verificá contra la fuente oficial antes de usarlo."
+    },
+    {
+     "fecha": "2023-12-18",
+     "problema": "El CCL (946.65) quedó por debajo del MEP (963.22) ese día. Es inusual (el CCL suele cotizar igual o por encima del MEP) y puede deberse a un precio de cierre desfasado en la fuente. Verificá contra la fuente oficial antes de usarlo."
+    },
+    {
+     "fecha": "2023-12-19",
+     "problema": "El CCL (951.01) quedó por debajo del MEP (964.69) ese día. Es inusual (el CCL suele cotizar igual o por encima del MEP) y puede deberse a un precio de cierre desfasado en la fuente. Verificá contra la fuente oficial antes de usarlo."
+    },
+    {
+     "fecha": "2023-12-20",
+     "problema": "El CCL (945.11) quedó por debajo del MEP (946.47) ese día. Es inusual (el CCL suele cotizar igual o por encima del MEP) y puede deberse a un precio de cierre desfasado en la fuente. Verificá contra la fuente oficial antes de usarlo."
+    },
+    {
+     "fecha": "2023-12-21",
+     "problema": "El CCL (944.88) quedó por debajo del MEP (971.88) ese día. Es inusual (el CCL suele cotizar igual o por encima del MEP) y puede deberse a un precio de cierre desfasado en la fuente. Verificá contra la fuente oficial antes de usarlo."
+    },
+    {
+     "fecha": "2023-12-22",
+     "problema": "El CCL (941.72) quedó por debajo del MEP (954.23) ese día. Es inusual (el CCL suele cotizar igual o por encima del MEP) y puede deberse a un precio de cierre desfasado en la fuente. Verificá contra la fuente oficial antes de usarlo."
+    },
+    {
+     "fecha": "2023-12-26",
+     "problema": "El CCL (901.25) quedó por debajo del MEP (939.7) ese día. Es inusual (el CCL suele cotizar igual o por encima del MEP) y puede deberse a un precio de cierre desfasado en la fuente. Verificá contra la fuente oficial antes de usarlo."
+    },
+    {
+     "fecha": "2023-12-27",
+     "problema": "El CCL (870.97) quedó por debajo del MEP (932.59) ese día. Es inusual (el CCL suele cotizar igual o por encima del MEP) y puede deberse a un precio de cierre desfasado en la fuente. Verificá contra la fuente oficial antes de usarlo."
+    },
+    {
+     "fecha": "2023-12-28",
+     "problema": "El CCL (945.02) quedó por debajo del MEP (950.24) ese día. Es inusual (el CCL suele cotizar igual o por encima del MEP) y puede deberse a un precio de cierre desfasado en la fuente. Verificá contra la fuente oficial antes de usarlo."
+    },
+    {
+     "fecha": "2023-12-29",
+     "problema": "El CCL (973.31) quedó por debajo del MEP (995) ese día. Es inusual (el CCL suele cotizar igual o por encima del MEP) y puede deberse a un precio de cierre desfasado en la fuente. Verificá contra la fuente oficial antes de usarlo."
+    },
+    {
+     "fecha": "2024-07-01",
+     "problema": "El CCL (1412.48) quedó por debajo del MEP (1413.01) ese día. Es inusual (el CCL suele cotizar igual o por encima del MEP) y puede deberse a un precio de cierre desfasado en la fuente. Verificá contra la fuente oficial antes de usarlo."
+    },
+    {
+     "fecha": "2024-07-05",
+     "problema": "El CCL (1392.38) quedó por debajo del MEP (1396.24) ese día. Es inusual (el CCL suele cotizar igual o por encima del MEP) y puede deberse a un precio de cierre desfasado en la fuente. Verificá contra la fuente oficial antes de usarlo."
+    },
+    {
+     "fecha": "2024-07-08",
+     "problema": "El CCL (1386.59) quedó por debajo del MEP (1386.86) ese día. Es inusual (el CCL suele cotizar igual o por encima del MEP) y puede deberse a un precio de cierre desfasado en la fuente. Verificá contra la fuente oficial antes de usarlo."
+    },
+    {
+     "fecha": "2024-07-15",
+     "problema": "El CCL (1307.18) quedó por debajo del MEP (1307.54) ese día. Es inusual (el CCL suele cotizar igual o por encima del MEP) y puede deberse a un precio de cierre desfasado en la fuente. Verificá contra la fuente oficial antes de usarlo."
+    },
+    {
+     "fecha": "2024-07-19",
+     "problema": "El CCL (1328.48) quedó por debajo del MEP (1331.7) ese día. Es inusual (el CCL suele cotizar igual o por encima del MEP) y puede deberse a un precio de cierre desfasado en la fuente. Verificá contra la fuente oficial antes de usarlo."
+    },
+    {
+     "fecha": "2024-07-22",
+     "problema": "El CCL (1329.81) quedó por debajo del MEP (1333.37) ese día. Es inusual (el CCL suele cotizar igual o por encima del MEP) y puede deberse a un precio de cierre desfasado en la fuente. Verificá contra la fuente oficial antes de usarlo."
+    },
+    {
+     "fecha": "2024-07-24",
+     "problema": "El CCL (1335.69) quedó por debajo del MEP (1337.51) ese día. Es inusual (el CCL suele cotizar igual o por encima del MEP) y puede deberse a un precio de cierre desfasado en la fuente. Verificá contra la fuente oficial antes de usarlo."
+    },
+    {
+     "fecha": "2024-07-25",
+     "problema": "El CCL (1329.53) quedó por debajo del MEP (1332.77) ese día. Es inusual (el CCL suele cotizar igual o por encima del MEP) y puede deberse a un precio de cierre desfasado en la fuente. Verificá contra la fuente oficial antes de usarlo."
+    },
+    {
+     "fecha": "2024-07-26",
+     "problema": "El CCL (1317.85) quedó por debajo del MEP (1323.15) ese día. Es inusual (el CCL suele cotizar igual o por encima del MEP) y puede deberse a un precio de cierre desfasado en la fuente. Verificá contra la fuente oficial antes de usarlo."
+    },
+    {
+     "fecha": "2024-07-29",
+     "problema": "El CCL (1294.23) quedó por debajo del MEP (1296.57) ese día. Es inusual (el CCL suele cotizar igual o por encima del MEP) y puede deberse a un precio de cierre desfasado en la fuente. Verificá contra la fuente oficial antes de usarlo."
+    },
+    {
+     "fecha": "2024-07-30",
+     "problema": "El CCL (1265.05) quedó por debajo del MEP (1267.95) ese día. Es inusual (el CCL suele cotizar igual o por encima del MEP) y puede deberse a un precio de cierre desfasado en la fuente. Verificá contra la fuente oficial antes de usarlo."
+    },
+    {
+     "fecha": "2024-07-31",
+     "problema": "El CCL (1285.41) quedó por debajo del MEP (1293.33) ese día. Es inusual (el CCL suele cotizar igual o por encima del MEP) y puede deberse a un precio de cierre desfasado en la fuente. Verificá contra la fuente oficial antes de usarlo."
+    },
+    {
+     "fecha": "2024-08-02",
+     "problema": "El CCL (1321.96) quedó por debajo del MEP (1334.04) ese día. Es inusual (el CCL suele cotizar igual o por encima del MEP) y puede deberse a un precio de cierre desfasado en la fuente. Verificá contra la fuente oficial antes de usarlo."
+    },
+    {
+     "fecha": "2024-08-05",
+     "problema": "El CCL (1337.52) quedó por debajo del MEP (1346.09) ese día. Es inusual (el CCL suele cotizar igual o por encima del MEP) y puede deberse a un precio de cierre desfasado en la fuente. Verificá contra la fuente oficial antes de usarlo."
+    },
+    {
+     "fecha": "2024-08-07",
+     "problema": "El CCL (1327.03) quedó por debajo del MEP (1331.95) ese día. Es inusual (el CCL suele cotizar igual o por encima del MEP) y puede deberse a un precio de cierre desfasado en la fuente. Verificá contra la fuente oficial antes de usarlo."
+    },
+    {
+     "fecha": "2024-08-09",
+     "problema": "El CCL (1297.87) quedó por debajo del MEP (1298.27) ese día. Es inusual (el CCL suele cotizar igual o por encima del MEP) y puede deberse a un precio de cierre desfasado en la fuente. Verificá contra la fuente oficial antes de usarlo."
+    },
+    {
+     "fecha": "2024-08-12",
+     "problema": "El CCL (1281.35) quedó por debajo del MEP (1284.35) ese día. Es inusual (el CCL suele cotizar igual o por encima del MEP) y puede deberse a un precio de cierre desfasado en la fuente. Verificá contra la fuente oficial antes de usarlo."
+    },
+    {
+     "fecha": "2024-08-13",
+     "problema": "El CCL (1266.98) quedó por debajo del MEP (1272.49) ese día. Es inusual (el CCL suele cotizar igual o por encima del MEP) y puede deberse a un precio de cierre desfasado en la fuente. Verificá contra la fuente oficial antes de usarlo."
+    },
+    {
+     "fecha": "2024-08-15",
+     "problema": "El CCL (1275.84) quedó por debajo del MEP (1276.21) ese día. Es inusual (el CCL suele cotizar igual o por encima del MEP) y puede deberse a un precio de cierre desfasado en la fuente. Verificá contra la fuente oficial antes de usarlo."
+    },
+    {
+     "fecha": "2024-08-16",
+     "problema": "El CCL (1292.11) quedó por debajo del MEP (1295.3) ese día. Es inusual (el CCL suele cotizar igual o por encima del MEP) y puede deberse a un precio de cierre desfasado en la fuente. Verificá contra la fuente oficial antes de usarlo."
+    },
+    {
+     "fecha": "2024-08-19",
+     "problema": "El CCL (1286.6) quedó por debajo del MEP (1290.1) ese día. Es inusual (el CCL suele cotizar igual o por encima del MEP) y puede deberse a un precio de cierre desfasado en la fuente. Verificá contra la fuente oficial antes de usarlo."
+    },
+    {
+     "fecha": "2024-08-21",
+     "problema": "El CCL (1286.66) quedó por debajo del MEP (1291.75) ese día. Es inusual (el CCL suele cotizar igual o por encima del MEP) y puede deberse a un precio de cierre desfasado en la fuente. Verificá contra la fuente oficial antes de usarlo."
+    },
+    {
+     "fecha": "2025-02-12",
+     "problema": "El CCL (1185.19) quedó por debajo del MEP (1186.35) ese día. Es inusual (el CCL suele cotizar igual o por encima del MEP) y puede deberse a un precio de cierre desfasado en la fuente. Verificá contra la fuente oficial antes de usarlo."
+    },
+    {
+     "fecha": "2025-02-25",
+     "problema": "El CCL (1208.21) quedó por debajo del MEP (1211.96) ese día. Es inusual (el CCL suele cotizar igual o por encima del MEP) y puede deberse a un precio de cierre desfasado en la fuente. Verificá contra la fuente oficial antes de usarlo."
+    },
+    {
+     "fecha": "2025-02-28",
+     "problema": "El CCL (1219.98) quedó por debajo del MEP (1228.48) ese día. Es inusual (el CCL suele cotizar igual o por encima del MEP) y puede deberse a un precio de cierre desfasado en la fuente. Verificá contra la fuente oficial antes de usarlo."
+    },
+    {
+     "fecha": "2025-03-06",
+     "problema": "El CCL (1227.65) quedó por debajo del MEP (1237.86) ese día. Es inusual (el CCL suele cotizar igual o por encima del MEP) y puede deberse a un precio de cierre desfasado en la fuente. Verificá contra la fuente oficial antes de usarlo."
+    },
+    {
+     "fecha": "2025-03-07",
+     "problema": "El CCL (1219.73) quedó por debajo del MEP (1221.93) ese día. Es inusual (el CCL suele cotizar igual o por encima del MEP) y puede deberse a un precio de cierre desfasado en la fuente. Verificá contra la fuente oficial antes de usarlo."
+    },
+    {
+     "fecha": "2025-03-11",
+     "problema": "El CCL (1226.42) quedó por debajo del MEP (1230.38) ese día. Es inusual (el CCL suele cotizar igual o por encima del MEP) y puede deberse a un precio de cierre desfasado en la fuente. Verificá contra la fuente oficial antes de usarlo."
+    },
+    {
+     "fecha": "2025-03-13",
+     "problema": "El CCL (1233.48) quedó por debajo del MEP (1233.55) ese día. Es inusual (el CCL suele cotizar igual o por encima del MEP) y puede deberse a un precio de cierre desfasado en la fuente. Verificá contra la fuente oficial antes de usarlo."
+    },
+    {
+     "fecha": "2025-03-18",
+     "problema": "El CCL (1299.01) quedó por debajo del MEP (1299.32) ese día. Es inusual (el CCL suele cotizar igual o por encima del MEP) y puede deberse a un precio de cierre desfasado en la fuente. Verificá contra la fuente oficial antes de usarlo."
+    },
+    {
+     "fecha": "2025-03-20",
+     "problema": "El CCL (1283.89) quedó por debajo del MEP (1287.59) ese día. Es inusual (el CCL suele cotizar igual o por encima del MEP) y puede deberse a un precio de cierre desfasado en la fuente. Verificá contra la fuente oficial antes de usarlo."
+    },
+    {
+     "fecha": "2025-03-21",
+     "problema": "El CCL (1286.95) quedó por debajo del MEP (1287.22) ese día. Es inusual (el CCL suele cotizar igual o por encima del MEP) y puede deberse a un precio de cierre desfasado en la fuente. Verificá contra la fuente oficial antes de usarlo."
+    },
+    {
+     "fecha": "2025-04-01",
+     "problema": "El CCL (1307.92) quedó por debajo del MEP (1314.47) ese día. Es inusual (el CCL suele cotizar igual o por encima del MEP) y puede deberse a un precio de cierre desfasado en la fuente. Verificá contra la fuente oficial antes de usarlo."
+    },
+    {
+     "fecha": "2025-04-04",
+     "problema": "El CCL (1337.05) quedó por debajo del MEP (1340.44) ese día. Es inusual (el CCL suele cotizar igual o por encima del MEP) y puede deberse a un precio de cierre desfasado en la fuente. Verificá contra la fuente oficial antes de usarlo."
+    },
+    {
+     "fecha": "2025-04-07",
+     "problema": "El CCL (1360.25) quedó por debajo del MEP (1370.35) ese día. Es inusual (el CCL suele cotizar igual o por encima del MEP) y puede deberse a un precio de cierre desfasado en la fuente. Verificá contra la fuente oficial antes de usarlo."
+    },
+    {
+     "fecha": "2025-04-08",
+     "problema": "El CCL (1368.39) quedó por debajo del MEP (1376.58) ese día. Es inusual (el CCL suele cotizar igual o por encima del MEP) y puede deberse a un precio de cierre desfasado en la fuente. Verificá contra la fuente oficial antes de usarlo."
+    },
+    {
+     "fecha": "2025-06-19",
+     "problema": "El CCL (1157.71) quedó por debajo del MEP (1174.03) ese día. Es inusual (el CCL suele cotizar igual o por encima del MEP) y puede deberse a un precio de cierre desfasado en la fuente. Verificá contra la fuente oficial antes de usarlo."
+    },
+    {
+     "fecha": "2025-06-23",
+     "problema": "El CCL (1182.97) quedó por debajo del MEP (1185.15) ese día. Es inusual (el CCL suele cotizar igual o por encima del MEP) y puede deberse a un precio de cierre desfasado en la fuente. Verificá contra la fuente oficial antes de usarlo."
+    },
+    {
+     "fecha": "2025-06-24",
+     "problema": "El CCL (1183.95) quedó por debajo del MEP (1184.49) ese día. Es inusual (el CCL suele cotizar igual o por encima del MEP) y puede deberse a un precio de cierre desfasado en la fuente. Verificá contra la fuente oficial antes de usarlo."
+    },
+    {
+     "fecha": "2025-06-30",
+     "problema": "El CCL (1210.25) quedó por debajo del MEP (1211.1) ese día. Es inusual (el CCL suele cotizar igual o por encima del MEP) y puede deberse a un precio de cierre desfasado en la fuente. Verificá contra la fuente oficial antes de usarlo."
+    },
+    {
+     "fecha": "2025-07-02",
+     "problema": "El CCL (1235.72) quedó por debajo del MEP (1238.6) ese día. Es inusual (el CCL suele cotizar igual o por encima del MEP) y puede deberse a un precio de cierre desfasado en la fuente. Verificá contra la fuente oficial antes de usarlo."
+    },
+    {
+     "fecha": "2025-07-14",
+     "problema": "El CCL (1295.52) quedó por debajo del MEP (1295.84) ese día. Es inusual (el CCL suele cotizar igual o por encima del MEP) y puede deberse a un precio de cierre desfasado en la fuente. Verificá contra la fuente oficial antes de usarlo."
+    },
+    {
+     "fecha": "2025-07-22",
+     "problema": "El CCL (1257.9) quedó por debajo del MEP (1260.71) ese día. Es inusual (el CCL suele cotizar igual o por encima del MEP) y puede deberse a un precio de cierre desfasado en la fuente. Verificá contra la fuente oficial antes de usarlo."
+    },
+    {
+     "fecha": "2025-07-29",
+     "problema": "El CCL (1290) quedó por debajo del MEP (1294.45) ese día. Es inusual (el CCL suele cotizar igual o por encima del MEP) y puede deberse a un precio de cierre desfasado en la fuente. Verificá contra la fuente oficial antes de usarlo."
+    },
+    {
+     "fecha": "2025-07-30",
+     "problema": "El CCL (1320) quedó por debajo del MEP (1322.36) ese día. Es inusual (el CCL suele cotizar igual o por encima del MEP) y puede deberse a un precio de cierre desfasado en la fuente. Verificá contra la fuente oficial antes de usarlo."
+    },
+    {
+     "fecha": "2025-07-31",
+     "problema": "El CCL (1358.82) quedó por debajo del MEP (1359.76) ese día. Es inusual (el CCL suele cotizar igual o por encima del MEP) y puede deberse a un precio de cierre desfasado en la fuente. Verificá contra la fuente oficial antes de usarlo."
+    },
+    {
+     "fecha": "2025-08-25",
+     "problema": "El CCL (1361.89) quedó por debajo del MEP (1362.22) ese día. Es inusual (el CCL suele cotizar igual o por encima del MEP) y puede deberse a un precio de cierre desfasado en la fuente. Verificá contra la fuente oficial antes de usarlo."
+    },
+    {
+     "fecha": "2025-08-27",
+     "problema": "El CCL (1354.79) quedó por debajo del MEP (1358.27) ese día. Es inusual (el CCL suele cotizar igual o por encima del MEP) y puede deberse a un precio de cierre desfasado en la fuente. Verificá contra la fuente oficial antes de usarlo."
+    },
+    {
+     "fecha": "2025-08-29",
+     "problema": "El CCL (1355.27) quedó por debajo del MEP (1357.34) ese día. Es inusual (el CCL suele cotizar igual o por encima del MEP) y puede deberse a un precio de cierre desfasado en la fuente. Verificá contra la fuente oficial antes de usarlo."
+    },
+    {
+     "fecha": "2025-09-11",
+     "problema": "El CCL (1446.32) quedó por debajo del MEP (1451.12) ese día. Es inusual (el CCL suele cotizar igual o por encima del MEP) y puede deberse a un precio de cierre desfasado en la fuente. Verificá contra la fuente oficial antes de usarlo."
+    },
+    {
+     "fecha": "2026-06-04",
+     "problema": "El CCL (1446.68) quedó por debajo del MEP (1456.92) ese día. Es inusual (el CCL suele cotizar igual o por encima del MEP) y puede deberse a un precio de cierre desfasado en la fuente. Verificá contra la fuente oficial antes de usarlo."
+    }
    ],
    "fuente": "Ámbito Financiero",
    "fuente_url": "https://mercados.ambito.com",
@@ -1134,6 +2417,91 @@
       "tipo_fecha": "oficial"
      },
      "datos": [
+      {
+       "fecha": "2023-06-01",
+       "valor": 5.9508,
+       "variacion_publicada": 6
+      },
+      {
+       "fecha": "2023-07-01",
+       "valor": 6.3449,
+       "variacion_publicada": 6.3
+      },
+      {
+       "fecha": "2023-08-01",
+       "valor": 12.4416,
+       "variacion_publicada": 12.4
+      },
+      {
+       "fecha": "2023-09-01",
+       "valor": 12.7498,
+       "variacion_publicada": 12.7
+      },
+      {
+       "fecha": "2023-10-01",
+       "valor": 8.3017,
+       "variacion_publicada": 8.3
+      },
+      {
+       "fecha": "2023-11-01",
+       "valor": 12.8107,
+       "variacion_publicada": 12.8
+      },
+      {
+       "fecha": "2023-12-01",
+       "valor": 25.4657,
+       "variacion_publicada": 25.5
+      },
+      {
+       "fecha": "2024-01-01",
+       "valor": 20.6142,
+       "variacion_publicada": 20.6
+      },
+      {
+       "fecha": "2024-02-01",
+       "valor": 13.2407,
+       "variacion_publicada": 13.2
+      },
+      {
+       "fecha": "2024-03-01",
+       "valor": 11.0097,
+       "variacion_publicada": 11
+      },
+      {
+       "fecha": "2024-04-01",
+       "valor": 8.8319,
+       "variacion_publicada": 8.8
+      },
+      {
+       "fecha": "2024-05-01",
+       "valor": 4.1763,
+       "variacion_publicada": 4.2
+      },
+      {
+       "fecha": "2024-06-01",
+       "valor": 4.5771,
+       "variacion_publicada": 4.6
+      },
+      {
+       "fecha": "2024-07-01",
+       "valor": 4.0309,
+       "variacion_publicada": 4
+      },
+      {
+       "fecha": "2024-08-01",
+       "valor": 4.1723,
+       "variacion_publicada": 4.2
+      },
+      {
+       "fecha": "2024-09-01",
+       "valor": 3.4692,
+       "variacion_publicada": 3.5
+      },
+      {
+       "fecha": "2024-10-01",
+       "valor": 2.6917,
+       "variacion_publicada": 2.7
+      },
       {
        "fecha": "2024-11-01",
        "valor": 2.4266,
@@ -1256,13 +2624,13 @@
       }
      ],
      "resumen": {
-      "primer_valor": 2.4266,
+      "primer_valor": 5.9508,
       "ultimo_valor": 2.1718,
       "valor_minimo": 1.5011,
-      "valor_maximo": 3.7293,
-      "promedio": 2.356,
-      "variacion_total_pct": 74.8156,
-      "datos_count": 24,
+      "valor_maximo": 25.4657,
+      "promedio": 5.303,
+      "variacion_total_pct": 692.3906,
+      "datos_count": 41,
       "tendencia": "sube",
       "tendencia_ventana": "tendencia = últimos 5 puntos de la serie mostrada (las variaciones período a período); variacion_total_pct = cambio de la serie de NIVEL subyacente entre el período INMEDIATAMENTE ANTERIOR al primero mostrado y el último período mostrado (el encadenado exacto de todas las variaciones que se muestran, no la suma simple), por eso pueden tener signo distinto de 'tendencia' sin contradecirse"
      },
@@ -1314,6 +2682,91 @@
       "tipo_fecha": "oficial"
      },
      "datos": [
+      {
+       "fecha": "2023-06-01",
+       "valor": 115.5803,
+       "variacion_publicada": 115.6
+      },
+      {
+       "fecha": "2023-07-01",
+       "valor": 113.45,
+       "variacion_publicada": 113.4
+      },
+      {
+       "fecha": "2023-08-01",
+       "valor": 124.3675,
+       "variacion_publicada": 124.4
+      },
+      {
+       "fecha": "2023-09-01",
+       "valor": 138.2824,
+       "variacion_publicada": 138.3
+      },
+      {
+       "fecha": "2023-10-01",
+       "valor": 142.6615,
+       "variacion_publicada": 142.7
+      },
+      {
+       "fecha": "2023-11-01",
+       "valor": 160.9208,
+       "variacion_publicada": 160.9
+      },
+      {
+       "fecha": "2023-12-01",
+       "valor": 211.4076,
+       "variacion_publicada": 211.4
+      },
+      {
+       "fecha": "2024-01-01",
+       "valor": 254.2483,
+       "variacion_publicada": 254.2
+      },
+      {
+       "fecha": "2024-02-01",
+       "valor": 276.2184,
+       "variacion_publicada": 276.2
+      },
+      {
+       "fecha": "2024-03-01",
+       "valor": 287.8691,
+       "variacion_publicada": 287.9
+      },
+      {
+       "fecha": "2024-04-01",
+       "valor": 289.4049,
+       "variacion_publicada": 289.4
+      },
+      {
+       "fecha": "2024-05-01",
+       "valor": 276.4103,
+       "variacion_publicada": 276.4
+      },
+      {
+       "fecha": "2024-06-01",
+       "valor": 271.5297,
+       "variacion_publicada": 271.5
+      },
+      {
+       "fecha": "2024-07-01",
+       "valor": 263.4457,
+       "variacion_publicada": 263.4
+      },
+      {
+       "fecha": "2024-08-01",
+       "valor": 236.7166,
+       "variacion_publicada": 236.7
+      },
+      {
+       "fecha": "2024-09-01",
+       "valor": 209.0011,
+       "variacion_publicada": 209
+      },
+      {
+       "fecha": "2024-10-01",
+       "valor": 192.995,
+       "variacion_publicada": 193
+      },
       {
        "fecha": "2024-11-01",
        "valor": 166.025,
@@ -1436,13 +2889,13 @@
       }
      ],
      "resumen": {
-      "primer_valor": 166.025,
+      "primer_valor": 115.5803,
       "ultimo_valor": 33.1332,
       "valor_minimo": 31.3088,
-      "valor_maximo": 166.025,
-      "promedio": 47.8506,
-      "variacion_total_pct": 70.6741,
-      "datos_count": 24,
+      "valor_maximo": 289.4049,
+      "promedio": 114.9494,
+      "variacion_total_pct": 647.8852,
+      "datos_count": 41,
       "tendencia": "baja",
       "tendencia_ventana": "tendencia = últimos 5 puntos de la serie mostrada (las variaciones período a período); variacion_total_pct = cambio de la serie de NIVEL subyacente entre el primer y último período mostrado (no la suma de las variaciones), por eso pueden tener signo distinto sin contradecirse"
      },
@@ -1486,6 +2939,91 @@
       "tipo_fecha": "oficial"
      },
      "datos": [
+      {
+       "fecha": "2023-06-01",
+       "valor": 6.4922,
+       "variacion_publicada": 6.5
+      },
+      {
+       "fecha": "2023-07-01",
+       "valor": 6.4975,
+       "variacion_publicada": 6.5
+      },
+      {
+       "fecha": "2023-08-01",
+       "valor": 13.7867,
+       "variacion_publicada": 13.8
+      },
+      {
+       "fecha": "2023-09-01",
+       "valor": 13.4282,
+       "variacion_publicada": 13.4
+      },
+      {
+       "fecha": "2023-10-01",
+       "valor": 8.811,
+       "variacion_publicada": 8.8
+      },
+      {
+       "fecha": "2023-11-01",
+       "valor": 13.4036,
+       "variacion_publicada": 13.4
+      },
+      {
+       "fecha": "2023-12-01",
+       "valor": 28.2588,
+       "variacion_publicada": 28.3
+      },
+      {
+       "fecha": "2024-01-01",
+       "valor": 20.2165,
+       "variacion_publicada": 20.2
+      },
+      {
+       "fecha": "2024-02-01",
+       "valor": 12.2901,
+       "variacion_publicada": 12.3
+      },
+      {
+       "fecha": "2024-03-01",
+       "valor": 9.412,
+       "variacion_publicada": 9.4
+      },
+      {
+       "fecha": "2024-04-01",
+       "valor": 6.2984,
+       "variacion_publicada": 6.3
+      },
+      {
+       "fecha": "2024-05-01",
+       "valor": 3.7342,
+       "variacion_publicada": 3.7
+      },
+      {
+       "fecha": "2024-06-01",
+       "valor": 3.6516,
+       "variacion_publicada": 3.7
+      },
+      {
+       "fecha": "2024-07-01",
+       "valor": 3.7856,
+       "variacion_publicada": 3.8
+      },
+      {
+       "fecha": "2024-08-01",
+       "valor": 4.1203,
+       "variacion_publicada": 4.1
+      },
+      {
+       "fecha": "2024-09-01",
+       "valor": 3.2622,
+       "variacion_publicada": 3.3
+      },
+      {
+       "fecha": "2024-10-01",
+       "valor": 2.9178,
+       "variacion_publicada": 2.9
+      },
       {
        "fecha": "2024-11-01",
        "valor": 2.7148,
@@ -1608,13 +3146,13 @@
       }
      ],
      "resumen": {
-      "primer_valor": 2.7148,
+      "primer_valor": 6.4922,
       "ultimo_valor": 1.5031,
       "valor_minimo": 1.4791,
-      "valor_maximo": 3.2147,
-      "promedio": 2.3452,
-      "variacion_total_pct": 74.3589,
-      "datos_count": 24,
+      "valor_maximo": 28.2588,
+      "promedio": 5.2842,
+      "variacion_total_pct": 683.0708,
+      "datos_count": 41,
       "tendencia": "baja",
       "tendencia_ventana": "tendencia = últimos 5 puntos de la serie mostrada (las variaciones período a período); variacion_total_pct = cambio de la serie de NIVEL subyacente entre el período INMEDIATAMENTE ANTERIOR al primero mostrado y el último período mostrado (el encadenado exacto de todas las variaciones que se muestran, no la suma simple), por eso pueden tener signo distinto de 'tendencia' sin contradecirse"
      },
@@ -1661,6 +3199,74 @@
      "dato_atrasado": false,
      "frescura": null,
      "datos": [
+      {
+       "fecha": "2023-06-01",
+       "valor": 7.3
+      },
+      {
+       "fecha": "2023-07-01",
+       "valor": 7
+      },
+      {
+       "fecha": "2023-08-01",
+       "valor": 11.8
+      },
+      {
+       "fecha": "2023-09-01",
+       "valor": 11.7
+      },
+      {
+       "fecha": "2023-10-01",
+       "valor": 10
+      },
+      {
+       "fecha": "2023-11-01",
+       "valor": 12
+      },
+      {
+       "fecha": "2023-12-01",
+       "valor": 27
+      },
+      {
+       "fecha": "2024-01-01",
+       "valor": 21.9
+      },
+      {
+       "fecha": "2024-02-01",
+       "valor": 15.8
+      },
+      {
+       "fecha": "2024-03-01",
+       "valor": 12.5
+      },
+      {
+       "fecha": "2024-04-01",
+       "valor": 9
+      },
+      {
+       "fecha": "2024-05-01",
+       "valor": 5.2
+      },
+      {
+       "fecha": "2024-06-01",
+       "valor": 5.2
+      },
+      {
+       "fecha": "2024-07-01",
+       "valor": 3.9
+      },
+      {
+       "fecha": "2024-08-01",
+       "valor": 3.9
+      },
+      {
+       "fecha": "2024-09-01",
+       "valor": 3.5
+      },
+      {
+       "fecha": "2024-10-01",
+       "valor": 3
+      },
       {
        "fecha": "2024-11-01",
        "valor": 2.8
@@ -1787,13 +3393,13 @@
       }
      ],
      "resumen": {
-      "primer_valor": 2.8,
+      "primer_valor": 7.3,
       "ultimo_valor": 1.6,
       "valor_minimo": 1.6,
-      "valor_maximo": 3.2,
-      "promedio": 2.1708,
-      "variacion_total_pct": -42.8571,
-      "datos_count": 31,
+      "valor_maximo": 27,
+      "promedio": 4.9582,
+      "variacion_total_pct": -78.0822,
+      "datos_count": 48,
       "tendencia": "baja",
       "tendencia_ventana": "tendencia = últimos 5 puntos de la serie mostrada; variacion_total_pct = cambio entre el primer y el último valor de esa MISMA serie mostrada (no se aplicó ninguna transformación, ambos campos describen exactamente los mismos datos)"
      },
@@ -1829,6 +3435,74 @@
       "tipo_fecha": "oficial"
      },
      "datos": [
+      {
+       "fecha": "2023-06-01",
+       "valor": 152.595476
+      },
+      {
+       "fecha": "2023-07-01",
+       "valor": 150.203125
+      },
+      {
+       "fecha": "2023-08-01",
+       "valor": 151.922179
+      },
+      {
+       "fecha": "2023-09-01",
+       "valor": 148.41238
+      },
+      {
+       "fecha": "2023-10-01",
+       "valor": 147.513813
+      },
+      {
+       "fecha": "2023-11-01",
+       "valor": 146.366352
+      },
+      {
+       "fecha": "2023-12-01",
+       "valor": 139.342627
+      },
+      {
+       "fecha": "2024-01-01",
+       "valor": 137.373351
+      },
+      {
+       "fecha": "2024-02-01",
+       "valor": 133.4645058563633
+      },
+      {
+       "fecha": "2024-03-01",
+       "valor": 142.39572370020173
+      },
+      {
+       "fecha": "2024-04-01",
+       "valor": 147.25689959009534
+      },
+      {
+       "fecha": "2024-05-01",
+       "valor": 156.769099
+      },
+      {
+       "fecha": "2024-06-01",
+       "valor": 147.357122
+      },
+      {
+       "fecha": "2024-07-01",
+       "valor": 149.65170273202926
+      },
+      {
+       "fecha": "2024-08-01",
+       "valor": 147.28124857343758
+      },
+      {
+       "fecha": "2024-09-01",
+       "valor": 144.79669869183633
+      },
+      {
+       "fecha": "2024-10-01",
+       "valor": 148.1039399033316
+      },
       {
        "fecha": "2024-11-01",
        "valor": 148.178728670324
@@ -1923,13 +3597,13 @@
       }
      ],
      "resumen": {
-      "primer_valor": 148.1787,
+      "primer_valor": 152.5955,
       "ultimo_valor": 149.8836,
-      "valor_minimo": 139.3518,
+      "valor_minimo": 133.4645,
       "valor_maximo": 166.2441,
-      "promedio": 152.8372,
-      "variacion_total_pct": 1.1506,
-      "datos_count": 23,
+      "promedio": 150.1515,
+      "variacion_total_pct": -1.7772,
+      "datos_count": 40,
       "tendencia": "baja",
       "tendencia_ventana": "tendencia = últimos 5 puntos de la serie mostrada; variacion_total_pct = cambio entre el primer y el último valor de esa MISMA serie mostrada (no se aplicó ninguna transformación, ambos campos describen exactamente los mismos datos)"
      },
@@ -1968,6 +3642,30 @@
      },
      "datos": [
       {
+       "fecha": "2023-07-01",
+       "valor": 5.72603
+      },
+      {
+       "fecha": "2023-10-01",
+       "valor": 5.7
+      },
+      {
+       "fecha": "2024-01-01",
+       "valor": 7.7
+      },
+      {
+       "fecha": "2024-04-01",
+       "valor": 7.564413
+      },
+      {
+       "fecha": "2024-07-01",
+       "valor": 6.9
+      },
+      {
+       "fecha": "2024-10-01",
+       "valor": 6.4
+      },
+      {
        "fecha": "2025-01-01",
        "valor": 7.9
       },
@@ -1993,13 +3691,13 @@
       }
      ],
      "resumen": {
-      "primer_valor": 7.9,
+      "primer_valor": 5.726,
       "ultimo_valor": 7.9,
-      "valor_minimo": 6.6,
+      "valor_minimo": 5.7,
       "valor_maximo": 7.9,
-      "promedio": 7.546,
-      "variacion_total_pct": 0,
-      "datos_count": 6,
+      "promedio": 7.1056,
+      "variacion_total_pct": 37.9664,
+      "datos_count": 12,
       "tendencia": "sube",
       "tendencia_ventana": "tendencia = últimos 5 puntos de la serie mostrada; variacion_total_pct = cambio entre el primer y el último valor de esa MISMA serie mostrada (no se aplicó ninguna transformación, ambos campos describen exactamente los mismos datos)"
      },
@@ -2018,6 +3716,237 @@
       "via": "alias",
       "confianza": "alta"
      }
+    },
+    {
+     "serie_id": "rem:tipo_cambio_nominal",
+     "nombre": "Tipo de cambio nominal esperado, mayorista — pronóstico del REM (BCRA, mediana)",
+     "descripcion": "PRONÓSTICO, no dato observado: mediana del tipo de cambio nominal mayorista esperado (Comunicación A 3500, pesos por dólar, promedio del mes) según el Relevamiento de Expectativas de Mercado del BCRA. Cada punto es el mes PRONOSTICADO y toma el valor de la encuesta más reciente que lo pronosticó (para un mes pasado, la de ese mismo mes; para un mes futuro, la última publicada). El REM pronostica mes a mes hasta ~6 meses adelante. El dato observado es el dólar mayorista A 3500 (bcra:5, alias dolar_mayorista; dolar:mayorista es el cierre divisa de Ámbito, otra serie), nunca esta serie. Última encuesta incorporada: REM de noviembre 2026",
+     "fuente": "BCRA",
+     "frecuencia_original": "mensual",
+     "unidad": "Pesos por dólar (promedio mensual esperado)",
+     "activa": true,
+     "fecha_fin": "2027-05-01",
+     "dato_atrasado": false,
+     "frescura": null,
+     "datos": [
+      {
+       "fecha": "2023-06-01",
+       "valor": 248.1
+      },
+      {
+       "fecha": "2023-07-01",
+       "valor": 267.1
+      },
+      {
+       "fecha": "2023-08-01",
+       "valor": 286.1
+      },
+      {
+       "fecha": "2023-09-01",
+       "valor": 350
+      },
+      {
+       "fecha": "2023-10-01",
+       "valor": 350
+      },
+      {
+       "fecha": "2023-11-01",
+       "valor": 381.8
+      },
+      {
+       "fecha": "2023-12-01",
+       "valor": 590.2
+      },
+      {
+       "fecha": "2024-01-01",
+       "valor": 820.3
+      },
+      {
+       "fecha": "2024-02-01",
+       "valor": 839.7
+      },
+      {
+       "fecha": "2024-03-01",
+       "valor": 860
+      },
+      {
+       "fecha": "2024-04-01",
+       "valor": 876.3
+      },
+      {
+       "fecha": "2024-05-01",
+       "valor": 886.6
+      },
+      {
+       "fecha": "2024-06-01",
+       "valor": 904.3
+      },
+      {
+       "fecha": "2024-07-01",
+       "valor": 922.7
+      },
+      {
+       "fecha": "2024-08-01",
+       "valor": 942.5
+      },
+      {
+       "fecha": "2024-09-01",
+       "valor": 961.9
+      },
+      {
+       "fecha": "2024-10-01",
+       "valor": 981.6
+      },
+      {
+       "fecha": "2024-11-01",
+       "valor": 1001.1
+      },
+      {
+       "fecha": "2024-12-01",
+       "valor": 1021.4
+      },
+      {
+       "fecha": "2025-01-01",
+       "valor": 1041.9
+      },
+      {
+       "fecha": "2025-02-01",
+       "valor": 1054.5
+      },
+      {
+       "fecha": "2025-03-01",
+       "valor": 1068.9
+      },
+      {
+       "fecha": "2025-04-01",
+       "valor": 1080
+      },
+      {
+       "fecha": "2025-05-01",
+       "valor": 1170.6
+      },
+      {
+       "fecha": "2025-06-01",
+       "valor": 1167.5
+      },
+      {
+       "fecha": "2025-07-01",
+       "valor": 1207
+      },
+      {
+       "fecha": "2025-08-01",
+       "valor": 1315
+      },
+      {
+       "fecha": "2025-09-01",
+       "valor": 1362
+      },
+      {
+       "fecha": "2025-10-01",
+       "valor": 1440
+      },
+      {
+       "fecha": "2025-11-01",
+       "valor": 1462.60665
+      },
+      {
+       "fecha": "2025-12-01",
+       "valor": 1472.937367
+      },
+      {
+       "fecha": "2026-01-01",
+       "valor": 1484.3
+      },
+      {
+       "fecha": "2026-02-01",
+       "valor": 1475
+      },
+      {
+       "fecha": "2026-03-01",
+       "valor": 1428.788196
+      },
+      {
+       "fecha": "2026-04-01",
+       "valor": 1420
+      },
+      {
+       "fecha": "2026-05-01",
+       "valor": 1410
+      },
+      {
+       "fecha": "2026-06-01",
+       "valor": 1422
+      },
+      {
+       "fecha": "2026-07-01",
+       "valor": 1482
+      },
+      {
+       "fecha": "2026-08-01",
+       "valor": 1512.381372
+      },
+      {
+       "fecha": "2026-09-01",
+       "valor": 1530.397708
+      },
+      {
+       "fecha": "2026-10-01",
+       "valor": 1545.032036
+      },
+      {
+       "fecha": "2026-11-01",
+       "valor": 1558.481827
+      },
+      {
+       "fecha": "2026-12-01",
+       "valor": 1616
+      },
+      {
+       "fecha": "2027-01-01",
+       "valor": 1644.870774
+      },
+      {
+       "fecha": "2027-02-01",
+       "valor": 1674.347375
+      },
+      {
+       "fecha": "2027-03-01",
+       "valor": 1701.489842
+      },
+      {
+       "fecha": "2027-04-01",
+       "valor": 1729.786903
+      },
+      {
+       "fecha": "2027-05-01",
+       "valor": 1760.735459
+      }
+     ],
+     "resumen": {
+      "primer_valor": 248.1,
+      "ultimo_valor": 1760.7355,
+      "valor_minimo": 248.1,
+      "valor_maximo": 1760.7355,
+      "promedio": 1140.2137,
+      "variacion_total_pct": 609.6878,
+      "datos_count": 48,
+      "tendencia": "sube",
+      "tendencia_ventana": "tendencia = últimos 5 puntos de la serie mostrada; variacion_total_pct = cambio entre el primer y el último valor de esa MISMA serie mostrada (no se aplicó ninguna transformación, ambos campos describen exactamente los mismos datos)"
+     },
+     "representation_mode": "value",
+     "representation_mode_sugerido": null,
+     "origen": {
+      "descargado_el": "2026-12-11T05:45:04-03:00",
+      "fuente_web": "https://www.bcra.gob.ar/relevamiento-expectativas-mercado-rem/",
+      "archivos_origen": [],
+      "calculo": null
+     },
+     "resuelto_desde": {
+      "texto": "dolar_esperado",
+      "via": "alias",
+      "confianza": "alta"
+     },
+     "nota": "PRONÓSTICO, no dato observado: es la expectativa de los analistas que releva el REM del BCRA, no un valor medido. El dato observado es el dólar mayorista de referencia Com. A 3500 ('bcra:5', alias 'dolar_mayorista'; no 'dolar:mayorista', que es el cierre divisa de Ámbito), que es DIARIO: para compararlo con esta senda, que es el PROMEDIO del mes, pedilo con frecuencia='mensual' (colapso por promedio). La senda mensual del REM llega hasta ~6 meses adelante; más allá esta serie no tiene tipo de cambio esperado (el REM publica además el promedio esperado de diciembre, que no está expuesto como serie). Cada punto es el mes PRONOSTICADO: para un mes ya pasado es lo que esperaba la encuesta de ese mismo mes (nunca se corrige contra el valor que se midió después), y para un mes futuro es el pronóstico de la última encuesta publicada. OJO con `resumen`: como la serie termina en el futuro, `ultimo_valor` es el mes más LEJANO pronosticado (el más incierto) y `tendencia` describe el tramo proyectado, no el presente. Para un mes concreto, tomá su punto de `datos`. Última encuesta relevada: 2026-11-30."
     }
    ],
    "no_encontradas": [],
@@ -2025,12 +3954,12 @@
    "frecuencia_solicitada": null,
    "representation_mode": "value",
    "periodo": {
-    "desde": "2024-11-01",
+    "desde": "2023-06-01",
     "hasta": null
    },
    "warnings": [
     "Serie 'indec:143.3_NO_PR_2004_A_21' (emae_original): Esta serie se publica con 2-3 meses de rezago respecto al período que mide. Su último dato es de 2026-09-01 (hace 101 días): citá esa fecha, no lo presentes como valor actual.",
-    "Serie 'indec:45.2_ECTDT_0_T_33' (eph_continua_tasa_desempleo_total): se pidió desde 2024-11-01 pero los datos disponibles arrancan en 2025-01-01. El rango fue truncado.",
+    "Serie 'indec:45.2_ECTDT_0_T_33' (eph_continua_tasa_desempleo_total): se pidió desde 2023-06-01 pero los datos disponibles arrancan en 2023-07-01. El rango fue truncado.",
     "Los bloques aplican representation_mode distintos (pct_change, pct_change_year, value); el campo de nivel superior reporta el pedido 'value'. Leé representation_mode de cada serie."
    ]
   },
@@ -2053,6 +3982,125 @@
       "tipo_fecha": "estimada"
      },
      "datos": [
+      {
+       "fecha": "2023-06-01",
+       "valor": 27926,
+       "n_observaciones": 20,
+       "periodo_hasta": "2023-06-30",
+       "datos_hasta": "2023-06-30"
+      },
+      {
+       "fecha": "2023-07-01",
+       "valor": 24092,
+       "n_observaciones": 21,
+       "periodo_hasta": "2023-07-31",
+       "datos_hasta": "2023-07-31"
+      },
+      {
+       "fecha": "2023-08-01",
+       "valor": 27818,
+       "n_observaciones": 22,
+       "periodo_hasta": "2023-08-31",
+       "datos_hasta": "2023-08-31"
+      },
+      {
+       "fecha": "2023-09-01",
+       "valor": 26925,
+       "n_observaciones": 21,
+       "periodo_hasta": "2023-09-30",
+       "datos_hasta": "2023-09-29"
+      },
+      {
+       "fecha": "2023-10-01",
+       "valor": 22559,
+       "n_observaciones": 20,
+       "periodo_hasta": "2023-10-31",
+       "datos_hasta": "2023-10-31"
+      },
+      {
+       "fecha": "2023-11-01",
+       "valor": 21513,
+       "n_observaciones": 20,
+       "periodo_hasta": "2023-11-30",
+       "datos_hasta": "2023-11-30"
+      },
+      {
+       "fecha": "2023-12-01",
+       "valor": 23073,
+       "n_observaciones": 19,
+       "periodo_hasta": "2023-12-31",
+       "datos_hasta": "2023-12-29"
+      },
+      {
+       "fecha": "2024-01-01",
+       "valor": 27642,
+       "n_observaciones": 22,
+       "periodo_hasta": "2024-01-31",
+       "datos_hasta": "2024-01-31"
+      },
+      {
+       "fecha": "2024-02-01",
+       "valor": 26690,
+       "n_observaciones": 19,
+       "periodo_hasta": "2024-02-29",
+       "datos_hasta": "2024-02-29"
+      },
+      {
+       "fecha": "2024-03-01",
+       "valor": 27127,
+       "n_observaciones": 19,
+       "periodo_hasta": "2024-03-31",
+       "datos_hasta": "2024-03-27"
+      },
+      {
+       "fecha": "2024-04-01",
+       "valor": 27578,
+       "n_observaciones": 20,
+       "periodo_hasta": "2024-04-30",
+       "datos_hasta": "2024-04-30"
+      },
+      {
+       "fecha": "2024-05-01",
+       "valor": 28664,
+       "n_observaciones": 22,
+       "periodo_hasta": "2024-05-31",
+       "datos_hasta": "2024-05-31"
+      },
+      {
+       "fecha": "2024-06-01",
+       "valor": 29022,
+       "n_observaciones": 17,
+       "periodo_hasta": "2024-06-30",
+       "datos_hasta": "2024-06-28"
+      },
+      {
+       "fecha": "2024-07-01",
+       "valor": 26402,
+       "n_observaciones": 22,
+       "periodo_hasta": "2024-07-31",
+       "datos_hasta": "2024-07-31"
+      },
+      {
+       "fecha": "2024-08-01",
+       "valor": 26719,
+       "n_observaciones": 22,
+       "periodo_hasta": "2024-08-31",
+       "datos_hasta": "2024-08-30"
+      },
+      {
+       "fecha": "2024-09-01",
+       "valor": 27172,
+       "n_observaciones": 21,
+       "periodo_hasta": "2024-09-30",
+       "datos_hasta": "2024-09-30"
+      },
+      {
+       "fecha": "2024-10-01",
+       "valor": 28618,
+       "n_observaciones": 22,
+       "periodo_hasta": "2024-10-31",
+       "datos_hasta": "2024-10-31"
+      },
       {
        "fecha": "2024-11-01",
        "valor": 30214,
@@ -2238,13 +4286,13 @@
       }
      ],
      "resumen": {
-      "primer_valor": 30214,
+      "primer_valor": 27926,
       "ultimo_valor": 49321,
-      "valor_minimo": 24986,
+      "valor_minimo": 21513,
       "valor_maximo": 49321,
-      "promedio": 40542.1154,
-      "variacion_total_pct": 63.2389,
-      "datos_count": 26,
+      "promedio": 34968.2558,
+      "variacion_total_pct": 76.6132,
+      "datos_count": 43,
       "tendencia": "sube",
       "tendencia_ventana": "tendencia = últimos 5 puntos de la serie mostrada; variacion_total_pct = cambio entre el primer y el último valor de esa MISMA serie mostrada (no se aplicó ninguna transformación, ambos campos describen exactamente los mismos datos)"
      },
@@ -2271,9 +4319,9 @@
      "nota": "El BCRA publica esta serie con ~2 días hábiles de rezago — no es el cierre de hoy. Su último dato es del 2026-12-09 (hace 2 días): citá esa fecha, no lo presentes como valor actual."
     },
     {
-     "serie_id": "bcra:7",
-     "nombre": "Tasa de interés BADLAR de bancos privados",
-     "descripcion": "Tasa de interés BADLAR de bancos privados",
+     "serie_id": "bcra:1190",
+     "nombre": "Tasa de interés de depósitos a plazo fijo en pesos de personas humanas",
+     "descripcion": "Tasa de interés de depósitos a plazo fijo en pesos de personas humanas",
      "fuente": "BCRA",
      "frecuencia_original": "diaria",
      "unidad": "porcentaje_anual",
@@ -2282,189 +4330,308 @@
      "dato_atrasado": false,
      "frescura": {
       "estado": "al_dia",
-      "texto": "al día: el dato del 11 de diciembre se espera para el 17 de diciembre",
-      "fecha_esperada": "2026-12-17",
+      "texto": "al día: el dato del 11 de diciembre se espera para el 16 de diciembre",
+      "fecha_esperada": "2026-12-16",
       "tipo_fecha": "estimada"
      },
      "datos": [
       {
+       "fecha": "2023-06-01",
+       "valor": 96.57,
+       "n_observaciones": 20,
+       "periodo_hasta": "2023-06-30",
+       "datos_hasta": "2023-06-30"
+      },
+      {
+       "fecha": "2023-07-01",
+       "valor": 96.54,
+       "n_observaciones": 21,
+       "periodo_hasta": "2023-07-31",
+       "datos_hasta": "2023-07-31"
+      },
+      {
+       "fecha": "2023-08-01",
+       "valor": 117.39,
+       "n_observaciones": 22,
+       "periodo_hasta": "2023-08-31",
+       "datos_hasta": "2023-08-31"
+      },
+      {
+       "fecha": "2023-09-01",
+       "valor": 117.35,
+       "n_observaciones": 21,
+       "periodo_hasta": "2023-09-30",
+       "datos_hasta": "2023-09-29"
+      },
+      {
+       "fecha": "2023-10-01",
+       "valor": 132.3,
+       "n_observaciones": 20,
+       "periodo_hasta": "2023-10-31",
+       "datos_hasta": "2023-10-31"
+      },
+      {
+       "fecha": "2023-11-01",
+       "valor": 132.38,
+       "n_observaciones": 20,
+       "periodo_hasta": "2023-11-30",
+       "datos_hasta": "2023-11-30"
+      },
+      {
+       "fecha": "2023-12-01",
+       "valor": 109.82,
+       "n_observaciones": 19,
+       "periodo_hasta": "2023-12-31",
+       "datos_hasta": "2023-12-29"
+      },
+      {
+       "fecha": "2024-01-01",
+       "valor": 109.7,
+       "n_observaciones": 22,
+       "periodo_hasta": "2024-01-31",
+       "datos_hasta": "2024-01-31"
+      },
+      {
+       "fecha": "2024-02-01",
+       "valor": 109.77,
+       "n_observaciones": 19,
+       "periodo_hasta": "2024-02-29",
+       "datos_hasta": "2024-02-29"
+      },
+      {
+       "fecha": "2024-03-01",
+       "valor": 70.02,
+       "n_observaciones": 19,
+       "periodo_hasta": "2024-03-31",
+       "datos_hasta": "2024-03-27"
+      },
+      {
+       "fecha": "2024-04-01",
+       "valor": 49.24,
+       "n_observaciones": 20,
+       "periodo_hasta": "2024-04-30",
+       "datos_hasta": "2024-04-30"
+      },
+      {
+       "fecha": "2024-05-01",
+       "valor": 30.4,
+       "n_observaciones": 22,
+       "periodo_hasta": "2024-05-31",
+       "datos_hasta": "2024-05-31"
+      },
+      {
+       "fecha": "2024-06-01",
+       "valor": 32.31,
+       "n_observaciones": 17,
+       "periodo_hasta": "2024-06-30",
+       "datos_hasta": "2024-06-28"
+      },
+      {
+       "fecha": "2024-07-01",
+       "valor": 35.23,
+       "n_observaciones": 22,
+       "periodo_hasta": "2024-07-31",
+       "datos_hasta": "2024-07-31"
+      },
+      {
+       "fecha": "2024-08-01",
+       "valor": 35.78,
+       "n_observaciones": 22,
+       "periodo_hasta": "2024-08-31",
+       "datos_hasta": "2024-08-30"
+      },
+      {
+       "fecha": "2024-09-01",
+       "valor": 36.47,
+       "n_observaciones": 21,
+       "periodo_hasta": "2024-09-30",
+       "datos_hasta": "2024-09-30"
+      },
+      {
+       "fecha": "2024-10-01",
+       "valor": 37.37,
+       "n_observaciones": 22,
+       "periodo_hasta": "2024-10-31",
+       "datos_hasta": "2024-10-31"
+      },
+      {
        "fecha": "2024-11-01",
-       "valor": 36.5,
+       "valor": 32.93,
        "n_observaciones": 19,
        "periodo_hasta": "2024-11-30",
        "datos_hasta": "2024-11-29"
       },
       {
        "fecha": "2024-12-01",
-       "valor": 31.9375,
+       "valor": 29.82,
        "n_observaciones": 19,
        "periodo_hasta": "2024-12-31",
        "datos_hasta": "2024-12-30"
       },
       {
        "fecha": "2025-01-01",
-       "valor": 29.3125,
+       "valor": 27.22,
        "n_observaciones": 22,
        "periodo_hasta": "2025-01-31",
        "datos_hasta": "2025-01-31"
       },
       {
        "fecha": "2025-02-01",
-       "valor": 28.1875,
+       "valor": 26.16,
        "n_observaciones": 20,
        "periodo_hasta": "2025-02-28",
        "datos_hasta": "2025-02-28"
       },
       {
        "fecha": "2025-03-01",
-       "valor": 30.1875,
+       "valor": 28.17,
        "n_observaciones": 18,
        "periodo_hasta": "2025-03-31",
        "datos_hasta": "2025-03-31"
       },
       {
        "fecha": "2025-04-01",
-       "valor": 33,
+       "valor": 31.81,
        "n_observaciones": 19,
        "periodo_hasta": "2025-04-30",
        "datos_hasta": "2025-04-30"
       },
       {
        "fecha": "2025-05-01",
-       "valor": 31.8125,
+       "valor": 30.92,
        "n_observaciones": 20,
        "periodo_hasta": "2025-05-31",
        "datos_hasta": "2025-05-30"
       },
       {
        "fecha": "2025-06-01",
-       "valor": 32,
+       "valor": 30.91,
        "n_observaciones": 19,
        "periodo_hasta": "2025-06-30",
        "datos_hasta": "2025-06-30"
       },
       {
        "fecha": "2025-07-01",
-       "valor": 36.8125,
+       "valor": 32.22,
        "n_observaciones": 22,
        "periodo_hasta": "2025-07-31",
        "datos_hasta": "2025-07-31"
       },
       {
        "fecha": "2025-08-01",
-       "valor": 58,
+       "valor": 48.24,
        "n_observaciones": 20,
        "periodo_hasta": "2025-08-31",
        "datos_hasta": "2025-08-29"
       },
       {
        "fecha": "2025-09-01",
-       "valor": 41,
+       "valor": 37.53,
        "n_observaciones": 22,
        "periodo_hasta": "2025-09-30",
        "datos_hasta": "2025-09-30"
       },
       {
        "fecha": "2025-10-01",
-       "valor": 37.1875,
+       "valor": 35.66,
        "n_observaciones": 22,
        "periodo_hasta": "2025-10-31",
        "datos_hasta": "2025-10-31"
       },
       {
        "fecha": "2025-11-01",
-       "valor": 29.9375,
+       "valor": 28.26,
        "n_observaciones": 17,
        "periodo_hasta": "2025-11-30",
        "datos_hasta": "2025-11-28"
       },
       {
        "fecha": "2025-12-01",
-       "valor": 26.6875,
+       "valor": 24.53,
        "n_observaciones": 19,
        "periodo_hasta": "2025-12-31",
        "datos_hasta": "2025-12-30"
       },
       {
        "fecha": "2026-01-01",
-       "valor": 31.1875,
+       "valor": 27.36,
        "n_observaciones": 21,
        "periodo_hasta": "2026-01-31",
        "datos_hasta": "2026-01-30"
       },
       {
        "fecha": "2026-02-01",
-       "valor": 29.5,
+       "valor": 26.82,
        "n_observaciones": 18,
        "periodo_hasta": "2026-02-28",
        "datos_hasta": "2026-02-27"
       },
       {
        "fecha": "2026-03-01",
-       "valor": 25.375,
+       "valor": 23.78,
        "n_observaciones": 20,
        "periodo_hasta": "2026-03-31",
        "datos_hasta": "2026-03-31"
       },
       {
        "fecha": "2026-04-01",
-       "valor": 20.875,
+       "valor": 19.32,
        "n_observaciones": 20,
        "periodo_hasta": "2026-04-30",
        "datos_hasta": "2026-04-30"
       },
       {
        "fecha": "2026-05-01",
-       "valor": 20.625,
+       "valor": 18.96,
        "n_observaciones": 19,
        "periodo_hasta": "2026-05-31",
        "datos_hasta": "2026-05-29"
       },
       {
        "fecha": "2026-06-01",
-       "valor": 21,
+       "valor": 19.2,
        "n_observaciones": 21,
        "periodo_hasta": "2026-06-30",
        "datos_hasta": "2026-06-30"
       },
       {
        "fecha": "2026-07-01",
-       "valor": 21.625,
+       "valor": 19.15,
        "n_observaciones": 21,
        "periodo_hasta": "2026-07-31",
        "datos_hasta": "2026-07-31"
       },
       {
        "fecha": "2026-08-01",
-       "valor": 23,
+       "valor": 20.11,
        "n_observaciones": 20,
        "periodo_hasta": "2026-08-31",
        "datos_hasta": "2026-08-31"
       },
       {
        "fecha": "2026-09-01",
-       "valor": 22.8125,
+       "valor": 19.86,
        "n_observaciones": 22,
        "periodo_hasta": "2026-09-30",
        "datos_hasta": "2026-09-30"
       },
       {
        "fecha": "2026-10-01",
-       "valor": 22.75,
+       "valor": 20.16,
        "n_observaciones": 21,
        "periodo_hasta": "2026-10-31",
        "datos_hasta": "2026-10-30"
       },
       {
        "fecha": "2026-11-01",
-       "valor": 22.125,
+       "valor": 20.21,
        "n_observaciones": 17,
        "periodo_hasta": "2026-11-30",
        "datos_hasta": "2026-11-30"
       },
       {
        "fecha": "2026-12-01",
-       "valor": 23.5,
+       "valor": 20.67,
        "n_observaciones": 6,
        "periodo_hasta": "2026-12-31",
        "datos_hasta": "2026-12-10",
@@ -2472,14 +4639,14 @@
       }
      ],
      "resumen": {
-      "primer_valor": 36.5,
-      "ultimo_valor": 23.5,
-      "valor_minimo": 20.625,
-      "valor_maximo": 58,
-      "promedio": 29.4976,
-      "variacion_total_pct": -35.6164,
-      "datos_count": 26,
-      "tendencia": "estable",
+      "primer_valor": 96.57,
+      "ultimo_valor": 20.67,
+      "valor_minimo": 18.96,
+      "valor_maximo": 132.38,
+      "promedio": 47.6423,
+      "variacion_total_pct": -78.5958,
+      "datos_count": 43,
+      "tendencia": "sube",
       "tendencia_ventana": "tendencia = últimos 5 puntos de la serie mostrada; variacion_total_pct = cambio entre el primer y el último valor de esa MISMA serie mostrada (no se aplicó ninguna transformación, ambos campos describen exactamente los mismos datos)"
      },
      "representation_mode": "value",
@@ -2488,21 +4655,373 @@
       "descargado_el": "2026-12-11T18:03:56-03:00",
       "fuente_web": "https://www.bcra.gob.ar/PublicacionesEstadisticas/Principales_variables.asp",
       "archivos_origen": [
-       "https://api.bcra.gob.ar/estadisticas/v4.0/Monetarias/7"
+       "https://api.bcra.gob.ar/estadisticas/v4.0/Monetarias/1190"
       ],
       "calculo": {
        "operacion": "Calculada por Argentina Data a partir de la serie publicada por el organismo: pasada a frecuencia mensual tomando el último valor de cada período.",
        "series_origen": [
-        "bcra:7"
+        "bcra:1190"
        ]
       }
      },
      "resuelto_desde": {
-      "texto": "badlar",
+      "texto": "bcra:1190",
+      "via": "id",
+      "confianza": "alta"
+     }
+    },
+    {
+     "serie_id": "bcra:31",
+     "nombre": "Unidad de valor adquisitivo (base 31.3.16=14.05)",
+     "descripcion": "Unidad de valor adquisitivo (base 31.3.16=14.05)",
+     "fuente": "BCRA",
+     "frecuencia_original": "diaria",
+     "unidad": "pesos",
+     "activa": true,
+     "fecha_fin": "2026-12-15",
+     "dato_atrasado": false,
+     "frescura": {
+      "estado": "al_dia",
+      "texto": "al día: el BCRA ya publicó el valor oficial hasta el 15 de diciembre (lo calcula por adelantado)",
+      "fecha_esperada": "2026-12-16",
+      "tipo_fecha": "estimada"
+     },
+     "datos": [
+      {
+       "fecha": "2023-06-01",
+       "valor": 272.76,
+       "n_observaciones": 30,
+       "periodo_hasta": "2023-06-30",
+       "datos_hasta": "2023-06-30"
+      },
+      {
+       "fecha": "2023-07-01",
+       "valor": 290.93,
+       "n_observaciones": 31,
+       "periodo_hasta": "2023-07-31",
+       "datos_hasta": "2023-07-31"
+      },
+      {
+       "fecha": "2023-08-01",
+       "valor": 309.97,
+       "n_observaciones": 31,
+       "periodo_hasta": "2023-08-31",
+       "datos_hasta": "2023-08-31"
+      },
+      {
+       "fecha": "2023-09-01",
+       "valor": 337.84,
+       "n_observaciones": 30,
+       "periodo_hasta": "2023-09-30",
+       "datos_hasta": "2023-09-30"
+      },
+      {
+       "fecha": "2023-10-01",
+       "valor": 380.98,
+       "n_observaciones": 31,
+       "periodo_hasta": "2023-10-31",
+       "datos_hasta": "2023-10-31"
+      },
+      {
+       "fecha": "2023-11-01",
+       "valor": 420.6,
+       "n_observaciones": 30,
+       "periodo_hasta": "2023-11-30",
+       "datos_hasta": "2023-11-30"
+      },
+      {
+       "fecha": "2023-12-01",
+       "valor": 463.4,
+       "n_observaciones": 31,
+       "periodo_hasta": "2023-12-31",
+       "datos_hasta": "2023-12-31"
+      },
+      {
+       "fecha": "2024-01-01",
+       "valor": 552.55,
+       "n_observaciones": 31,
+       "periodo_hasta": "2024-01-31",
+       "datos_hasta": "2024-01-31"
+      },
+      {
+       "fecha": "2024-02-01",
+       "valor": 675.7,
+       "n_observaciones": 29,
+       "periodo_hasta": "2024-02-29",
+       "datos_hasta": "2024-02-29"
+      },
+      {
+       "fecha": "2024-03-01",
+       "valor": 786.1,
+       "n_observaciones": 31,
+       "periodo_hasta": "2024-03-31",
+       "datos_hasta": "2024-03-31"
+      },
+      {
+       "fecha": "2024-04-01",
+       "valor": 890.49,
+       "n_observaciones": 30,
+       "periodo_hasta": "2024-04-30",
+       "datos_hasta": "2024-04-30"
+      },
+      {
+       "fecha": "2024-05-01",
+       "valor": 980.68,
+       "n_observaciones": 31,
+       "periodo_hasta": "2024-05-31",
+       "datos_hasta": "2024-05-31"
+      },
+      {
+       "fecha": "2024-06-01",
+       "valor": 1042.74,
+       "n_observaciones": 30,
+       "periodo_hasta": "2024-06-30",
+       "datos_hasta": "2024-06-30"
+      },
+      {
+       "fecha": "2024-07-01",
+       "valor": 1090.82,
+       "n_observaciones": 31,
+       "periodo_hasta": "2024-07-31",
+       "datos_hasta": "2024-07-31"
+      },
+      {
+       "fecha": "2024-08-01",
+       "valor": 1137.82,
+       "n_observaciones": 31,
+       "periodo_hasta": "2024-08-31",
+       "datos_hasta": "2024-08-31"
+      },
+      {
+       "fecha": "2024-09-01",
+       "valor": 1180.35,
+       "n_observaciones": 30,
+       "periodo_hasta": "2024-09-30",
+       "datos_hasta": "2024-09-30"
+      },
+      {
+       "fecha": "2024-10-01",
+       "valor": 1230.16,
+       "n_observaciones": 31,
+       "periodo_hasta": "2024-10-31",
+       "datos_hasta": "2024-10-31"
+      },
+      {
+       "fecha": "2024-11-01",
+       "valor": 1267.86,
+       "n_observaciones": 30,
+       "periodo_hasta": "2024-11-30",
+       "datos_hasta": "2024-11-30"
+      },
+      {
+       "fecha": "2024-12-01",
+       "valor": 1300.85,
+       "n_observaciones": 31,
+       "periodo_hasta": "2024-12-31",
+       "datos_hasta": "2024-12-31"
+      },
+      {
+       "fecha": "2025-01-01",
+       "valor": 1333.96,
+       "n_observaciones": 31,
+       "periodo_hasta": "2025-01-31",
+       "datos_hasta": "2025-01-31"
+      },
+      {
+       "fecha": "2025-02-01",
+       "valor": 1365.1,
+       "n_observaciones": 28,
+       "periodo_hasta": "2025-02-28",
+       "datos_hasta": "2025-02-28"
+      },
+      {
+       "fecha": "2025-03-01",
+       "valor": 1396,
+       "n_observaciones": 31,
+       "periodo_hasta": "2025-03-31",
+       "datos_hasta": "2025-03-31"
+      },
+      {
+       "fecha": "2025-04-01",
+       "valor": 1439.56,
+       "n_observaciones": 30,
+       "periodo_hasta": "2025-04-30",
+       "datos_hasta": "2025-04-30"
+      },
+      {
+       "fecha": "2025-05-01",
+       "valor": 1487.47,
+       "n_observaciones": 31,
+       "periodo_hasta": "2025-05-31",
+       "datos_hasta": "2025-05-31"
+      },
+      {
+       "fecha": "2025-06-01",
+       "valor": 1517.83,
+       "n_observaciones": 30,
+       "periodo_hasta": "2025-06-30",
+       "datos_hasta": "2025-06-30"
+      },
+      {
+       "fecha": "2025-07-01",
+       "valor": 1543.26,
+       "n_observaciones": 31,
+       "periodo_hasta": "2025-07-31",
+       "datos_hasta": "2025-07-31"
+      },
+      {
+       "fecha": "2025-08-01",
+       "valor": 1569.24,
+       "n_observaciones": 31,
+       "periodo_hasta": "2025-08-31",
+       "datos_hasta": "2025-08-31"
+      },
+      {
+       "fecha": "2025-09-01",
+       "valor": 1599.5,
+       "n_observaciones": 30,
+       "periodo_hasta": "2025-09-30",
+       "datos_hasta": "2025-09-30"
+      },
+      {
+       "fecha": "2025-10-01",
+       "valor": 1631.97,
+       "n_observaciones": 31,
+       "periodo_hasta": "2025-10-31",
+       "datos_hasta": "2025-10-31"
+      },
+      {
+       "fecha": "2025-11-01",
+       "valor": 1665.91,
+       "n_observaciones": 30,
+       "periodo_hasta": "2025-11-30",
+       "datos_hasta": "2025-11-30"
+      },
+      {
+       "fecha": "2025-12-01",
+       "valor": 1707.79,
+       "n_observaciones": 31,
+       "periodo_hasta": "2025-12-31",
+       "datos_hasta": "2025-12-31"
+      },
+      {
+       "fecha": "2026-01-01",
+       "valor": 1752.97,
+       "n_observaciones": 31,
+       "periodo_hasta": "2026-01-31",
+       "datos_hasta": "2026-01-31"
+      },
+      {
+       "fecha": "2026-02-01",
+       "valor": 1800.05,
+       "n_observaciones": 28,
+       "periodo_hasta": "2026-02-28",
+       "datos_hasta": "2026-02-28"
+      },
+      {
+       "fecha": "2026-03-01",
+       "valor": 1855.18,
+       "n_observaciones": 31,
+       "periodo_hasta": "2026-03-31",
+       "datos_hasta": "2026-03-31"
+      },
+      {
+       "fecha": "2026-04-01",
+       "valor": 1912.36,
+       "n_observaciones": 30,
+       "periodo_hasta": "2026-04-30",
+       "datos_hasta": "2026-04-30"
+      },
+      {
+       "fecha": "2026-05-01",
+       "valor": 1969.47,
+       "n_observaciones": 31,
+       "periodo_hasta": "2026-05-31",
+       "datos_hasta": "2026-05-31"
+      },
+      {
+       "fecha": "2026-06-01",
+       "valor": 2016.85,
+       "n_observaciones": 30,
+       "periodo_hasta": "2026-06-30",
+       "datos_hasta": "2026-06-30"
+      },
+      {
+       "fecha": "2026-07-01",
+       "valor": 2057.99,
+       "n_observaciones": 31,
+       "periodo_hasta": "2026-07-31",
+       "datos_hasta": "2026-07-31"
+      },
+      {
+       "fecha": "2026-08-01",
+       "valor": 2096.27,
+       "n_observaciones": 31,
+       "periodo_hasta": "2026-08-31",
+       "datos_hasta": "2026-08-31"
+      },
+      {
+       "fecha": "2026-09-01",
+       "valor": 2138.48,
+       "n_observaciones": 30,
+       "periodo_hasta": "2026-09-30",
+       "datos_hasta": "2026-09-30"
+      },
+      {
+       "fecha": "2026-10-01",
+       "valor": 2177.53,
+       "n_observaciones": 31,
+       "periodo_hasta": "2026-10-31",
+       "datos_hasta": "2026-10-31"
+      },
+      {
+       "fecha": "2026-11-01",
+       "valor": 2218.01,
+       "n_observaciones": 30,
+       "periodo_hasta": "2026-11-30",
+       "datos_hasta": "2026-11-30"
+      },
+      {
+       "fecha": "2026-12-01",
+       "valor": 2239.02,
+       "n_observaciones": 11,
+       "periodo_hasta": "2026-12-31",
+       "datos_hasta": "2026-12-11",
+       "periodo_incompleto": true
+      }
+     ],
+     "resumen": {
+      "primer_valor": 272.76,
+      "ultimo_valor": 2239.02,
+      "valor_minimo": 272.76,
+      "valor_maximo": 2239.02,
+      "promedio": 1328.0086,
+      "variacion_total_pct": 720.8755,
+      "datos_count": 43,
+      "tendencia": "sube",
+      "tendencia_ventana": "tendencia = últimos 5 puntos de la serie mostrada; variacion_total_pct = cambio entre el primer y el último valor de esa MISMA serie mostrada (no se aplicó ninguna transformación, ambos campos describen exactamente los mismos datos)"
+     },
+     "representation_mode": "value",
+     "representation_mode_sugerido": null,
+     "origen": {
+      "descargado_el": "2026-12-11T04:30:01-03:00",
+      "fuente_web": "https://www.bcra.gob.ar/PublicacionesEstadisticas/Principales_variables.asp",
+      "archivos_origen": [
+       "https://api.bcra.gob.ar/estadisticas/v4.0/Monetarias/31"
+      ],
+      "calculo": {
+       "operacion": "Calculada por Argentina Data a partir de la serie publicada por el organismo: pasada a frecuencia mensual tomando el último valor de cada período.",
+       "series_origen": [
+        "bcra:31"
+       ]
+      }
+     },
+     "resuelto_desde": {
+      "texto": "uva",
       "via": "alias",
       "confianza": "alta"
      },
-     "nota": "El BCRA publica esta serie con ~1 día hábil de rezago — no es el cierre de hoy. Su último dato es del 2026-12-10 (hace 1 día): citá esa fecha, no lo presentes como valor actual."
+     "nota": "Valor oficial del BCRA. El sábado, el domingo y el lunes la UVA repite el mismo valor, y el día después de un feriado también repite: el BCRA la calcula con el CER del día hábil bancario anterior (14,05 × CER del día hábil anterior / CER del 31/3/2016, Com. \"A\" 6069), y esos tres días tienen el mismo día hábil anterior, normalmente el viernes. El martes el salto junta esos días. Para una cuota o un plazo fijo UVA se usa el valor publicado para esa fecha, aunque repita. El BCRA ya publicó el valor oficial hasta el 2026-12-15 (lo calcula por adelantado; no es una proyección). Estos datos llegan hasta hoy (2026-12-11), así que el último valor es el vigente; para los siguientes pedí fecha_hasta='2026-12-15'."
     }
    ],
    "no_encontradas": [],
@@ -2510,14 +5029,14 @@
    "frecuencia_solicitada": "mensual",
    "representation_mode": "value",
    "periodo": {
-    "desde": "2024-11-01",
+    "desde": "2023-06-01",
     "hasta": null
    },
    "warnings": [
     "Serie 'bcra:1' (Reservas internacionales): El BCRA publica esta serie con ~2 días hábiles de rezago — no es el cierre de hoy. Su último dato es del 2026-12-09 (hace 2 días): citá esa fecha, no lo presentes como valor actual.",
-    "Serie 'bcra:7' (Tasa de interés BADLAR de bancos privados): El BCRA publica esta serie con ~1 día hábil de rezago — no es el cierre de hoy. Su último dato es del 2026-12-10 (hace 1 día): citá esa fecha, no lo presentes como valor actual.",
     "Serie 'bcra:1' (Reservas internacionales): un período del colapso a mensual no está cubierto entero — diciembre 2026: datos del 2026-12-01 al 2026-12-09. Ese punto trae periodo_incompleto=true (datos_hasta dice hasta dónde llega) y su valor resume sólo lo que entró: no es el dato del período completo ni es comparable con los períodos enteros. Al citarlo, decí qué tramo cubre (p. ej. \"acumulada enero-septiembre\", no \"la del año\").",
-    "Serie 'bcra:7' (Tasa de interés BADLAR de bancos privados): un período del colapso a mensual no está cubierto entero — diciembre 2026: datos del 2026-12-01 al 2026-12-10. Ese punto trae periodo_incompleto=true (datos_hasta dice hasta dónde llega) y su valor resume sólo lo que entró: no es el dato del período completo ni es comparable con los períodos enteros. Al citarlo, decí qué tramo cubre (p. ej. \"acumulada enero-septiembre\", no \"la del año\")."
+    "Serie 'bcra:1190' (Tasa de interés de depósitos a plazo fijo en pesos de personas humanas): un período del colapso a mensual no está cubierto entero — diciembre 2026: datos del 2026-12-01 al 2026-12-10. Ese punto trae periodo_incompleto=true (datos_hasta dice hasta dónde llega) y su valor resume sólo lo que entró: no es el dato del período completo ni es comparable con los períodos enteros. Al citarlo, decí qué tramo cubre (p. ej. \"acumulada enero-septiembre\", no \"la del año\").",
+    "Serie 'bcra:31' (Unidad de valor adquisitivo (base 31.3.16=14.05)): un período del colapso a mensual no está cubierto entero — diciembre 2026: datos del 2026-12-01 al 2026-12-11. Ese punto trae periodo_incompleto=true (datos_hasta dice hasta dónde llega) y su valor resume sólo lo que entró: no es el dato del período completo ni es comparable con los períodos enteros. Al citarlo, decí qué tramo cubre (p. ej. \"acumulada enero-septiembre\", no \"la del año\")."
    ]
   }
  }

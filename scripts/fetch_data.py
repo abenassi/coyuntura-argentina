@@ -8,7 +8,7 @@ Uso:
     export ARGENTINA_DATA_API_KEY=tu_key
     python scripts/fetch_data.py
 
-Cada corrida hace 6 consultas (entra de sobra en el plan gratis, 20 por día).
+Cada corrida hace 7 consultas (entra de sobra en el plan gratis, 20 por día).
 Para sumar o cambiar indicadores, editá la lista CONSULTAS de abajo.
 """
 from __future__ import annotations
@@ -33,24 +33,31 @@ def _desde(meses: int) -> str:
     return f"{y}-{m:02d}"
 
 
+# Meses de historia: el comparador de ahorro deja elegir hasta 36 meses hacia atrás desde el
+# último mes con inflación publicada (que va uno o dos meses detrás de hoy).
+HISTORIA = 42
+
 # nombre en el snapshot -> (tool del MCP, argumentos)
 CONSULTAS = {
     # Panorama: EMAE, industria, construcción, consumo, empleo, salario real, IPC.
     "coyuntura": ("coyuntura_economica", {}),
     # Todas las cotizaciones del dólar de hoy.
     "cotizaciones": ("dolar_cotizaciones", {}),
-    # Dólar blue y oficial, cierre de cada mes, últimos 2 años.
-    "blue": ("dolar_historico", {"tipo": "blue", "fecha_desde": _desde(25) + "-01",
+    # Dólar blue, oficial y MEP, cierre de cada mes.
+    "blue": ("dolar_historico", {"tipo": "blue", "fecha_desde": _desde(HISTORIA) + "-01",
                                  "frecuencia": "mensual", "funcion_colapso": "last"}),
-    "oficial": ("dolar_historico", {"tipo": "oficial", "fecha_desde": _desde(25) + "-01",
+    "oficial": ("dolar_historico", {"tipo": "oficial", "fecha_desde": _desde(HISTORIA) + "-01",
                                     "frecuencia": "mensual", "funcion_colapso": "last"}),
-    # Series mensuales y trimestrales.
+    "mep": ("dolar_historico", {"tipo": "mep", "fecha_desde": _desde(HISTORIA) + "-01",
+                                "frecuencia": "mensual", "funcion_colapso": "last"}),
+    # Series mensuales y trimestrales (inflación esperada y dólar esperado: REM del BCRA).
     "series_mensuales": ("series", {
         "ids": ["inflacion", "inflacion_interanual", "inflacion_nucleo",
-                "inflacion_esperada", "emae", "desempleo"],
-        "fecha_desde": _desde(25)}),
-    # Series diarias del BCRA, pasadas a fin de mes.
-    "series_diarias": ("series", {"ids": ["reservas", "badlar"], "fecha_desde": _desde(25),
+                "inflacion_esperada", "emae", "desempleo", "dolar_esperado"],
+        "fecha_desde": _desde(HISTORIA)}),
+    # Series diarias del BCRA, pasadas a fin de mes: reservas, tasa de plazo fijo en pesos
+    # de personas humanas (TNA) y UVA.
+    "series_diarias": ("series", {"ids": ["reservas", "bcra:1190", "uva"], "fecha_desde": _desde(HISTORIA),
                                   "frecuencia": "mensual", "funcion_colapso": "last"}),
 }
 
