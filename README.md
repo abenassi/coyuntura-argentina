@@ -25,17 +25,18 @@ doble clic. Se actualiza sola todos los días con GitHub Actions y se publica en
 - [Para el agente: cómo replicar y modificar este tablero](#para-el-agente-cómo-replicar-y-modificar-este-tablero)
 - [Cómo está hecho](#cómo-está-hecho)
 - [La sección de ahorro](#la-sección-dónde-rindieron-más-100000)
+- [La sección «¿Cuántas veces le ganó a la inflación?»](#la-sección-cuántas-veces-le-ganó-a-la-inflación)
 - [Fuentes y aviso](#fuentes-y-aviso)
 
 ## Qué plan de Argentina Data necesitás
 
-Cada actualización hace **7 consultas** al MCP, con estas cuatro herramientas:
+Cada actualización hace **10 consultas** al MCP, con estas cuatro herramientas:
 
 | Herramienta | Para qué la usa el tablero | Canal | Plan |
 |---|---|---|---|
 | `dolar_cotizaciones` | cotizaciones del dólar de hoy | estable | Gratis |
-| `dolar_historico` | blue, oficial y MEP a fin de cada mes (3 consultas) | estable | Gratis |
-| `series` | inflación, actividad, desempleo, expectativas, reservas, tasas, UVA (2 consultas) | estable | Gratis |
+| `dolar_historico` | blue, oficial y MEP a fin de cada mes, y blue y MEP desde 2016 y 2020 (5 consultas) | estable | Gratis |
+| `series` | inflación, actividad, desempleo, expectativas, reservas, tasas, UVA; y la historia larga de inflación, tasa y UVA desde 2016 (3 consultas) | estable | Gratis |
 | `coyuntura_economica` | el «termómetro»: la tabla de actividad, industria, construcción, consumo, empleo, salario real e inflación, y el recuadro de actividad de arriba | **beta** | **Pro** |
 
 - **Con el plan Pro** (canal beta) anda todo tal cual. El precio está en
@@ -114,7 +115,7 @@ python scripts/build.py        # arma site/index.html con los datos guardados (s
 open site/index.html           # o abrilo con doble clic
 
 export ARGENTINA_DATA_API_KEY=tu_key   # solo si querés traer datos nuevos
-python scripts/fetch_data.py           # actualiza data/snapshot.json (7 consultas)
+python scripts/fetch_data.py           # actualiza data/snapshot.json (10 consultas)
 ```
 
 ## Pedile cambios a un agente
@@ -236,8 +237,9 @@ hasta el último mes con inflación publicada por el INDEC:
 - **Plazo fijo tradicional:** a 30 días, renovado cada mes con la tasa de plazo fijo en pesos de
   personas humanas del cierre del mes anterior (`bcra:1190`, TNA). La tasa `bcra:1213` no sirve: no
   es una TNA en pesos (da 1 o 2%).
-- **Plazo fijo UVA:** la UVA (`bcra:31`) más un 1% anual por encima (supuesto: lo que suelen pagar los
-  bancos). Mínimo 90 días, así que el período más corto es de 3 meses.
+- **Plazo fijo UVA:** la UVA (`bcra:31`) más una tasa extra anual que elige el lector, de 0% a 4%
+  (arranca en 2%; según el banco, el UVA paga entre 0% y 4% además de la UVA). El mismo control mueve
+  la sección de abajo. Mínimo 90 días, así que el período más corto es de 3 meses.
 - **Dólar:** se compra al precio de venta y se vende al de compra (el MEP trae un solo precio).
 - **Inflación:** IPC nacional del INDEC encadenado mes a mes.
 - **Hacia adelante:** inflación y dólar mayorista esperados del REM del BCRA (`inflacion_esperada`,
@@ -245,6 +247,35 @@ hasta el último mes con inflación publicada por el INDEC:
 
 Para eso `data/snapshot.json` guarda 42 meses de historia de las series mensuales, del dólar (blue,
 oficial y MEP) y de las series diarias del BCRA pasadas a fin de mes.
+
+## La sección «¿Cuántas veces le ganó a la inflación?»
+
+Debajo de la de ahorro. En vez de un solo período, mira todas las **ventanas móviles**: entrar a fin
+de cualquier mes desde abril de 2020 y salir 3, 6, 12 o 24 meses después. Para cada opción (plazo
+fijo, plazo fijo UVA, dólar MEP y blue; el oficial no) cuenta en cuántas ventanas le ganó a la
+inflación por más de 1%, en cuántas quedó pareja (±1%) y en cuántas perdió, y en cuántas ninguna
+terminó arriba de la inflación. Muestra:
+
+- una matriz opción × plazo (en el celular, de a dos plazos por fila), que resalta la columna del
+  plazo elegido en la sección de ahorro;
+- una tira por plazo con qué opción rindió más según el mes de entrada (pálida si ninguna le ganó a
+  la inflación), con marcas en la devaluación de diciembre de 2023 y la baja de la inflación de 2024;
+- el duelo plazo fijo UVA contra plazo fijo común;
+- el título y la bajada se escriben solos con una escala fija: «en todas las N veces», «casi siempre»
+  (90% o más y ninguna derrota de más de 5 puntos), «la mayoría de las veces» (75% o más) o «depende de
+  cuándo entraste». Nunca dice «conviene» ni recomienda;
+- avisos y, en «Para curiosos», el peor, el mediano y el mejor caso, los 6 duelos de a pares y la
+  misma matriz desde diciembre de 2016 sin el MEP.
+
+Supuestos: plazo fijo renovado cada mes a `bcra:1190`; UVA `bcra:31` más la tasa extra elegida; MEP con
+1% de costo ida y vuelta; blue comprado a la venta y vendido a la compra; IPC del INDEC. Entre
+diciembre de 2023 y diciembre de 2024 el UVA pedía 180 días, así que esas ventanas de 3 meses salen
+rayadas («no disponible»); la fecha exacta en que volvió a 90 días está por verificar (`UVA_180` en
+`scripts/build.py`).
+
+Para eso el snapshot trae tres consultas más: `largo_series` (inflación, `bcra:1190` y UVA mensuales
+desde diciembre de 2016), `largo_blue` (desde 2016) y `largo_mep` (desde marzo de 2020). Las cuentas
+se prueban con `python -m unittest scripts/test_build.py`.
 
 ## Fuentes y aviso
 

@@ -18,6 +18,8 @@ import shutil
 import sys
 from pathlib import Path
 
+from fetch_data import LARGO_DESDE
+
 ROOT = Path(__file__).resolve().parent.parent
 SNAPSHOT = ROOT / "data" / "snapshot.json"
 SITE = ROOT / "site"
@@ -368,7 +370,7 @@ que empeoró; cuanto más intenso, más fuerte el cambio. Pasá el mouse por enc
 # ---------------------------------------------------------------- ¿dónde rindieron más $100.000?
 
 CAPITAL = 100_000
-SPREAD_UVA = 1.0      # TNA que paga un plazo fijo UVA por encima de la UVA (supuesto)
+SPREAD_UVA = 2       # TNA que paga un plazo fijo UVA por encima de la UVA: default del control (0% a 4%)
 MIN_MESES = 3         # el plazo fijo UVA exige al menos 90 días
 HORIZONTES = [3, 6, 12, 24, 36]
 
@@ -466,17 +468,21 @@ def datos_ahorro(snap):
                       f"{mes_largo(min(tarde[1]) + '-01')}.")
     for a in avisos:
         print(f"::warning::ahorro: {a}", file=sys.stderr)
-    idx = {"ipc": [1.0], "pf": [1.0], "uva": [1.0]}
+    idx = {"ipc": [1.0], "pf": [1.0]}
+    idx_uva = {sp: [1.0] for sp in SPREADS_UVA}
     for i in range(1, len(meses)):
         m, ant = meses[i], meses[i - 1]
         dias = _dias_mes(m)
         idx["ipc"].append(idx["ipc"][-1] * (1 + infl[m] / 100))
         idx["pf"].append(idx["pf"][-1] * (1 + tasa[ant] / 100 * dias / 365))
-        idx["uva"].append(idx["uva"][-1] * uva[m] / uva[ant] * (1 + SPREAD_UVA / 100 * dias / 365))
+        for sp, serie_uva in idx_uva.items():
+            serie_uva.append(serie_uva[-1] * uva[m] / uva[ant] * (1 + sp / 100 * dias / 365))
+    idx["uva"] = idx_uva[SPREAD_UVA]
     if len(meses) - 1 < MIN_MESES:
         print(f"::warning::ahorro: sólo {len(meses) - 1} meses seguidos con todas las series", file=sys.stderr)
         return None
     return {"meses": meses, "idx": {k: [round(v, 8) for v in vs] for k, vs in idx.items()},
+            "idx_uva": {sp: [round(v, 8) for v in vs] for sp, vs in idx_uva.items()},
             "usd": {k: {"venta": [usd[k][m][0] for m in meses], "compra": [usd[k][m][1] for m in meses]} for k in usd},
             "tasa": [tasa[m] for m in meses], "uva": [uva[m] for m in meses], "infl": [infl.get(m) for m in meses],
             "avisos": avisos}
@@ -500,7 +506,7 @@ def _signo(x: float) -> str:
 
 
 FIN_CEPO = "2025-04"
-NOTA_UVA = ("Ojo: el plazo fijo UVA lo calculamos con un 1% anual por encima de la UVA, que es un supuesto; "
+NOTA_UVA = ("Ojo: el plazo fijo UVA lo calculamos con un {sp}% anual por encima de la UVA, el que elegiste arriba; "
             "cada banco paga distinto.")
 AVISO_CEPO = ("Ojo: hasta abril de 2025 había cepo y el dólar oficial no se podía comprar libremente ni sin impuestos; "
               "el oficial de este período es un precio al que casi nadie accedía.")
@@ -517,7 +523,7 @@ def veredicto(vals: dict, inf_fin: float, mejor: str) -> str:
         txt = (f"{c} de {len(OPCIONES)} opciones le {'ganó' if c == 1 else 'ganaron'}"
                + (", por menos de un punto." if margen < 1 else "."))
     if mejor == "uva":
-        txt += " " + NOTA_UVA
+        txt += " " + NOTA_UVA.format(sp=SPREAD_UVA)
     return txt
 
 
@@ -555,7 +561,7 @@ def seccion_ahorro(snap) -> str:
     lead = (f"La inflación fue {num((inf_fin / CAPITAL - 1) * 100)}%: para no perder poder de compra, los $100.000 "
             f"tenían que llegar a ${num(inf_fin, 0)}. " + veredicto(vals, inf_fin, mejor[0]))
     datos_js = json.dumps({
-        "meses": meses, "idx": d["idx"], "usd": d["usd"], "capital": CAPITAL, "min": MIN_MESES,
+        "meses": meses, "idx": d["idx"], "idxUva": d["idx_uva"], "sp": SPREAD_UVA, "usd": d["usd"], "capital": CAPITAL, "min": MIN_MESES,
         "horizontes": HORIZONTES, "finCepo": FIN_CEPO, "notaUva": NOTA_UVA, "avisoCepo": AVISO_CEPO,
         "opciones": [{"k": k, "n": n, "c": c, "t": t} for k, n, c, t in OPCIONES + [INFL]],
     }, ensure_ascii=False, separators=(",", ":")).replace("<", "\\u003c")
@@ -615,7 +621,7 @@ mayorista {"sube" if dep >= 0 else "baja"} {num(abs(dep))}% y un plazo fijo a la
            f'personas humanas al cierre del mes anterior (serie bcra:1190, BCRA, tasa nominal anual). '
            f'Cada banco paga distinto: es un promedio del sistema.</li>'
            f'<li><b>Plazo fijo UVA:</b> el capital sigue a la UVA (serie bcra:31, que ajusta por inflación con unos 45 días '
-           f'de atraso) más un {num(SPREAD_UVA)}% anual, lo que pagan típicamente los bancos por encima de la UVA (supuesto). '
+           f'de atraso) más la tasa extra que elegís arriba (de 0% a 4% anual según el banco; arranca en {SPREAD_UVA}%). '
            f'Como la UVA sigue a la inflación con atraso, cuando la inflación baja le gana y cuando sube le pierde. '
            f'Hay que dejar la plata al menos 90 días: por eso el período mínimo es de {MIN_MESES} meses.</li>'
            f'<li><b>Dólar:</b> comprar y guardar. Se compra al precio de <i>venta</i> de la casa de cambio (el más caro) y se '
@@ -648,6 +654,7 @@ mayorista {"sube" if dep >= 0 else "baja"} {num(abs(dep))}% y un plazo fijo a la
 <section id="ahorro"><style>#ahorro .big{{color:var(--s4)}}</style>
 <div class="wrap">
 <p class="kick">Ahorro · ¿Dónde rindieron más $100.000?</p>
+{control_uva()}
 <h2 id="ah-tit">{esc(titular)}</h2>
 <p class="lead" id="ah-lead">{esc(lead)}</p>
 <div class="hz" role="group" aria-label="Período de la prueba">{botones}
@@ -713,6 +720,462 @@ def seccion_reservas_empleo(snap) -> str:
 
 
 
+# ---------------------------------------------------------------- ¿cuántas veces le ganó a la inflación?
+
+PLAZOS_VM = [3, 6, 12, 24]
+INICIO_VM = "2020-04"         # primer mes de entrada del panel principal (el MEP arranca en mar-2020)
+BANDA_VM = 1.0                # ±1%: empate (los datos son de cierre de mes, no del día exacto)
+COSTO_MEP = 0.01              # 1% de costo ida y vuelta al comprar y vender MEP
+# Entre estas entradas el plazo fijo UVA exigía 180 días (Com. A 7929): sus ventanas de 3 meses no
+# existían. PENDIENTE de verificar el mes exacto en que volvió a 90 días; por ahora, hasta dic-2024.
+UVA_180 = ("2023-12", "2024-12")
+OPCIONES_VM = [  # clave, nombre, nombre con artículo, clase de color
+    ("pf", "Plazo fijo tradicional", "el plazo fijo tradicional", "s3"),
+    ("uva", "Plazo fijo UVA", "el plazo fijo UVA", "s4"),
+    ("mep", "Dólar MEP", "el dólar MEP", "s2"),
+    ("blue", "Dólar blue", "el dólar blue", "s5"),
+]
+
+
+def datos_ventanas(snap):
+    """Series mensuales (cierre de cada mes) para las ventanas móviles, o None si faltan datos."""
+    calls = snap["calls"]
+    if not all(k in calls for k in ("largo_series", "largo_blue", "largo_mep")):
+        print("::warning::ventanas: faltan las consultas de historia larga en el snapshot", file=sys.stderr)
+        return None
+    tasa_s, uva_s = serie_id(snap, "largo_series", "bcra:1190"), serie_id(snap, "largo_series", "bcra:31")
+    if not (tasa_s and uva_s):
+        print("::warning::ventanas: faltan bcra:1190 o bcra:31", file=sys.stderr)
+        return None
+    completos = lambda s: [(f, v) for f, v in puntos(s) if not any(d["fecha"] == f and d.get("periodo_incompleto") for d in s["datos"])]
+    infl = {_ym(f): float(v) for f, v in puntos(serie(snap, "largo_series", "Inflación mensual (variación % del IPC nacional"))}
+    tasa = {_ym(f): float(v) for f, v in completos(tasa_s)}
+    uva = {_ym(f): float(v) for f, v in completos(uva_s)}
+    usd = {}
+    for k in ("blue", "mep"):
+        usd[k] = {_ym(d["fecha"]): (float(d["venta"]), float(d.get("compra") or d["venta"]))
+                  for d in calls[f"largo_{k}"].get("datos") or []
+                  if d.get("venta") and (k == "mep" or d.get("compra")) and not d.get("periodo_incompleto")}
+    if not (infl and tasa and uva and usd["blue"]):
+        print("::warning::ventanas: alguna serie vino vacía", file=sys.stderr)
+        return None
+    # Tramo sin huecos con inflación, tasa, UVA y blue: el más reciente que alcance para el plazo más
+    # largo contando desde INICIO_VM. Un hueco cerca del final corre el final para atrás, con aviso.
+    def faltan(m: str, con_infl: bool = True) -> list[str]:
+        nombres = [("inflación", infl), ("tasa de plazo fijo", tasa), ("UVA", uva), ("dólar blue", usd["blue"])]
+        return [n for n, serie_ in nombres[(0 if con_infl else 1):] if m not in serie_]
+
+    def tramo(fin: str) -> list[str]:
+        meses = [fin]
+        while True:
+            p = _mes_ant(meses[0])
+            if meses[0] not in infl or faltan(p, False):
+                return meses
+            meses.insert(0, p)
+
+    fin, cortes = max(infl), []
+    while True:
+        while fin >= INICIO_VM and faltan(fin, False):
+            cortes.append((fin, faltan(fin, False)))
+            fin = _mes_ant(fin)
+        if fin < INICIO_VM:
+            print("::warning::ventanas: no hay un tramo sin huecos desde " + INICIO_VM + "; huecos: "
+                  + "; ".join(f"{m} sin {', '.join(f)}" for m, f in cortes[:6]), file=sys.stderr)
+            return None
+        meses = tramo(fin)
+        inicio = max(INICIO_VM, meses[0])
+        if sum(m >= inicio for m in meses) - 1 >= max(PLAZOS_VM):
+            break
+        hueco = _mes_ant(meses[0])
+        if not faltan(hueco, False):  # se cortó porque a meses[0] le falta la inflación; si no, el hueco lo anota el while
+            cortes.append((meses[0], faltan(meses[0])))
+        fin = hueco
+    # Lo que achica la cuenta se dice en la página y en el log, nunca en silencio.
+    avisos = []
+    if fin != max(infl):
+        motivo = "; ".join(f"{mes_largo(m + '-01')} sin {', '.join(f)}" for m, f in cortes[:3])
+        avisos.append(f"La comparación llega hasta {mes_largo(fin + '-01')} y no hasta {mes_largo(max(infl) + '-01')}, "
+                      f"el último mes con inflación. Faltan datos: {motivo}.")
+    if inicio > INICIO_VM:
+        avisos.append(f"Hay un hueco en los datos: la cuenta arranca en {mes_largo(inicio + '-01')} y no en "
+                      f"{mes_largo(INICIO_VM + '-01')}.")
+    sin_mep = [m for m in meses if m >= inicio and m not in usd["mep"]]
+    if sin_mep:
+        cuales = (", ".join(mes_largo(m + "-01") for m in sin_mep) if len(sin_mep) <= 4 else
+                  f"{len(sin_mep)} meses, entre {mes_largo(sin_mep[0] + '-01')} y {mes_largo(sin_mep[-1] + '-01')}")
+        avisos.append(f"Falta el dólar MEP de {cuales}: las entradas o salidas en esos meses no cuentan para el MEP.")
+    for a in avisos:
+        print(f"::warning::ventanas: {a}", file=sys.stderr)
+    return {"meses": meses, "inicio": inicio, "fin_infl": max(infl), "avisos": avisos, "infl": [infl.get(m) for m in meses], "tasa": [tasa[m] for m in meses],
+            "uva": [uva[m] for m in meses], "dias": [_dias_mes(m) for m in meses],
+            "usd": {k: [usd[k].get(m) for m in meses] for k in usd}}
+
+
+def ventana(d: dict, s: int, n: int, sp: float) -> dict[str, float | None]:
+    """Cuánto más (o menos) que la inflación rindió cada opción entrando a fin del mes s y saliendo
+    a fin del mes s+n, en %. None si la opción no existía en esa ventana."""
+    e = s + n
+    ipc = pf = uva = 1.0
+    for t in range(s + 1, e + 1):
+        ipc *= 1 + d["infl"][t] / 100
+        pf *= 1 + d["tasa"][t - 1] / 100 * d["dias"][t] / 365
+        uva *= 1 + sp / 100 * d["dias"][t] / 365
+    uva *= d["uva"][e] / d["uva"][s]
+    out = {"pf": pf, "uva": uva}
+    if n == 3 and UVA_180[0] <= d["meses"][s] <= UVA_180[1]:
+        out["uva"] = None
+    b0, b1 = d["usd"]["blue"][s], d["usd"]["blue"][e]
+    out["blue"] = b1[1] / b0[0]
+    m0, m1 = d["usd"]["mep"][s], d["usd"]["mep"][e]
+    out["mep"] = m1[1] / m0[0] * (1 - COSTO_MEP) if m0 and m1 else None
+    return {k: (None if v is None else (v / ipc - 1) * 100) for k, v in out.items()}
+
+
+def clase_vm(x: float) -> str:
+    return "g" if x > BANDA_VM else "l" if x < -BANDA_VM else "p"
+
+
+def ventanas(d: dict, n: int, sp: float, desde: str) -> list[tuple[str, dict]]:
+    """[(mes de entrada, rendimiento contra la inflación por opción)] para cada entrada posible."""
+    return [(d["meses"][s], ventana(d, s, n, sp)) for s in range(len(d["meses"]) - n) if d["meses"][s] >= desde]
+
+
+def matriz_vm(vs: list[tuple[str, dict]], claves: list[str]) -> dict:
+    """Por opción: cuántas veces ganó / parejo / perdió contra la inflación; y cuántas veces ninguna ganó."""
+    out = {}
+    for k in claves:
+        cl = [clase_vm(r[k]) for _, r in vs if r.get(k) is not None]
+        out[k] = {c: cl.count(c) for c in "gpl"} | {"n": len(cl)}
+    # «Ninguna le ganó»: ninguna terminó arriba de la inflación, ni por poco.
+    out["ninguna"] = sum(not any(r.get(k) is not None and r[k] > 0 for k in claves) for _, r in vs)
+    out["n"] = len(vs)
+    return out
+
+
+SPREADS_UVA = [0, 1, 2, 3, 4]
+assert SPREAD_UVA in SPREADS_UVA, "SPREAD_UVA tiene que ser uno de los botones del control"
+NOMBRE_VM = {k: n for k, n, _, _ in OPCIONES_VM} | {"ipc": "Inflación"}
+ART_VM = {k: a for k, _, a, _ in OPCIONES_VM}
+COLOR_VM = {k: c for k, _, _, c in OPCIONES_VM}
+
+
+def plazo_txt(n: int) -> str:
+    return {12: "1 año", 24: "2 años"}.get(n, f"{n} meses")
+
+
+def escala_vm(veces: int, n: int, derrota_grande: bool) -> str:
+    """La escala de palabras de la card: nunca «conviene» ni «mejor opción»."""
+    if n and veces == n:
+        return f"en todas las {n} veces"
+    if n and veces / n >= .9 and not derrota_grande:
+        return f"casi siempre ({veces} de {n})"
+    if n and veces / n >= .75:
+        return f"la mayoría de las veces ({veces} de {n})"
+    return f"depende de cuándo entraste ({veces} de {n})"
+
+
+def hallazgos_vm(por_plazo: dict) -> list[dict]:
+    """Todos los «A le ganó a B» (B puede ser la inflación) por plazo, con su proporción."""
+    out = []
+    claves = [k for k, _, _, _ in OPCIONES_VM]
+    for n, vs in por_plazo.items():
+        for a in claves:
+            for b in claves + ["ipc"]:
+                if a == b:
+                    continue
+                pares = [(r[a], 0.0 if b == "ipc" else r[b]) for _, r in vs
+                         if r.get(a) is not None and (b == "ipc" or r.get(b) is not None)]
+                if not pares:
+                    continue
+                # A le gana a B: A/B - 1 > banda (en términos reales, sobre la inflación).
+                rel = [((1 + x / 100) / (1 + y / 100) - 1) * 100 for x, y in pares]
+                out.append({"a": a, "b": b, "plazo": n, "n": len(rel), "veces": sum(v > BANDA_VM for v in rel),
+                            "grande": any(v < -5 for v in rel)})
+                if b == "ipc":  # y al revés: la inflación le ganó a A
+                    out.append({"a": "ipc", "b": a, "plazo": n, "n": len(rel), "veces": sum(v < -BANDA_VM for v in rel),
+                                "grande": any(v > 5 for v in rel)})
+    return out
+
+
+def titular_vm(por_plazo: dict, inicio: str) -> tuple[str, str]:
+    hs = hallazgos_vm(por_plazo)
+    h = max(hs, key=lambda h: (h["veces"] / h["n"], h["plazo"], h["n"]))
+    ult = por_plazo[h["plazo"]][-1][0]
+    per = f"entrando en cualquier mes entre {mes_largo(inicio + '-01')} y {mes_largo(ult + '-01')}"
+    if h["n"] < len(por_plazo[h["plazo"]]):
+        per += (" (salvo cuando el UVA pedía 180 días)" if "uva" in (h["a"], h["b"]) and h["plazo"] == 3
+                else " (sin los meses en que faltó algún dato)")
+    esc_ = escala_vm(h["veces"], h["n"], h["grande"])
+    if h["a"] == "ipc":
+        frase = f"{ART_VM[h['b']]} quedó por debajo de la inflación"
+    elif h["b"] == "ipc":
+        frase = f"{ART_VM[h['a']]} le ganó a la inflación"
+    else:
+        frase = f"{ART_VM[h['a']]} rindió más que {ART_VM[h['b']]}"
+    if h["veces"] / h["n"] < .75:
+        tit = "Ninguna opción le ganó siempre a la inflación: dependió de cuándo entraste"
+    else:
+        tit = f"A {plazo_txt(h['plazo'])}, {frase} {esc_}, {per}"
+    # Lead: en el plazo del titular, cuántas veces le ganó cada opción a la inflación.
+    n = h["plazo"]
+    m = matriz_vm(por_plazo[n], list(ART_VM))
+    orden = sorted(ART_VM, key=lambda k: -m[k]["g"] / max(1, m[k]["n"]))
+    lista = "; ".join(f"{ART_VM[k]}, en {m[k]['g']} de {m[k]['n']}" if m[k]["g"] else f"{ART_VM[k]}, en ninguna de las {m[k]['n']}"
+                      for k in orden)
+    lead = (f"Si entrabas a fin de cualquier mes desde {mes_largo(inicio + '-01')} y sacabas la plata {plazo_txt(n)} después, "
+            f"le ganaste a la inflación por más de 1% con {lista}. En {m['ninguna']} de las {m['n']} veces, ninguna opción "
+            f"terminó arriba de la inflación. Abajo, lo mismo a 3, 6, 12 y 24 meses.")
+    return tit[0].upper() + tit[1:], lead
+
+
+def _barra3(g: int, p: int, l: int, n: int, aria: str, clases: tuple = ("g", "p", "l")) -> str:
+    if not n:
+        return '<svg viewBox="0 0 100 10" class="b3" role="img" aria-label="sin datos"><rect width="100" height="10" class="na"/></svg>'
+    x, out = 0.0, []
+    for c, v in zip(clases, (g, p, l)):
+        w = 100 * v / n
+        if w:
+            out.append(f'<rect x="{x:.2f}" width="{w:.2f}" height="10" class="{c}"/>')
+        x += w
+    return f'<svg viewBox="0 0 100 10" preserveAspectRatio="none" class="b3" role="img" aria-label="{esc(aria)}">{"".join(out)}</svg>'
+
+
+def matriz_html(por_plazo: dict, claves: list[str], nota_uva: str = "") -> str:
+    paneles = []
+    for n, vs in por_plazo.items():
+        m = matriz_vm(vs, claves)
+        filas = []
+        for k in claves:
+            c = m[k]
+            nota = f'<span class="mut"> {esc(nota_uva)}</span>' if k == "uva" and c["n"] < m["n"] and nota_uva else ""
+            filas.append(f'<div class="vr"><span class="vn">{esc(NOMBRE_VM[k])}</span>'
+                         f'{_barra3(c["g"], c["p"], c["l"], c["n"], f"ganó {c["g"]}, parejo {c["p"]}, perdió {c["l"]}")}'
+                         f'<span class="vx"><b>{c["g"]} de {c["n"]}</b> <span class="mut">· {c["p"]} parejo · {c["l"]} perdió</span>{nota}</span></div>')
+        filas.append(f'<div class="vr nin"><span class="vn">Ninguna le ganó</span><span></span>'
+                     f'<span class="vx"><b>{m["ninguna"]} de {m["n"]}</b></span></div>')
+        paneles.append(f'<div class="vp" data-h="{n}"><h3>A {plazo_txt(n)} <span class="mut">· {m["n"]} meses de entrada</span></h3>{"".join(filas)}</div>')
+    return f'<div class="vmx">{"".join(paneles)}</div>'
+
+
+MARCAS_VM = {"2023-12": "Devaluación (dic 2023)", "2024-05": "Baja la inflación (may 2024)"}
+COLOR_GANADOR = {"pf": "s3", "uva": "s4", "dolar": "s2"}
+CORTO_VM = {"pf": "plazo fijo", "uva": "UVA", "dolar": "dólar"}
+
+
+def tira_html(por_plazo: dict, inicio: str) -> str:
+    entradas = [m for m, _ in max(por_plazo.values(), key=len)]
+    nc = len(entradas)
+    W_, PL, rh = 680, 74, 18
+    cw = (W_ - PL - 4) / nc
+    alto = 46 + rh * len(por_plazo) + 6 * len(por_plazo)
+    p = [f'<svg viewBox="0 0 {W_} {alto}" class="chart tira" role="img" aria-label="Opción que más rindió según el mes de entrada">'
+]
+    for i, m in enumerate(entradas):
+        if m.endswith("-01"):
+            p.append(f'<text class="ax" x="{PL + i * cw:.1f}" y="{alto - 2}">{m[:4]}</text>')
+    for j, (n, vs) in enumerate(por_plazo.items()):
+        y = 34 + j * (rh + 6)
+        p.append(f'<text class="ax" x="{PL - 6}" y="{y + 13}" text-anchor="end">A {esc(plazo_txt(n))}</text>')
+        for i, (m, r) in enumerate(vs):
+            dolar = max([r[k] for k in ("mep", "blue") if r.get(k) is not None], default=None)
+            cands = {"pf": r["pf"], "uva": r["uva"], "dolar": dolar}
+            cands = {k: v for k, v in cands.items() if v is not None}
+            gan = max(cands, key=cands.get)
+            cls = COLOR_GANADOR[gan] if cands[gan] > 0 else "nadie"
+            tit = (f"{mes_corto(m + '-01')}: " + ("ninguna" if cls == "nadie" else f"{CORTO_VM[gan]} {_signo(cands[gan])}")
+                   + (" (sin UVA)" if r.get("uva") is None else ""))
+            x = f"{PL + i * cw:.1f}"
+            p.append(f'<rect x="{x}" y="{y}" width="{cw + .05:.2f}" height="{rh}" class="{cls}"><title>{tit}</title></rect>')
+            if r.get("uva") is None:
+                p.append(f'<rect x="{x}" y="{y}" width="{cw + .05:.2f}" height="{rh}" class="rr"/>')
+    for j, (m, lab) in enumerate(MARCAS_VM.items()):
+        if m in entradas:
+            x = PL + entradas.index(m) * cw
+            p.append(f'<line class="mk" x1="{x:.1f}" x2="{x:.1f}" y1="{4 + 12 * j}" y2="{alto - 14}"/>'
+                     f'<text class="ax mkt" x="{x + 3:.1f}" y="{12 + 12 * j}">{esc(lab)}</text>')
+    p.append("</svg>")
+    ley = ('<div class="legend"><span><i class="sw s3"></i>Plazo fijo</span><span><i class="sw s4"></i>Plazo fijo UVA</span>'
+           '<span><i class="sw s2"></i>Dólar (MEP o blue)</span><span><i class="sw nadie"></i>Ninguna le ganó a la inflación</span>'
+           '<span><i class="sw rayado"></i>UVA no disponible</span></div>')
+    return ley + "".join(p)
+
+
+def duelo_html(por_plazo: dict, a: str, b: str) -> str:
+    filas = []
+    for n, vs in por_plazo.items():
+        rel = [((1 + r[a] / 100) / (1 + r[b] / 100) - 1) * 100 for _, r in vs if r.get(a) is not None and r.get(b) is not None]
+        g, l = sum(v > BANDA_VM for v in rel), sum(v < -BANDA_VM for v in rel)
+        pa = len(rel) - g - l
+        filas.append(f'<div class="vr"><span class="vn">A {esc(plazo_txt(n))}</span>'
+                     f'{_barra3(g, pa, l, len(rel), f"{NOMBRE_VM[a]} más {g}, parejo {pa}, {NOMBRE_VM[b]} más {l}", (COLOR_VM[a], "p", COLOR_VM[b]))}'
+                     f'<span class="vx"><b>{g} de {len(rel)}</b> <span class="mut">· {pa} parejo · {l} rindió más {esc(ART_VM[b])}</span></span></div>')
+    return "".join(filas)
+
+
+def _pct_q(xs: list[float], q: float) -> float:
+    xs = sorted(xs)
+    i = (len(xs) - 1) * q
+    lo = int(i)
+    return xs[lo] + (xs[min(lo + 1, len(xs) - 1)] - xs[lo]) * (i - lo)
+
+
+def curiosos_vm(d: dict, por_plazo: dict, largo: dict, sp: float) -> str:
+    claves = list(ART_VM)
+    filas = []
+    for k in claves:
+        for n, vs in por_plazo.items():
+            xs = [r[k] for _, r in vs if r.get(k) is not None]
+            if xs:
+                filas.append([NOMBRE_VM[k], plazo_txt(n), _signo(min(xs)), _signo(_pct_q(xs, .5)), _signo(max(xs))])
+    out = "<h3>Peor, mediano y mejor caso contra la inflación</h3>" + tabla(["Opción", "Plazo", "Peor", "Mediana", "Mejor"], filas)
+    filas = []
+    for i, a in enumerate(claves):
+        for b in claves[i + 1:]:
+            for n, vs in por_plazo.items():
+                rel = [((1 + r[a] / 100) / (1 + r[b] / 100) - 1) * 100 for _, r in vs if r.get(a) is not None and r.get(b) is not None]
+                g, l = sum(v > BANDA_VM for v in rel), sum(v < -BANDA_VM for v in rel)
+                filas.append([f"{NOMBRE_VM[a]} vs {NOMBRE_VM[b]}", plazo_txt(n), f"{g}", f"{len(rel) - g - l}", f"{l}", f"{len(rel)}"])
+    out += ("<h3>Los 6 duelos de a pares</h3>"
+            + tabla(["Duelo", "Plazo", "Más el primero", "Parejo (±1%)", "Más el segundo", "Veces"], filas))
+    ini_l = next(iter(largo.values()))[0][0]
+    filas = []
+    ms = [matriz_vm(vs, ["pf", "uva", "blue"]) for vs in largo.values()]
+    for k in ("pf", "uva", "blue"):
+        filas.append([NOMBRE_VM[k]] + [f'{m[k]["g"]}/{m[k]["p"]}/{m[k]["l"]} de {m[k]["n"]}' for m in ms])
+    filas.append(["Ninguna le ganó"] + [f'{m["ninguna"]} de {m["n"]}' for m in ms])
+    out += (f"<h3>La misma cuenta desde {esc(mes_largo(ini_l + '-01'))}, sin el MEP</h3>"
+            f"<p>Ganó / parejo / perdió contra la inflación. Antes de 2020 no tenemos el dólar MEP.</p>"
+            + tabla(["Opción"] + [f"A {plazo_txt(n)}" for n in largo], filas))
+    return out
+
+
+def bloque_vm(d: dict, sp: float) -> str:
+    por_plazo = {n: ventanas(d, n, sp, d["inicio"]) for n in PLAZOS_VM}
+    largo = {n: ventanas(d, n, sp, d["meses"][0]) for n in PLAZOS_VM}
+    tit, lead = titular_vm(por_plazo, d["inicio"])
+    return (f'<h2>{esc(tit)}</h2><p class="lead">{esc(lead)}</p>'
+            f'<div class="card"><div class="legend"><span><i class="sw g"></i>Le ganó a la inflación por más de 1%</span>'
+            f'<span><i class="sw p"></i>Parejo (±1%)</span><span><i class="sw l"></i>Perdió por más de 1%</span></div>'
+            f'{matriz_html(por_plazo, list(ART_VM), "(sin entradas de dic 2023 a dic 2024: mínimo de 180 días)")}</div>'
+            f'<h3 class="vh">¿Qué opción rindió más, según el mes en que entraste?</h3>'
+            f'<div class="card"><div class="tw">{tira_html(por_plazo, d['inicio'])}</div></div>'
+            f'<h3 class="vh">Plazo fijo UVA contra plazo fijo tradicional</h3>'
+            f'<div class="card"><div class="legend"><span><i class="sw s4"></i>Rindió más el UVA (más de 1%)</span>'
+            f'<span><i class="sw p"></i>Parejo (±1%)</span><span><i class="sw s3"></i>Rindió más el plazo fijo tradicional (más de 1%)</span></div>'
+            f'{duelo_html(por_plazo, "uva", "pf")}</div>'
+            f'<!--curiosos-->{curiosos_vm(d, por_plazo, largo, sp)}')
+
+
+def control_uva() -> str:
+    pres = ' aria-pressed="true"'
+    bs = "".join(f'<button type="button" data-sp="{s}"{pres if s == SPREAD_UVA else ""}>{s}%</button>'
+                 for s in SPREADS_UVA)
+    return (f'<div class="hz uvasp" role="group" aria-label="Tasa extra del plazo fijo UVA">'
+            f'<span class="mut">Según el banco, el plazo fijo UVA paga entre 0% y 4% anual además de la UVA. Usamos:</span>{bs}</div>')
+
+
+def seccion_ventanas(snap) -> str:
+    d = datos_ventanas(snap)
+    kick = '<p class="kick">Ahorro · ¿Cuántas veces le ganó a la inflación?</p>'
+    if d is None:
+        return f'<section id="vm"><div class="wrap">{kick}<p class="lead">Hoy no tenemos datos completos para esta comparación.</p></div></section>'
+    variantes, curiosos = [], []
+    for s in SPREADS_UVA:
+        principal, cur = bloque_vm(d, s).split("<!--curiosos-->")
+        oculto = "" if s == SPREAD_UVA else " hidden"
+        variantes.append(f'<div class="vmv" data-sp="{s}"{oculto}>{principal}</div>')
+        curiosos.append(f'<div class="vmv" data-sp="{s}"{oculto}>{cur}</div>')
+    ult_txt = ", el último mes con inflación publicada" if d["meses"][-1] == d["fin_infl"] else ""
+    y, mm = int(UVA_180[1][:4]), int(UVA_180[1][5:])
+    vuelta_90 = mes_largo(f"{y + (mm == 12)}-{mm % 12 + 1:02d}-01")
+    n24 = len(ventanas(d, 24, 0, d["inicio"]))
+    adv = (f'<p><b>Cómo se calcula.</b> Para cada mes de entrada (a fin de mes, desde {esc(mes_largo(d["inicio"] + "-01"))}) y cada plazo, '
+           f'comparamos cuánto valían $100 en cada opción al salir contra lo que subieron los precios. Todo con datos de cierre '
+           f'de cada mes, hasta {esc(mes_largo(d["meses"][-1] + "-01"))}{ult_txt}.</p><ul>'
+           f'<li><b>Plazo fijo:</b> a 30 días, renovado cada mes a la tasa promedio para personas humanas (bcra:1190, TNA).</li>'
+           f'<li><b>Plazo fijo UVA:</b> sigue a la UVA (bcra:31) más la tasa extra que elegís arriba. El mínimo es de 90 días; '
+           f'entre fines de 2023 y 2024 fue de 180 (Com. A 7929), así que esas ventanas de 3 meses no cuentan. '
+           f'Supusimos que el mínimo volvió a 90 días en {vuelta_90}; la fecha exacta está por verificar.</li>'
+           f'<li><b>Dólar MEP:</b> la fuente publica un solo precio; le restamos 1% por la ida y vuelta. Hasta abril de 2025 '
+           f'tenía restricciones (cepo).</li>'
+           f'<li><b>Dólar blue:</b> comprás al precio de venta y vendés al de compra. Es un mercado informal.</li>'
+           f'<li><b>Inflación:</b> IPC nacional del INDEC.</li>'
+           f'<li>El dólar oficial no está: casi nadie podía comprarlo libremente en estos años.</li></ul>'
+           f'<p><b>Parejo</b> es una diferencia de hasta 1% para arriba o para abajo: los datos son de cierre de mes, no del día '
+           f'exacto en que hubieras entrado o salido. «Ninguna le ganó» cuenta las veces en que ninguna opción terminó arriba '
+           f'de la inflación, ni por poco.</p>'
+           + "".join(curiosos) +
+           '<p class="mut">Series: inflación (IPC nacional, INDEC), bcra:1190 (tasa de plazo fijo en pesos, personas humanas), '
+           'bcra:31 (UVA), dólar blue y MEP de Ámbito Financiero.</p>'
+           + snippet("series", {"ids": ["inflacion", "bcra:1190", "uva"], "fecha_desde": LARGO_DESDE, "frecuencia": "mensual",
+                                "funcion_colapso": "last"})
+           + snippet("dolar_historico", {"tipo": "blue", "fecha_desde": LARGO_DESDE + "-01", "frecuencia": "mensual",
+                                         "funcion_colapso": "last"})
+           + snippet("dolar_historico", {"tipo": "mep", "fecha_desde": "2020-03-01", "frecuencia": "mensual",
+                                         "funcion_colapso": "last"}))
+    return f"""
+<section id="vm" data-h="12"><div class="wrap">
+{kick}
+{control_uva()}
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><pattern id="rayas" width="4" height="4"
+patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="4" class="ray"/></pattern></defs></svg>
+{"".join(variantes)}
+{"".join(f'<p class="mut"><b>Datos incompletos:</b> {esc(a)}</p>' for a in d["avisos"])}
+<div class="warn"><b>Ojo al leerlo:</b> es lo que pasó, no lo que va a pasar, y no es una recomendación. Los casos se pisan:
+las {n24} entradas a 2 años son en realidad unos {round((n24 + 24) / 24)} períodos distintos. Quién rindió más dependió
+mucho de la época. Una diferencia de hasta 1% la contamos como pareja: usamos datos de cierre de mes. El plazo fijo UVA exige al menos 90
+días (180 entre fines de 2023 y 2024), el blue es informal y el MEP tuvo restricciones hasta abril de 2025. Salvo el 1% del MEP, no
+se descuentan impuestos ni comisiones.</div>
+{para_curiosos(adv)}
+</div>
+<script>{JS_VM}</script>
+</section>"""
+
+
+# El control de la tasa extra del UVA aparece en las dos secciones de ahorro: su script va siempre,
+# aunque la de ventanas no tenga datos.
+JS_UVA = r"""
+(function(){
+function poner(sp){
+ document.querySelectorAll('.vmv').forEach(function(v){v.hidden=v.dataset.sp!==String(sp);});
+ document.querySelectorAll('.uvasp button').forEach(function(b){b.setAttribute('aria-pressed',b.dataset.sp===String(sp)?'true':'false');});
+ document.dispatchEvent(new CustomEvent('uva-sp',{detail:sp}));}
+document.querySelectorAll('.uvasp button').forEach(function(b){b.addEventListener('click',function(){poner(+b.dataset.sp);});});
+})();
+"""
+
+JS_VM = r"""
+(function(){
+var vm=document.getElementById('vm');
+document.addEventListener('ahorro-h',function(ev){vm.dataset.h=String(ev.detail);});
+})();
+"""
+
+CSS_VM = """
+.vmx{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+@media (max-width:900px){.vmx{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:520px){.vmx{gap:8px}.vp{padding:8px}.vp h3 .mut{display:block}.vx .mut{display:block}}
+.tira{min-width:620px}
+.vp{border:1px solid var(--line);border-radius:12px;padding:10px;transition:border-color .2s}
+#vm[data-h="3"] .vp[data-h="3"],#vm[data-h="6"] .vp[data-h="6"],#vm[data-h="12"] .vp[data-h="12"],#vm[data-h="24"] .vp[data-h="24"]{border-color:var(--s4);box-shadow:0 0 0 2px var(--s4) inset}
+.vp h3{margin:0 0 8px;font-size:15px;color:var(--fg)}
+.vr{display:grid;grid-template-columns:1fr;gap:2px;margin-bottom:8px;font-size:13px}
+.vp .vr .vn{font-weight:600;color:var(--fg2)}
+.card>.vr{grid-template-columns:90px 1fr minmax(180px,1.2fr);align-items:center;gap:10px}
+@media (max-width:620px){.card>.vr{grid-template-columns:1fr}}
+.vr.nin{border-top:1px solid var(--line);padding-top:6px}
+.b3{width:100%;height:12px;display:block;border-radius:3px}
+.b3 .g,.sw.g{fill:var(--s3);background:var(--s3)}.b3 .p,.sw.p{fill:var(--eq);background:var(--eq)}.b3 .l,.sw.l{fill:var(--dn);background:var(--dn)}.b3 .na{fill:var(--na)}.b3 .s3{fill:var(--s3)}.b3 .s4{fill:var(--s4)}
+.vx b{font-size:15px}
+.vh{margin-top:22px;font-size:17px;color:var(--fg)}
+.tira .s3{fill:var(--s3)}.tira .s4{fill:var(--s4)}.tira .s2{fill:var(--s2)}.tira .nadie{fill:var(--na)}
+.tira rect:hover{opacity:.75}.tira .rr{fill:url(#rayas);pointer-events:none}#vm .ray{stroke:var(--fg);stroke-width:1.2;opacity:.45}
+.tira .mk{stroke:var(--fg2);stroke-dasharray:3 3}.tira .mkt{font-size:10px;fill:var(--fg2)}
+.sw.nadie{background:var(--na);border:1px solid var(--line)}.sw.rayado{background:repeating-linear-gradient(45deg,var(--na),var(--na) 2px,var(--fg2) 2px,var(--fg2) 3px)}
+.uvasp{margin:4px 0 14px}.uvasp .mut{font-size:14px;margin-right:4px}
+"""
+
+
 JS_AHORRO = r"""
 (function(){
 var D=JSON.parse(document.getElementById('ah-datos').textContent);
@@ -752,7 +1215,7 @@ function render(s){var v=valores(s),inf=v.ipc[v.ipc.length-1],ops=D.opciones.fil
  var c=ops.filter(function(o){return fin(o.k)>inf;}).length,ver;
  if(c===0){ver='Ninguna de las '+ops.length+' opciones le ganó.';}
  else{ver=c+' de '+ops.length+' opciones le '+(c===1?'ganó':'ganaron')+((bv/inf-1)*100<1?', por menos de un punto.':'.');}
- if(best.k==='uva')ver+=' '+D.notaUva;
+ if(best.k==='uva')ver+=' '+D.notaUva.replace('{sp}',D.sp);
  document.getElementById('ah-tit').textContent=per+' rindió más el '+best.n.charAt(0).toLowerCase()+best.n.slice(1)+': $100.000 se hicieron $'+n(bv,0);
  document.getElementById('ah-lead').textContent='La inflación fue '+n((inf/D.capital-1)*100,1)+'%: para no perder poder de compra, los $100.000 tenían que llegar a $'+n(inf,0)+'. '+ver;
  document.getElementById('ah-per').textContent='De fin de '+ml(D.meses[s])+' a fin de '+ml(D.meses[e])+'.';
@@ -761,11 +1224,16 @@ function render(s){var v=valores(s),inf=v.ipc[v.ipc.length-1],ops=D.opciones.fil
  rows.push('<tr><td>Inflación</td><td>$'+n(inf,0)+'</td><td>—</td><td>'+pct((inf/D.capital-1)*100)+'</td></tr>');
  document.getElementById('ah-tabla').innerHTML='<div class="tw"><table><thead><tr><th>Opción</th><th>Tendrías</th><th>Contra la inflación</th><th>En pesos</th></tr></thead><tbody>'+rows.join('')+'</tbody></table></div>';
  var av=document.getElementById('ah-aviso');av.textContent=cepo?D.avisoCepo:'';av.hidden=!cepo;}
-var bs=document.querySelectorAll('#ahorro .hz button'),sel=document.getElementById('ah-desde');
+var bs=document.querySelectorAll('#ahorro .hz button[data-h]'),sel=document.getElementById('ah-desde');
 function marcar(b){bs.forEach(function(x){x.setAttribute('aria-pressed',x===b?'true':'false');});}
-bs.forEach(function(b){b.addEventListener('click',function(){marcar(b);sel.value='';render(e-(+b.dataset.h));});});
-sel.addEventListener('change',function(){if(sel.value==='')return;marcar(null);render(+sel.value);});
-render(Math.max(0,e-12));
+var actual=Math.max(0,e-12);
+function ir(s){actual=s;render(s);}
+bs.forEach(function(b){b.addEventListener('click',function(){marcar(b);sel.value='';ir(e-(+b.dataset.h));
+ document.dispatchEvent(new CustomEvent('ahorro-h',{detail:+b.dataset.h}));});});
+sel.addEventListener('change',function(){if(sel.value==='')return;marcar(null);ir(+sel.value);
+ document.dispatchEvent(new CustomEvent('ahorro-h',{detail:e-(+sel.value)}));});
+document.addEventListener('uva-sp',function(ev){D.sp=ev.detail;D.idx.uva=D.idxUva[ev.detail];render(actual);});
+render(actual);
 })();
 """
 
@@ -907,17 +1375,19 @@ def build() -> Path:
 {tiles}
 </div>
 </header>
-<style>{CSS_REST}</style>
+<style>{CSS_REST}{CSS_VM}</style>
 {seccion_termometro(snap)}
 {infl_html}
 {seccion_dolar(snap, infl["inflacion_interanual"])}
 {seccion_ahorro(snap)}
+{seccion_ventanas(snap)}
+<script>{JS_UVA}</script>
 {seccion_reservas_empleo(snap)}
 <footer><div class="wrap">
 <h2>Hacé tu propio tablero</h2>
 <p>Todo el código es abierto. Para tener tu versión, con tus propios indicadores (el <a href="{REPO_URL}#readme">README</a> lo explica paso a paso, también para pedírselo a Claude):</p>
 <ol>
-<li>Sacá tu key en <a href="https://argentinadata.mymcps.dev">argentinadata.mymcps.dev</a>. El tablero usa 7 consultas por día; el termómetro necesita el plan Pro, y con el plan gratis anda todo lo demás.</li>
+<li>Sacá tu key en <a href="https://argentinadata.mymcps.dev">argentinadata.mymcps.dev</a>. El tablero usa 10 consultas por día; el termómetro necesita el plan Pro, y con el plan gratis anda todo lo demás.</li>
 <li>Hacé un fork de <a href="{REPO_URL}">{esc(REPO_URL.replace("https://", ""))}</a>.</li>
 <li>En tu fork, cargá la key como secreto <code>ARGENTINA_DATA_API_KEY</code> (Settings → Secrets and variables → Actions).</li>
 <li>Activá GitHub Pages con «GitHub Actions» como origen (Settings → Pages). Listo: se actualiza solo todos los días.</li>

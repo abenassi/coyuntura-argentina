@@ -26,6 +26,9 @@ jobs:
         with:
           python-version: "3.12"
 
+      - name: Probar las cuentas (antes de gastar consultas)
+        run: python -m unittest scripts/test_build.py
+
       - name: Traer datos de Argentina Data MCP
         if: github.event_name != 'push'
         env:

@@ -8,7 +8,7 @@ Uso:
     export ARGENTINA_DATA_API_KEY=tu_key
     python scripts/fetch_data.py
 
-Cada corrida hace 7 consultas (entra de sobra en el plan gratis, 20 por día).
+Cada corrida hace 10 consultas (entra en el plan gratis, 20 por día).
 Para sumar o cambiar indicadores, editá la lista CONSULTAS de abajo.
 """
 from __future__ import annotations
@@ -36,6 +36,8 @@ def _desde(meses: int) -> str:
 # Meses de historia: el comparador de ahorro deja elegir hasta 36 meses hacia atrás desde el
 # último mes con inflación publicada (que va uno o dos meses detrás de hoy).
 HISTORIA = 42
+# Desde cuándo trae historia la sección de ventanas móviles (panel largo, sin MEP).
+LARGO_DESDE = "2016-12"
 
 # nombre en el snapshot -> (tool del MCP, argumentos)
 CONSULTAS = {
@@ -59,6 +61,14 @@ CONSULTAS = {
     # de personas humanas (TNA) y UVA.
     "series_diarias": ("series", {"ids": ["reservas", "bcra:1190", "uva"], "fecha_desde": _desde(HISTORIA),
                                   "frecuencia": "mensual", "funcion_colapso": "last"}),
+    # Historia larga para "¿Cuántas veces le ganó a la inflación?": inflación, tasa de plazo fijo y
+    # UVA desde dic-2016 y dólar blue desde dic-2016, MEP desde mar-2020 (cierre de cada mes).
+    "largo_series": ("series", {"ids": ["inflacion", "bcra:1190", "uva"], "fecha_desde": LARGO_DESDE,
+                                "frecuencia": "mensual", "funcion_colapso": "last"}),
+    "largo_blue": ("dolar_historico", {"tipo": "blue", "fecha_desde": LARGO_DESDE + "-01",
+                                       "frecuencia": "mensual", "funcion_colapso": "last"}),
+    "largo_mep": ("dolar_historico", {"tipo": "mep", "fecha_desde": "2020-03-01",
+                                      "frecuencia": "mensual", "funcion_colapso": "last"}),
 }
 
 
