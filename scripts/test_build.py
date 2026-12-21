@@ -1,6 +1,7 @@
 """Pruebas del cálculo de «¿Cuántas veces le ganó a la inflación?». Uso: python -m unittest scripts/test_build.py"""
 import copy
 import json
+import shutil
 import sys
 import unittest
 from pathlib import Path
@@ -124,6 +125,72 @@ class Escala(unittest.TestCase):
         self.assertEqual(b.escala_vm(50, 55, False), "casi siempre (50 de 55)")
         self.assertEqual(b.escala_vm(50, 55, True), "la mayoría de las veces (50 de 55)")
         self.assertEqual(b.escala_vm(30, 55, False), "depende de cuándo entraste (30 de 55)")
+
+
+class Medicion(unittest.TestCase):
+    """El tablero publicado manda visitas y clics al buzón; una copia (fork, localhost, archivo) no manda nada."""
+
+    ARNES = r"""
+const js = require("fs").readFileSync(0, "utf8");
+const [host, ruta] = process.argv.slice(1);
+const enviados = [], oyentes = {};
+const a = (href, enHeader) => ({ getAttribute: () => href, closest: (s) => s === "a" ? a(href, enHeader) : (s === "header" && enHeader ? {} : null) });
+global.window = { location: { hostname: host, pathname: ruta, search: "?utm_source=x" } };
+global.location = window.location;
+global.document = { referrer: "https://t.co/abc", addEventListener: (t, f) => { oyentes[t] = f; } };
+global.sessionStorage = { _: {}, getItem(k) { return this._[k] || null; }, setItem(k, v) { this._[k] = v; } };
+Object.defineProperty(global, "navigator", { value: { sendBeacon: (u, b) => { enviados.push(b); return true; } }, configurable: true });
+new Function(js)();
+if (oyentes.click) {
+  oyentes.click({ target: { closest: () => a("https://argentinadata.mymcps.dev/?ref=coyuntura-argentina", false) } });
+  oyentes.click({ target: { closest: () => a("https://github.com/abenassi/coyuntura-argentina#readme", false) } });
+  oyentes.click({ target: { closest: () => a("data.json", false) } });
+  oyentes.click({ target: { closest: () => a("https://argentinadata.mymcps.dev/privacy#analitica", false) } });
+  oyentes.toggle({ target: { tagName: "DETAILS", open: true, classList: { contains: (c) => c === "adv" }, closest: () => ({ id: "dolar" }) } });
+}
+Promise.all(enviados.map((b) => b.text())).then((t) => console.log(JSON.stringify(t.map((x) => JSON.parse(x)))));
+"""
+
+    def correr(self, host, ruta):
+        import subprocess
+        r = subprocess.run(["node", "-e", self.ARNES, host, ruta], input=b.JS_ANALYTICS, capture_output=True, text=True, check=True)
+        return json.loads(r.stdout)
+
+    @unittest.skipUnless(shutil.which("node"), "sin node")
+    def test_publicado_manda_visita_y_clics(self):
+        evs = self.correr("abenassi.github.io", "/coyuntura-argentina/")
+        self.assertEqual([(e["evento"], e["props"]) for e in evs], [
+            ("pageview", {}),
+            ("clic_mcp", {"destino": "pie"}),
+            ("clic_repo", {"destino": "readme"}),
+            ("clic_repo", {"destino": "datos"}),
+            ("curiosos_abierto", {"seccion": "dolar"}),
+        ])
+        self.assertEqual({e["sitio"] for e in evs}, {"coyuntura-argentina"})
+        self.assertEqual(evs[0]["referrer"], "https://t.co/abc")
+        self.assertEqual(evs[0]["utm_source"], "x")
+        self.assertEqual(len({e["sesion"] for e in evs}), 1)
+
+    @unittest.skipUnless(shutil.which("node"), "sin node")
+    def test_una_copia_no_manda_nada(self):
+        for host, ruta in [("otra-persona.github.io", "/coyuntura-argentina/"), ("abenassi.github.io", "/otro-repo/"),
+                           ("localhost", "/"), ("", "/home/yo/site/index.html")]:
+            self.assertEqual(self.correr(host, ruta), [], (host, ruta))
+
+    def test_la_pagina_lleva_la_medicion_y_el_aviso(self):
+        self.assertNotIn("__HOST__", b.JS_ANALYTICS)
+        pagina = b.build().read_text(encoding="utf-8")
+        self.assertIn(b.JS_ANALYTICS.strip()[:60], pagina)
+        self.assertIn(b.URL_PRIVACIDAD, pagina)
+        self.assertNotIn('href="https://argentinadata.mymcps.dev"', pagina)  # todo link al MCP lleva el ref
+        self.assertIn(b.URL_MCP, pagina)
+
+    def test_secciones_que_acepta_el_buzon(self):
+        # El buzón de Argentina Data acepta `curiosos_abierto` sólo con estas secciones
+        # (SECCIONES_TABLERO_COYUNTURA en su src/analytics/eventos-web.ts). Una sección nueva se suma en los dos.
+        import re
+        ids = set(re.findall(r'<section id="(\w+)"', Path(b.__file__).read_text(encoding="utf-8")))
+        self.assertEqual(ids, {"termometro", "inflacion", "dolar", "ahorro", "vm", "reservas"})
 
 
 if __name__ == "__main__":

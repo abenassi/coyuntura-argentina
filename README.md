@@ -226,6 +226,13 @@ scripts/build.py        lee el snapshot y dibuja la página (gráficos SVG hecho
 El workflow trae los datos (si hay key), guarda el snapshot nuevo en el repo, arma la página y la
 publica en Pages. Un push a `main` vuelve a publicar la página sin consultar el MCP.
 
+**Medición de visitas.** El tablero original cuenta visitas y clics (la visita, los clics hacia
+Argentina Data, el repo y `data.json`, y qué «Para curiosos» se abren) en el buzón de eventos de
+Argentina Data, sin cookies y sin guardar la IP ([privacidad](https://argentinadata.mymcps.dev/privacy#analitica)).
+**Tu copia no mide nada:** el script (`JS_ANALYTICS` en `scripts/build.py`) sólo emite desde
+`abenassi.github.io/coyuntura-argentina/`. Si querés medir la tuya, cambiá esas constantes para que
+apunten a tu propio servicio de analítica, o borralas.
+
 ## La sección «¿Dónde rindieron más $100.000?»
 
 Compara qué hubiera pasado con $100.000 puestos hace 3, 6, 12, 24 o 36 meses (o desde el mes que

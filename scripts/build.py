@@ -1132,6 +1132,62 @@ se descuentan impuestos ni comisiones.</div>
 </section>"""
 
 
+# Medición de uso: visitas y clics al buzón de eventos de Argentina Data MCP (POST /api/eventos), el mismo
+# que usan la calculadora de inflación y coyuntura agrícola. Ahí no se guarda la IP: el visitante se cuenta
+# con un hash que rota cada 30 días. Sin cookies; la sesión vive en sessionStorage y muere al cerrar la pestaña.
+# SI FORKEASTE ESTE REPO: no manda nada. Sólo emite desde HOST_ANALYTICS y RUTA_ANALYTICS (el tablero
+# original); en cualquier otro host o ruta, localhost y el archivo abierto con doble clic incluidos, es un
+# no-op. El buzón además sólo acepta los sitios que tiene en su lista.
+SITIO_ANALYTICS = "coyuntura-argentina"
+HOST_ANALYTICS = "abenassi.github.io"
+RUTA_ANALYTICS = "/coyuntura-argentina/"
+ENDPOINT_ANALYTICS = "https://argentinadata.mymcps.dev/api/eventos"
+# Los links a Argentina Data llevan este ref: dice de dónde vino quien crea una cuenta, nada de la persona.
+URL_MCP = "https://argentinadata.mymcps.dev/?ref=coyuntura-argentina"
+URL_PRIVACIDAD = "https://argentinadata.mymcps.dev/privacy#analitica"
+
+JS_ANALYTICS = r"""
+(function () {
+  var SITIO = "__SITIO__", HOST = "__HOST__", RUTA = "__RUTA__", ENDPOINT = "__ENDPOINT__";
+  function activo(l) { return !!l && l.hostname === HOST && (l.pathname || "").indexOf(RUTA) === 0; }
+  if (!activo(window.location)) return;
+  function sesion() {
+    try {
+      var id = sessionStorage.getItem("sesion-analytics");
+      if (!id) { id = Math.random().toString(36).slice(2) + Date.now().toString(36); sessionStorage.setItem("sesion-analytics", id); }
+      return id;
+    } catch (e) { return null; }
+  }
+  function param(n) { try { return new URLSearchParams(location.search).get(n); } catch (e) { return null; } }
+  function evento(nombre, props) {
+    try {
+      var cuerpo = JSON.stringify({ sitio: SITIO, evento: nombre, sesion: sesion(), ruta: location.pathname,
+        referrer: document.referrer || null, utm_source: param("utm_source"), utm_medium: param("utm_medium"),
+        utm_campaign: param("utm_campaign"), props: props || {} });
+      var blob = new Blob([cuerpo], { type: "text/plain;charset=UTF-8" });
+      try { if (navigator.sendBeacon && navigator.sendBeacon(ENDPOINT, blob)) return; } catch (e) { /* sigue con fetch */ }
+      fetch(ENDPOINT, { method: "POST", body: cuerpo, headers: { "Content-Type": "text/plain;charset=UTF-8" }, keepalive: true }).catch(function () {});
+    } catch (e) { /* sin red, sin medición: nunca rompe la página */ }
+  }
+  evento("pageview");
+  document.addEventListener("click", function (ev) {
+    var a = ev.target && ev.target.closest ? ev.target.closest("a") : null;
+    if (!a) return;
+    var href = a.getAttribute("href") || "";
+    if (href.indexOf("argentinadata.mymcps.dev") >= 0 && href.indexOf("/privacy") < 0) evento("clic_mcp", { destino: a.closest("header") ? "encabezado" : "pie" });
+    else if (href.indexOf("github.com/abenassi/coyuntura-argentina") >= 0) evento("clic_repo", { destino: href.indexOf("#readme") >= 0 ? "readme" : "repo" });
+    else if (/(^|\/)data\.json$/.test(href)) evento("clic_repo", { destino: "datos" });
+  });
+  // toggle no burbujea: se escucha en captura.
+  document.addEventListener("toggle", function (ev) {
+    var d = ev.target;
+    if (!d || d.tagName !== "DETAILS" || !d.open || !d.classList.contains("adv")) return;
+    var s = d.closest("section");
+    evento("curiosos_abierto", s && s.id ? { seccion: s.id } : {});
+  }, true);
+})();
+""".replace("__SITIO__", SITIO_ANALYTICS).replace("__HOST__", HOST_ANALYTICS).replace("__RUTA__", RUTA_ANALYTICS).replace("__ENDPOINT__", ENDPOINT_ANALYTICS)
+
 # El control de la tasa extra del UVA aparece en las dos secciones de ahorro: su script va siempre,
 # aunque la de ventanas no tenga datos.
 JS_UVA = r"""
@@ -1371,7 +1427,7 @@ def build() -> Path:
 <p style="text-transform:uppercase;letter-spacing:.08em;font-size:12px;color:var(--mut);margin:0 0 8px;font-weight:600">Tablero abierto · actualizado el {esc(gen_fecha)}</p>
 <h1 style="font-size:clamp(30px,5vw,48px);margin:0 0 10px;letter-spacing:-.02em">{TITULO}</h1>
 <p style="font-size:19px;color:var(--fg2);max-width:720px;margin:0">Cómo viene la economía, explicado en simple. Cada número sale de fuentes oficiales (INDEC, BCRA) a través de
-<a href="https://argentinadata.mymcps.dev" style="color:var(--s1)">Argentina Data MCP</a>. Si querés el detalle, abrí «Para curiosos» debajo de cada gráfico.</p>
+<a href="{URL_MCP}" style="color:var(--s1)">Argentina Data MCP</a>. Si querés el detalle, abrí «Para curiosos» debajo de cada gráfico.</p>
 {tiles}
 </div>
 </header>
@@ -1387,14 +1443,16 @@ def build() -> Path:
 <h2>Hacé tu propio tablero</h2>
 <p>Todo el código es abierto. Para tener tu versión, con tus propios indicadores (el <a href="{REPO_URL}#readme">README</a> lo explica paso a paso, también para pedírselo a Claude):</p>
 <ol>
-<li>Sacá tu key en <a href="https://argentinadata.mymcps.dev">argentinadata.mymcps.dev</a>. El tablero usa 10 consultas por día; el termómetro necesita el plan Pro, y con el plan gratis anda todo lo demás.</li>
+<li>Sacá tu key en <a href="{URL_MCP}">argentinadata.mymcps.dev</a>. El tablero usa 10 consultas por día; el termómetro necesita el plan Pro, y con el plan gratis anda todo lo demás.</li>
 <li>Hacé un fork de <a href="{REPO_URL}">{esc(REPO_URL.replace("https://", ""))}</a>.</li>
 <li>En tu fork, cargá la key como secreto <code>ARGENTINA_DATA_API_KEY</code> (Settings → Secrets and variables → Actions).</li>
 <li>Activá GitHub Pages con «GitHub Actions» como origen (Settings → Pages). Listo: se actualiza solo todos los días.</li>
 </ol>
 <p class="mut">Datos de {esc(snap.get("origen", "Argentina Data MCP"))}, consultados el {esc(gen_fecha)}. Descargá todo en <a href="data.json">data.json</a>.
 La información es orientativa y no constituye asesoramiento financiero.</p>
+<p class="mut">Contamos visitas y clics de forma anónima, sin cookies y sin guardar tu IP (<a href="{URL_PRIVACIDAD}">cómo</a>). Una copia de este tablero no mide nada.</p>
 </div></footer>
+<script>{JS_ANALYTICS}</script>
 </body>
 </html>
 """
