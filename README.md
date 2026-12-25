@@ -2,7 +2,7 @@
 
 Un tablero abierto que muestra cómo viene la economía argentina, explicado en simple: inflación,
 dólar, actividad, empleo, salarios, tasas y reservas. Cada número sale de fuentes oficiales
-(INDEC, BCRA) a través de [Argentina Data MCP](https://argentinadata.mymcps.dev).
+(INDEC, BCRA) a través de [Argentina Data MCP](https://argdata.com.ar).
 
 **Miralo andando:** https://abenassi.github.io/coyuntura-argentina/
 
@@ -40,7 +40,7 @@ Cada actualización hace **10 consultas** al MCP, con estas cuatro herramientas:
 | `coyuntura_economica` | el «termómetro»: la tabla de actividad, industria, construcción, consumo, empleo, salario real e inflación, y el recuadro de actividad de arriba | **beta** | **Pro** |
 
 - **Con el plan Pro** (canal beta) anda todo tal cual. El precio está en
-  [argentinadata.mymcps.dev](https://argentinadata.mymcps.dev).
+  [argdata.com.ar](https://argdata.com.ar).
 - **Con el plan gratis** (canal estable, 20 consultas por día) la key no ve `coyuntura_economica` y
   la actualización falla en esa consulta. Para usar el plan gratis, sacá el termómetro: está explicado
   en [Sin plan Pro](#sin-plan-pro-sacar-el-termómetro). Lo demás entra de sobra en el cupo gratis.
@@ -66,7 +66,7 @@ comando hace las dos cosas: `gh repo fork abenassi/coyuntura-argentina --clone`.
 
 ### 2. Sacá tu cuenta y tu key en Argentina Data MCP
 
-1. Entrá a [argentinadata.mymcps.dev](https://argentinadata.mymcps.dev) y creá tu cuenta (con
+1. Entrá a [argdata.com.ar](https://argdata.com.ar) y creá tu cuenta (con
    Google).
 2. Copiá tu key desde tu panel. Es secreta: no la pegues en el código, en un issue ni en un chat.
 3. Si querés el tablero completo, suscribite al plan Pro desde la misma página (ver
