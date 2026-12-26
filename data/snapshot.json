@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-25T01:58:00Z",
+ "generado": "2026-12-26T01:54:00Z",
  "origen": "Argentina Data MCP (https://argentinadata.mymcps.dev/mcp)",
  "calls": {
   "coyuntura": {
@@ -190,13 +190,13 @@
      "nombre": "Blue",
      "compra": 1685,
      "venta": 1705,
-     "fecha_actualizacion": "2026-12-23T18:40:00.000Z",
-     "fecha_dato": "2026-12-23",
+     "fecha_actualizacion": "2026-12-23T18:35:00.000Z",
+     "fecha_dato": "2026-12-24",
      "variacion": 0,
      "spread_vs_oficial": 2.92,
      "spread_vs_mayorista": 4.67,
-     "tendencia_semanal_pct": 0.29,
-     "tendencia_semanal_desde": "2026-12-17",
+     "tendencia_semanal_pct": 0.59,
+     "tendencia_semanal_desde": "2026-12-18",
      "origen_valor": "cierre_historico"
     },
     {
@@ -204,13 +204,13 @@
      "nombre": "Banco Nación",
      "compra": 1605,
      "venta": 1655,
-     "fecha_actualizacion": "2026-12-24T21:55:00.000Z",
+     "fecha_actualizacion": "2026-12-24T18:35:00.000Z",
      "fecha_dato": "2026-12-24",
      "variacion": 0,
      "spread_vs_oficial": -0.1,
      "spread_vs_mayorista": 1.6,
-     "tendencia_semanal_pct": 0.61,
-     "tendencia_semanal_desde": "2026-12-17",
+     "tendencia_semanal_pct": 0.3,
+     "tendencia_semanal_desde": "2026-12-18",
      "origen_valor": "intradiario"
     },
     {
@@ -218,41 +218,41 @@
      "nombre": "Bolsa",
      "compra": null,
      "venta": 1664.79,
-     "fecha_actualizacion": "2026-12-24T22:55:00.000Z",
+     "fecha_actualizacion": "2026-12-25T22:55:00.000Z",
      "fecha_dato": "2026-12-24",
-     "variacion": 0.3,
+     "variacion": 0,
      "spread_vs_oficial": 0.49,
      "spread_vs_mayorista": 2.2,
-     "tendencia_semanal_pct": 1.09,
-     "tendencia_semanal_desde": "2026-12-17",
-     "origen_valor": "intradiario"
+     "tendencia_semanal_pct": 0.11,
+     "tendencia_semanal_desde": "2026-12-18",
+     "origen_valor": "cierre_historico"
     },
     {
      "tipo": "contadoconliqui",
      "nombre": "Contado con liquidación",
      "compra": null,
      "venta": 1758.49,
-     "fecha_actualizacion": "2026-12-24T22:55:00.000Z",
+     "fecha_actualizacion": "2026-12-25T22:55:00.000Z",
      "fecha_dato": "2026-12-24",
-     "variacion": -0.21,
+     "variacion": 0,
      "spread_vs_oficial": 6.15,
      "spread_vs_mayorista": 7.95,
-     "tendencia_semanal_pct": -0.52,
-     "tendencia_semanal_desde": "2026-12-17",
-     "origen_valor": "intradiario"
+     "tendencia_semanal_pct": 0.09,
+     "tendencia_semanal_desde": "2026-12-18",
+     "origen_valor": "cierre_historico"
     },
     {
      "tipo": "cripto",
      "nombre": "Cripto",
      "compra": null,
-     "venta": 1755.66,
-     "fecha_actualizacion": "2026-12-24T23:25:00.000Z",
-     "fecha_dato": "2026-12-24",
-     "variacion": 0.01,
-     "spread_vs_oficial": 5.98,
-     "spread_vs_mayorista": 7.78,
-     "tendencia_semanal_pct": 0.9,
-     "tendencia_semanal_desde": "2026-12-17",
+     "venta": 1757.61,
+     "fecha_actualizacion": "2026-12-25T23:20:00.000Z",
+     "fecha_dato": "2026-12-25",
+     "variacion": -0.19,
+     "spread_vs_oficial": 6.1,
+     "spread_vs_mayorista": 7.9,
+     "tendencia_semanal_pct": 0.84,
+     "tendencia_semanal_desde": "2026-12-18",
      "origen_valor": "intradiario"
     },
     {
@@ -265,8 +265,8 @@
      "variacion": 0.06,
      "spread_vs_oficial": -1.67,
      "spread_vs_mayorista": 0,
-     "tendencia_semanal_pct": 0.62,
-     "tendencia_semanal_desde": "2026-12-17",
+     "tendencia_semanal_pct": 0.25,
+     "tendencia_semanal_desde": "2026-12-18",
      "origen_valor": "cierre_historico"
     },
     {
@@ -279,8 +279,8 @@
      "variacion": 0.17,
      "spread_vs_oficial": 0,
      "spread_vs_mayorista": 1.69,
-     "tendencia_semanal_pct": 0.72,
-     "tendencia_semanal_desde": "2026-12-17",
+     "tendencia_semanal_pct": 0.45,
+     "tendencia_semanal_desde": "2026-12-18",
      "origen_valor": "cierre_historico"
     },
     {
@@ -288,22 +288,22 @@
      "nombre": "Tarjeta",
      "compra": 2086.5,
      "venta": 2151.5,
-     "fecha_actualizacion": "2026-12-24T21:55:00.000Z",
+     "fecha_actualizacion": "2026-12-24T18:35:00.000Z",
      "fecha_dato": "2026-12-24",
      "variacion": 0,
      "spread_vs_oficial": 29.87,
      "spread_vs_mayorista": 32.07,
-     "tendencia_semanal_pct": 0.61,
-     "tendencia_semanal_desde": "2026-12-17",
-     "origen_valor": "intradiario"
+     "tendencia_semanal_pct": 0.3,
+     "tendencia_semanal_desde": "2026-12-18",
+     "origen_valor": "cierre_historico"
     }
    ],
    "fuente": "Ámbito Financiero (via DolarAPI)",
    "fuente_url": "https://dolarapi.com",
-   "actualizado_al": "2026-12-24T23:25:00.000Z",
+   "actualizado_al": "2026-12-25T23:20:00.000Z",
    "freshness": "current",
-   "advertencia": "La cotización servida está desfasada respecto del último cierre disponible en Blue (dato del 2026-12-23, último cierre 2026-12-24). Para esas fechas conviene citar dolar_historico.",
-   "nota_spread": "spread_vs_oficial mide la venta de cada tipo contra la venta del oficial minorista (el promedio minorista de bancos que publica Ámbito, que suele coincidir con el promedio vendedor del BCRA (Com. B 9791, serie bcra:4) aunque algunos días difiere en unos pesos; no es el precio del Banco Nación, que dolar_cotizaciones sirve aparte como 'bna' (sin histórico)), un precio de mostrador que incluye el margen compra-venta de los bancos (~3-4%). Por eso el blue, el MEP/bolsa y el mayorista pueden dar spread NEGATIVO sin que eso signifique que cotizan por debajo del oficial de referencia. Para medir la brecha contra un precio sin ese margen usá spread_vs_mayorista (base: la venta del dólar mayorista, el cierre divisa de Ámbito, que suele coincidir con la divisa del Banco Nación y no es el tipo de cambio de referencia Com. A 3500 del BCRA, serie bcra:5); sale null si la respuesta no trae ese tipo. En esta respuesta hay spreads entre días distintos, porque cada tipo trae su último día con rueda: Banco Nación (dato del 2026-12-24) contra el oficial del 2026-12-23 y el mayorista del 2026-12-23; Bolsa (dato del 2026-12-24) contra el oficial del 2026-12-23 y el mayorista del 2026-12-23; Contado con liquidación (dato del 2026-12-24) contra el oficial del 2026-12-23 y el mayorista del 2026-12-23; Cripto (dato del 2026-12-24) contra el oficial del 2026-12-23 y el mayorista del 2026-12-23; Tarjeta (dato del 2026-12-24) contra el oficial del 2026-12-23 y el mayorista del 2026-12-23.",
+   "advertencia": "Hay brechas calculadas entre días distintos, que no son la brecha de un mismo día: Blue (2026-12-24), Banco Nación (2026-12-24), Bolsa (2026-12-24), Contado con liquidación (2026-12-24), Tarjeta (2026-12-24) contra el oficial del 2026-12-23 y el mayorista del 2026-12-23.",
+   "nota_spread": "spread_vs_oficial mide la venta de cada tipo contra la venta del oficial minorista (el promedio minorista de bancos que publica Ámbito, que suele coincidir con el promedio vendedor del BCRA (Com. B 9791, serie bcra:4) aunque algunos días difiere en unos pesos; no es el precio del Banco Nación, que dolar_cotizaciones sirve aparte como 'bna' (sin histórico)), un precio de mostrador que incluye el margen compra-venta de los bancos (~3-4%). Por eso el blue, el MEP/bolsa y el mayorista pueden dar spread NEGATIVO sin que eso signifique que cotizan por debajo del oficial de referencia. Para medir la brecha contra un precio sin ese margen usá spread_vs_mayorista (base: la venta del dólar mayorista, el cierre divisa de Ámbito, que suele coincidir con la divisa del Banco Nación y no es el tipo de cambio de referencia Com. A 3500 del BCRA, serie bcra:5); sale null si la respuesta no trae ese tipo. En esta respuesta hay spreads entre días distintos, porque cada tipo trae su último día con rueda: Blue (dato del 2026-12-24) contra el oficial del 2026-12-23 y el mayorista del 2026-12-23; Banco Nación (dato del 2026-12-24) contra el oficial del 2026-12-23 y el mayorista del 2026-12-23; Bolsa (dato del 2026-12-24) contra el oficial del 2026-12-23 y el mayorista del 2026-12-23; Contado con liquidación (dato del 2026-12-24) contra el oficial del 2026-12-23 y el mayorista del 2026-12-23; Cripto (dato del 2026-12-25) contra el oficial del 2026-12-23 y el mayorista del 2026-12-23; Tarjeta (dato del 2026-12-24) contra el oficial del 2026-12-23 y el mayorista del 2026-12-23.",
    "tipos": [
     {
      "tipo": "oficial",
@@ -369,7 +369,7 @@
      ],
      "definicion": "Dólar mayorista: cierre divisa del mercado mayorista (Ámbito; suele coincidir con la divisa del Banco Nación). No es la Com. A 3500 del BCRA (bcra:5)",
      "tiene_historico": true,
-     "nota": "Cierre divisa del mercado mayorista según Ámbito: suele coincidir con la cotización divisa del Banco Nación, la referencia de las normas que piden el tipo de cambio divisa del BNA (coincidió en 11 de 12 días cruzados entre el 30/9 y el 13/11/2026). No es el tipo de cambio de referencia Com. A 3500 del BCRA, contra el que liquidan los futuros de dólar de A3 y que citan muchos contratos: esa es la serie bcra:5 de la tool series (alias dolar_mayorista). Difieren entre −0,3 % y +0,3 % por día (13/11/2026: 1.543,50 contra 1.547,0336).",
+     "nota": "Cierre divisa del mercado mayorista según Ámbito: suele coincidir con la cotización divisa del Banco Nación, la referencia de las normas que piden el tipo de cambio divisa del BNA (coincidió en 11 de 12 días cruzados entre el 30/9 y el 13/11/2026). No es el tipo de cambio de referencia Com. A 3500 del BCRA, contra el que liquidan los futuros de dólar de A3 y que citan muchos contratos: esa es la serie bcra:5 de la tool series (alias dolar_mayorista). No son intercambiables: en 2026 difieren unas décimas de punto, y en días de salto cambiario pueden diferir varios puntos (30/08/2018: 37,60 contra 39,6083).",
      "cotiza_fines_de_semana": false
     },
     {
@@ -907,7 +907,7 @@
      },
      {
       "fecha": "2025-10-10",
-      "motivo": "Puente turístico no laborable"
+      "motivo": "Día del Respeto a la Diversidad Cultural (12/10)"
      },
      {
       "fecha": "2025-11-21",
@@ -1321,15 +1321,16 @@
    "nota_colapso": "Cada punto es el colapso 'last' de los días del período y va rotulado con el PRIMER día del período (fecha=2026-02-01 significa \"febrero 2026\" completo, no el valor del 1 de febrero); el último día nominal del período está en periodo_hasta. n_observaciones es la cantidad de días con fila en la serie que entraron al bucket (suman observaciones_totales; cuenta días, no valores por columna: mep y ccl traen compra nula todos los días, así que un bucket puede devolver compra=null con n_observaciones alto) y periodo_incompleto marca los buckets cuyo período no está cubierto entero por el rango consultado: no son comparables con los completos. Los huecos DENTRO de un período no se marcan ahí — se leen en n_observaciones y en cobertura.",
    "cobertura": {
     "desde": "2023-06-01",
-    "hasta": "2026-12-23",
-    "dias_habiles_del_rango": 862,
+    "hasta": "2026-12-24",
+    "dias_habiles_del_rango": 863,
     "dias_devueltos": 860,
-    "dias_habiles_faltantes_total": 2,
+    "dias_habiles_faltantes_total": 3,
     "dias_habiles_faltantes": [
      "2024-11-28",
-     "2024-12-12"
+     "2024-12-12",
+     "2026-12-24"
     ],
-    "cobertura_pct": 99.77,
+    "cobertura_pct": 99.65,
     "dias_no_habiles_con_dato": 3,
     "dias_sin_mercado": [
      {
@@ -1430,7 +1431,7 @@
      },
      {
       "fecha": "2024-12-24",
-      "motivo": "Día no laborable bancario"
+      "motivo": "Asueto del BCRA con invitación a los bancos"
      },
      {
       "fecha": "2024-12-25",
@@ -1438,7 +1439,7 @@
      },
      {
       "fecha": "2024-12-31",
-      "motivo": "Día no laborable bancario"
+      "motivo": "Asueto del BCRA con invitación a los bancos"
      },
      {
       "fecha": "2025-01-01",
@@ -1494,7 +1495,7 @@
      },
      {
       "fecha": "2025-10-10",
-      "motivo": "Puente turístico no laborable"
+      "motivo": "Día del Respeto a la Diversidad Cultural (12/10)"
      },
      {
       "fecha": "2025-11-06",
@@ -1514,7 +1515,7 @@
      },
      {
       "fecha": "2025-12-24",
-      "motivo": "Día no laborable bancario"
+      "motivo": "Asueto del BCRA con invitación a los bancos"
      },
      {
       "fecha": "2025-12-25",
@@ -1522,7 +1523,7 @@
      },
      {
       "fecha": "2025-12-31",
-      "motivo": "Día no laborable bancario"
+      "motivo": "Asueto del BCRA con invitación a los bancos"
      },
      {
       "fecha": "2026-01-01",
@@ -1605,8 +1606,14 @@
       "motivo": "Día de la Inmaculada Concepción de María"
      }
     ],
-    "nota": "Esta serie cotiza lunes a viernes. Faltan 2 de los 862 días hábiles (lun-vie) de la ventana 2023-06-01 a 2026-12-23: cualquier promedio, volatilidad o conteo de días calculado sobre esta serie NO cubre esos días. Hubo 68 días hábiles sin mercado en la ventana (feriados, Día del Bancario o feriado bancario, en dias_sin_mercado): no tienen cotización propia, no se devuelven en 'datos' y no cuentan como días hábiles en cobertura_pct."
+    "nota": "Esta serie cotiza lunes a viernes. Faltan 3 de los 863 días hábiles (lun-vie) de la ventana 2023-06-01 a 2026-12-24: cualquier promedio, volatilidad o conteo de días calculado sobre esta serie NO cubre esos días. Hubo 68 días hábiles sin mercado en la ventana (feriados, Día del Bancario o feriado bancario, en dias_sin_mercado): no tienen cotización propia, no se devuelven en 'datos' y no cuentan como días hábiles en cobertura_pct."
    },
+   "data_issues": [
+    {
+     "fecha": "2025-04-23",
+     "problema": "El oficial del 23/04/2025 está corregido: Ámbito publica 1.333,24, un 13,5 % por encima del minorista del BCRA (Com. B 9791, serie bcra:4), y los días vecinos coinciden con el BCRA al centavo. La venta de ese día es la del BCRA (1.174,51) y la compra queda sin dato."
+    }
+   ],
    "warnings": [
     "La fila del 2025-10-26 (domingo) tiene compra y venta idénticas a las del 2025-10-24. Esta serie no cotiza fines de semana: el valor parece copiado del día hábil anterior, no una rueda real.",
     "La fila del 2026-01-31 (sábado) tiene compra y venta idénticas a las del 2026-01-30. Esta serie no cotiza fines de semana: el valor parece copiado del día hábil anterior, no una rueda real.",
@@ -1805,7 +1812,7 @@
      "fecha": "2025-08-01",
      "compra": null,
      "venta": 1357.34,
-     "n_observaciones": 20,
+     "n_observaciones": 19,
      "periodo_hasta": "2025-08-31"
     },
     {
@@ -1826,7 +1833,7 @@
      "fecha": "2025-11-01",
      "compra": null,
      "venta": 1476.42,
-     "n_observaciones": 18,
+     "n_observaciones": 19,
      "periodo_hasta": "2025-11-30"
     },
     {
@@ -1854,7 +1861,7 @@
      "fecha": "2026-03-01",
      "compra": null,
      "venta": 1422.84,
-     "n_observaciones": 20,
+     "n_observaciones": 21,
      "periodo_hasta": "2026-03-31"
     },
     {
@@ -1882,7 +1889,7 @@
      "fecha": "2026-07-01",
      "compra": null,
      "venta": 1517.67,
-     "n_observaciones": 21,
+     "n_observaciones": 22,
      "periodo_hasta": "2026-07-31"
     },
     {
@@ -1917,7 +1924,7 @@
      "fecha": "2026-12-01",
      "compra": null,
      "venta": 1664.79,
-     "n_observaciones": 16,
+     "n_observaciones": 17,
      "periodo_hasta": "2026-12-31",
      "periodo_incompleto": true
     }
@@ -1925,16 +1932,18 @@
    "registros": 43,
    "frecuencia": "mensual",
    "funcion_colapso": "last",
-   "observaciones_totales": 871,
+   "observaciones_totales": 874,
    "nota_colapso": "Cada punto es el colapso 'last' de los días del período y va rotulado con el PRIMER día del período (fecha=2026-02-01 significa \"febrero 2026\" completo, no el valor del 1 de febrero); el último día nominal del período está en periodo_hasta. n_observaciones es la cantidad de días con fila en la serie que entraron al bucket (suman observaciones_totales; cuenta días, no valores por columna: mep y ccl traen compra nula todos los días, así que un bucket puede devolver compra=null con n_observaciones alto) y periodo_incompleto marca los buckets cuyo período no está cubierto entero por el rango consultado: no son comparables con los completos. Los huecos DENTRO de un período no se marcan ahí — se leen en n_observaciones y en cobertura.",
    "cobertura": {
     "desde": "2023-06-01",
     "hasta": "2026-12-24",
-    "dias_habiles_del_rango": 871,
-    "dias_devueltos": 871,
-    "dias_habiles_faltantes_total": 0,
-    "dias_habiles_faltantes": [],
-    "cobertura_pct": 100,
+    "dias_habiles_del_rango": 875,
+    "dias_devueltos": 874,
+    "dias_habiles_faltantes_total": 1,
+    "dias_habiles_faltantes": [
+     "2025-08-13"
+    ],
+    "cobertura_pct": 99.89,
     "dias_sin_mercado": [
      {
       "fecha": "2023-06-19",
@@ -2082,11 +2091,7 @@
      },
      {
       "fecha": "2025-10-10",
-      "motivo": "Puente turístico no laborable"
-     },
-     {
-      "fecha": "2025-11-21",
-      "motivo": "Puente turístico no laborable"
+      "motivo": "Día del Respeto a la Diversidad Cultural (12/10)"
      },
      {
       "fecha": "2025-11-24",
@@ -2111,10 +2116,6 @@
      {
       "fecha": "2026-02-17",
       "motivo": "Carnaval"
-     },
-     {
-      "fecha": "2026-03-23",
-      "motivo": "Puente turístico no laborable"
      },
      {
       "fecha": "2026-03-24",
@@ -2145,10 +2146,6 @@
       "motivo": "Día de la Independencia"
      },
      {
-      "fecha": "2026-07-10",
-      "motivo": "Puente turístico no laborable"
-     },
-     {
       "fecha": "2026-08-17",
       "motivo": "Paso a la Inmortalidad del Gral. José de San Martín"
      },
@@ -2169,15 +2166,11 @@
       "motivo": "Día de la Soberanía Nacional (20/11)"
      },
      {
-      "fecha": "2026-12-07",
-      "motivo": "Puente turístico no laborable"
-     },
-     {
       "fecha": "2026-12-08",
       "motivo": "Día de la Inmaculada Concepción de María"
      }
     ],
-    "nota": "Esta serie cotiza lunes a viernes. La serie cubre los 871 días hábiles (lun-vie) de la ventana 2023-06-01 a 2026-12-24. Hubo 60 días hábiles sin mercado en la ventana (feriados, Día del Bancario o feriado bancario, en dias_sin_mercado): no tienen cotización propia, no se devuelven en 'datos' y no cuentan como días hábiles en cobertura_pct."
+    "nota": "Esta serie cotiza lunes a viernes. Faltan 1 de los 875 días hábiles (lun-vie) de la ventana 2023-06-01 a 2026-12-24: cualquier promedio, volatilidad o conteo de días calculado sobre esta serie NO cubre esos días. Hubo 56 días hábiles sin mercado en la ventana (feriados, Día del Bancario o feriado bancario, en dias_sin_mercado): no tienen cotización propia, no se devuelven en 'datos' y no cuentan como días hábiles en cobertura_pct."
    },
    "data_issues": [
     {
@@ -2733,7 +2726,7 @@
      "representation_mode": "pct_change",
      "representation_mode_sugerido": null,
      "origen": {
-      "descargado_el": "2026-12-24T18:48:35-03:00",
+      "descargado_el": "2026-12-25T18:41:58-03:00",
       "fuente_web": "https://www.indec.gob.ar/indec/web/Nivel4-Tema-3-5-31",
       "archivos_origen": [
        "https://apis.datos.gob.ar/series/api/series/?ids=148.3_INIVELNAL_DICI_M_26",
@@ -3003,7 +2996,7 @@
      "representation_mode": "pct_change_year",
      "representation_mode_sugerido": null,
      "origen": {
-      "descargado_el": "2026-12-24T18:48:35-03:00",
+      "descargado_el": "2026-12-25T18:41:58-03:00",
       "fuente_web": "https://www.indec.gob.ar/indec/web/Nivel4-Tema-3-5-31",
       "archivos_origen": [
        "https://apis.datos.gob.ar/series/api/series/?ids=148.3_INIVELNAL_DICI_M_26",
@@ -3265,7 +3258,7 @@
      "representation_mode": "pct_change",
      "representation_mode_sugerido": null,
      "origen": {
-      "descargado_el": "2026-12-24T18:48:35-03:00",
+      "descargado_el": "2026-12-25T18:41:58-03:00",
       "fuente_web": "https://www.indec.gob.ar/indec/web/Nivel4-Tema-3-5-31",
       "archivos_origen": [
        "https://apis.datos.gob.ar/series/api/series/?ids=148.3_INUCLEONAL_DICI_M_19",
@@ -3512,7 +3505,7 @@
      "representation_mode": "value",
      "representation_mode_sugerido": "value — esta serie YA es una variación, no aplicar pct_change",
      "origen": {
-      "descargado_el": "2026-12-24T05:45:06-03:00",
+      "descargado_el": "2026-12-25T05:45:06-03:00",
       "fuente_web": "https://www.bcra.gob.ar/relevamiento-expectativas-mercado-rem/",
       "archivos_origen": [],
       "calculo": null
@@ -3720,7 +3713,7 @@
      "representation_mode": "value",
      "representation_mode_sugerido": "pct_change_year — los índices se interpretan mejor como variación interanual",
      "origen": {
-      "descargado_el": "2026-12-24T18:48:35-03:00",
+      "descargado_el": "2026-12-25T18:41:58-03:00",
       "fuente_web": "https://www.indec.gob.ar/indec/web/Nivel4-Tema-3-9-48",
       "archivos_origen": [
        "https://apis.datos.gob.ar/series/api/series/?ids=143.3_NO_PR_2004_A_21"
@@ -3732,7 +3725,7 @@
       "via": "alias",
       "confianza": "alta"
      },
-     "nota": "Esta serie se publica con 2-3 meses de rezago respecto al período que mide. Su último dato es de 2026-10-01 (hace 84 días): citá esa fecha, no lo presentes como valor actual."
+     "nota": "Esta serie se publica con 2-3 meses de rezago respecto al período que mide. Su último dato es de 2026-10-01 (hace 85 días): citá esa fecha, no lo presentes como valor actual."
     },
     {
      "serie_id": "indec:45.2_ECTDT_0_T_33",
@@ -3818,7 +3811,7 @@
      "representation_mode": "value",
      "representation_mode_sugerido": "value — las tasas/porcentajes se leen directamente, pct_change daría '% del %'",
      "origen": {
-      "descargado_el": "2026-12-24T18:48:35-03:00",
+      "descargado_el": "2026-12-25T18:41:58-03:00",
       "fuente_web": "https://www.indec.gob.ar/indec/web/Nivel4-Tema-4-31-58",
       "archivos_origen": [
        "https://apis.datos.gob.ar/series/api/series/?ids=45.2_ECTDT_0_T_33"
@@ -4050,7 +4043,7 @@
      "representation_mode": "value",
      "representation_mode_sugerido": null,
      "origen": {
-      "descargado_el": "2026-12-24T05:45:06-03:00",
+      "descargado_el": "2026-12-25T05:45:06-03:00",
       "fuente_web": "https://www.bcra.gob.ar/relevamiento-expectativas-mercado-rem/",
       "archivos_origen": [],
       "calculo": null
@@ -4072,7 +4065,7 @@
     "hasta": null
    },
    "warnings": [
-    "Serie 'indec:143.3_NO_PR_2004_A_21' (emae_original): Esta serie se publica con 2-3 meses de rezago respecto al período que mide. Su último dato es de 2026-10-01 (hace 84 días): citá esa fecha, no lo presentes como valor actual.",
+    "Serie 'indec:143.3_NO_PR_2004_A_21' (emae_original): Esta serie se publica con 2-3 meses de rezago respecto al período que mide. Su último dato es de 2026-10-01 (hace 85 días): citá esa fecha, no lo presentes como valor actual.",
     "Serie 'indec:45.2_ECTDT_0_T_33' (eph_continua_tasa_desempleo_total): se pidió desde 2023-06-01 pero los datos disponibles arrancan en 2023-07-01. El rango fue truncado.",
     "Los bloques aplican representation_mode distintos (pct_change, pct_change_year, value); el campo de nivel superior reporta el pedido 'value'. Leé representation_mode de cada serie."
    ]
@@ -4086,13 +4079,14 @@
      "fuente": "BCRA",
      "frecuencia_original": "diaria",
      "unidad": "millones_usd",
+     "moneda": "moneda extranjera",
      "activa": true,
      "fecha_fin": "2026-12-22",
      "dato_atrasado": false,
      "frescura": {
       "estado": "al_dia",
-      "texto": "al día: el dato del 23 de diciembre se espera para el 29 de diciembre",
-      "fecha_esperada": "2026-12-29",
+      "texto": "al día: el dato del 23 de diciembre se espera para el 28 de diciembre",
+      "fecha_esperada": "2026-12-28",
       "tipo_fecha": "estimada"
      },
      "datos": [
@@ -4413,7 +4407,7 @@
      "representation_mode": "value",
      "representation_mode_sugerido": null,
      "origen": {
-      "descargado_el": "2026-12-24T17:04:27-03:00",
+      "descargado_el": "2026-12-25T04:39:58-03:00",
       "fuente_web": "https://www.bcra.gob.ar/PublicacionesEstadisticas/Principales_variables.asp",
       "archivos_origen": [
        "https://api.bcra.gob.ar/estadisticas/v4.0/Monetarias/1"
@@ -4430,7 +4424,7 @@
       "via": "alias",
       "confianza": "alta"
      },
-     "nota": "El BCRA publica esta serie con ~2 días hábiles de rezago — no es el cierre de hoy. Su último dato es del 2026-12-22 (hace 2 días): citá esa fecha, no lo presentes como valor actual."
+     "nota": "El BCRA publica esta serie con ~2 días hábiles de rezago — no es el cierre de hoy. Su último dato es del 2026-12-22 (hace 3 días): citá esa fecha, no lo presentes como valor actual."
     },
     {
      "serie_id": "bcra:1190",
@@ -4439,13 +4433,14 @@
      "fuente": "BCRA",
      "frecuencia_original": "diaria",
      "unidad": "porcentaje_anual",
+     "moneda": "pesos",
      "activa": true,
      "fecha_fin": "2026-12-23",
      "dato_atrasado": false,
      "frescura": {
       "estado": "al_dia",
-      "texto": "al día: el dato del 28 de diciembre se espera para el 4 de enero de 2027",
-      "fecha_esperada": "2027-01-04",
+      "texto": "al día: el dato del 24 de diciembre se espera para el 30 de diciembre",
+      "fecha_esperada": "2026-12-30",
       "tipo_fecha": "estimada"
      },
      "datos": [
@@ -4766,7 +4761,7 @@
      "representation_mode": "value",
      "representation_mode_sugerido": "value — las tasas/porcentajes se leen directamente, pct_change daría '% del %'",
      "origen": {
-      "descargado_el": "2026-12-24T16:05:23-03:00",
+      "descargado_el": "2026-12-25T04:40:40-03:00",
       "fuente_web": "https://www.bcra.gob.ar/PublicacionesEstadisticas/Principales_variables.asp",
       "archivos_origen": [
        "https://api.bcra.gob.ar/estadisticas/v4.0/Monetarias/1190"
@@ -4791,6 +4786,7 @@
      "fuente": "BCRA",
      "frecuencia_original": "diaria",
      "unidad": "pesos",
+     "moneda": "pesos",
      "activa": true,
      "fecha_fin": "2027-01-15",
      "dato_atrasado": false,
@@ -5097,20 +5093,20 @@
       },
       {
        "fecha": "2026-12-01",
-       "valor": 2255.81,
-       "n_observaciones": 24,
+       "valor": 2256.89,
+       "n_observaciones": 25,
        "periodo_hasta": "2026-12-31",
-       "datos_hasta": "2026-12-24",
+       "datos_hasta": "2026-12-25",
        "periodo_incompleto": true
       }
      ],
      "resumen": {
       "primer_valor": 272.76,
-      "ultimo_valor": 2255.81,
+      "ultimo_valor": 2256.89,
       "valor_minimo": 272.76,
-      "valor_maximo": 2255.81,
-      "promedio": 1328.3991,
-      "variacion_total_pct": 727.0311,
+      "valor_maximo": 2256.89,
+      "promedio": 1328.4242,
+      "variacion_total_pct": 727.427,
       "datos_count": 43,
       "tendencia": "sube",
       "tendencia_ventana": "tendencia = últimos 5 puntos de la serie mostrada; variacion_total_pct = cambio entre el primer y el último valor de esa MISMA serie mostrada (no se aplicó ninguna transformación, ambos campos describen exactamente los mismos datos)"
@@ -5118,7 +5114,7 @@
      "representation_mode": "value",
      "representation_mode_sugerido": null,
      "origen": {
-      "descargado_el": "2026-12-24T04:41:45-03:00",
+      "descargado_el": "2026-12-25T04:39:59-03:00",
       "fuente_web": "https://www.bcra.gob.ar/PublicacionesEstadisticas/Principales_variables.asp",
       "archivos_origen": [
        "https://api.bcra.gob.ar/estadisticas/v4.0/Monetarias/31"
@@ -5135,7 +5131,7 @@
       "via": "alias",
       "confianza": "alta"
      },
-     "nota": "Valor oficial del BCRA. El sábado, el domingo y el lunes la UVA repite el mismo valor, y el día después de un feriado también repite: el BCRA la calcula con el CER del día hábil bancario anterior (14,05 × CER del día hábil anterior / CER del 31/3/2016, Com. \"A\" 6069), y esos tres días tienen el mismo día hábil anterior, normalmente el viernes. El martes el salto junta esos días. Para una cuota o un plazo fijo UVA se usa el valor publicado para esa fecha, aunque repita. El BCRA ya publicó el valor oficial hasta el 2027-01-15 (lo calcula por adelantado; no es una proyección). Estos datos llegan hasta hoy (2026-12-24), así que el último valor es el vigente; para los siguientes pedí fecha_hasta='2027-01-15'."
+     "nota": "Valor oficial del BCRA. El sábado, el domingo y el lunes la UVA repite el mismo valor, y el día después de un feriado también repite: el BCRA la calcula con el CER del día hábil bancario anterior (14,05 × CER del día hábil anterior / CER del 31/3/2016, Com. \"A\" 6069), y esos tres días tienen el mismo día hábil anterior, normalmente el viernes. El martes el salto junta esos días. Para una cuota o un plazo fijo UVA se usa el valor publicado para esa fecha, aunque repita. El BCRA ya publicó el valor oficial hasta el 2027-01-15 (lo calcula por adelantado; no es una proyección). Estos datos llegan hasta hoy (2026-12-25), así que el último valor es el vigente; para los siguientes pedí fecha_hasta='2027-01-15'."
     }
    ],
    "no_encontradas": [],
@@ -5147,10 +5143,10 @@
     "hasta": null
    },
    "warnings": [
-    "Serie 'bcra:1' (Reservas internacionales): El BCRA publica esta serie con ~2 días hábiles de rezago — no es el cierre de hoy. Su último dato es del 2026-12-22 (hace 2 días): citá esa fecha, no lo presentes como valor actual.",
+    "Serie 'bcra:1' (Reservas internacionales): El BCRA publica esta serie con ~2 días hábiles de rezago — no es el cierre de hoy. Su último dato es del 2026-12-22 (hace 3 días): citá esa fecha, no lo presentes como valor actual.",
     "Serie 'bcra:1' (Reservas internacionales): un período del colapso a mensual no está cubierto entero — diciembre 2026: datos del 2026-12-01 al 2026-12-22. Ese punto trae periodo_incompleto=true (datos_hasta dice hasta dónde llega) y su valor resume sólo lo que entró: no es el dato del período completo ni es comparable con los períodos enteros. Al citarlo, decí qué tramo cubre (p. ej. \"acumulada enero-septiembre\", no \"la del año\").",
     "Serie 'bcra:1190' (Tasa de interés de depósitos a plazo fijo en pesos de personas humanas): un período del colapso a mensual no está cubierto entero — diciembre 2026: datos del 2026-12-01 al 2026-12-23. Ese punto trae periodo_incompleto=true (datos_hasta dice hasta dónde llega) y su valor resume sólo lo que entró: no es el dato del período completo ni es comparable con los períodos enteros. Al citarlo, decí qué tramo cubre (p. ej. \"acumulada enero-septiembre\", no \"la del año\").",
-    "Serie 'bcra:31' (Unidad de valor adquisitivo (base 31.3.16=14.05)): un período del colapso a mensual no está cubierto entero — diciembre 2026: datos del 2026-12-01 al 2026-12-24. Ese punto trae periodo_incompleto=true (datos_hasta dice hasta dónde llega) y su valor resume sólo lo que entró: no es el dato del período completo ni es comparable con los períodos enteros. Al citarlo, decí qué tramo cubre (p. ej. \"acumulada enero-septiembre\", no \"la del año\")."
+    "Serie 'bcra:31' (Unidad de valor adquisitivo (base 31.3.16=14.05)): un período del colapso a mensual no está cubierto entero — diciembre 2026: datos del 2026-12-01 al 2026-12-25. Ese punto trae periodo_incompleto=true (datos_hasta dice hasta dónde llega) y su valor resume sólo lo que entró: no es el dato del período completo ni es comparable con los períodos enteros. Al citarlo, decí qué tramo cubre (p. ej. \"acumulada enero-septiembre\", no \"la del año\")."
    ]
   },
   "largo_series": {
@@ -5782,7 +5778,7 @@
      "representation_mode": "pct_change",
      "representation_mode_sugerido": null,
      "origen": {
-      "descargado_el": "2026-12-24T18:48:35-03:00",
+      "descargado_el": "2026-12-25T18:41:58-03:00",
       "fuente_web": "https://www.indec.gob.ar/indec/web/Nivel4-Tema-3-5-31",
       "archivos_origen": [
        "https://apis.datos.gob.ar/series/api/series/?ids=148.3_INIVELNAL_DICI_M_26",
@@ -5817,13 +5813,14 @@
      "fuente": "BCRA",
      "frecuencia_original": "diaria",
      "unidad": "porcentaje_anual",
+     "moneda": "pesos",
      "activa": true,
      "fecha_fin": "2026-12-23",
      "dato_atrasado": false,
      "frescura": {
       "estado": "al_dia",
-      "texto": "al día: el dato del 28 de diciembre se espera para el 4 de enero de 2027",
-      "fecha_esperada": "2027-01-04",
+      "texto": "al día: el dato del 24 de diciembre se espera para el 30 de diciembre",
+      "fecha_esperada": "2026-12-30",
       "tipo_fecha": "estimada"
      },
      "datos": [
@@ -6690,7 +6687,7 @@
      "representation_mode": "value",
      "representation_mode_sugerido": "value — las tasas/porcentajes se leen directamente, pct_change daría '% del %'",
      "origen": {
-      "descargado_el": "2026-12-24T16:05:23-03:00",
+      "descargado_el": "2026-12-25T04:40:40-03:00",
       "fuente_web": "https://www.bcra.gob.ar/PublicacionesEstadisticas/Principales_variables.asp",
       "archivos_origen": [
        "https://api.bcra.gob.ar/estadisticas/v4.0/Monetarias/1190"
@@ -6715,6 +6712,7 @@
      "fuente": "BCRA",
      "frecuencia_original": "diaria",
      "unidad": "pesos",
+     "moneda": "pesos",
      "activa": true,
      "fecha_fin": "2027-01-15",
      "dato_atrasado": false,
@@ -7567,20 +7565,20 @@
       },
       {
        "fecha": "2026-12-01",
-       "valor": 2255.81,
-       "n_observaciones": 24,
+       "valor": 2256.89,
+       "n_observaciones": 25,
        "periodo_hasta": "2026-12-31",
-       "datos_hasta": "2026-12-24",
+       "datos_hasta": "2026-12-25",
        "periodo_incompleto": true
       }
      ],
      "resumen": {
       "primer_valor": 17.26,
-      "ultimo_valor": 2255.81,
+      "ultimo_valor": 2256.89,
       "valor_minimo": 17.26,
-      "valor_maximo": 2255.81,
-      "promedio": 516.8501,
-      "variacion_total_pct": 12969.5829,
+      "valor_maximo": 2256.89,
+      "promedio": 516.859,
+      "variacion_total_pct": 12975.8401,
       "datos_count": 121,
       "tendencia": "sube",
       "tendencia_ventana": "tendencia = últimos 5 puntos de la serie mostrada; variacion_total_pct = cambio entre el primer y el último valor de esa MISMA serie mostrada (no se aplicó ninguna transformación, ambos campos describen exactamente los mismos datos)"
@@ -7588,7 +7586,7 @@
      "representation_mode": "value",
      "representation_mode_sugerido": null,
      "origen": {
-      "descargado_el": "2026-12-24T04:41:45-03:00",
+      "descargado_el": "2026-12-25T04:39:59-03:00",
       "fuente_web": "https://www.bcra.gob.ar/PublicacionesEstadisticas/Principales_variables.asp",
       "archivos_origen": [
        "https://api.bcra.gob.ar/estadisticas/v4.0/Monetarias/31"
@@ -7605,7 +7603,7 @@
       "via": "alias",
       "confianza": "alta"
      },
-     "nota": "Valor oficial del BCRA. El sábado, el domingo y el lunes la UVA repite el mismo valor, y el día después de un feriado también repite: el BCRA la calcula con el CER del día hábil bancario anterior (14,05 × CER del día hábil anterior / CER del 31/3/2016, Com. \"A\" 6069), y esos tres días tienen el mismo día hábil anterior, normalmente el viernes. El martes el salto junta esos días. Para una cuota o un plazo fijo UVA se usa el valor publicado para esa fecha, aunque repita. El BCRA ya publicó el valor oficial hasta el 2027-01-15 (lo calcula por adelantado; no es una proyección). Estos datos llegan hasta hoy (2026-12-24), así que el último valor es el vigente; para los siguientes pedí fecha_hasta='2027-01-15'."
+     "nota": "Valor oficial del BCRA. El sábado, el domingo y el lunes la UVA repite el mismo valor, y el día después de un feriado también repite: el BCRA la calcula con el CER del día hábil bancario anterior (14,05 × CER del día hábil anterior / CER del 31/3/2016, Com. \"A\" 6069), y esos tres días tienen el mismo día hábil anterior, normalmente el viernes. El martes el salto junta esos días. Para una cuota o un plazo fijo UVA se usa el valor publicado para esa fecha, aunque repita. El BCRA ya publicó el valor oficial hasta el 2027-01-15 (lo calcula por adelantado; no es una proyección). Estos datos llegan hasta hoy (2026-12-25), así que el último valor es el vigente; para los siguientes pedí fecha_hasta='2027-01-15'."
     }
    ],
    "no_encontradas": [],
@@ -7618,7 +7616,7 @@
    },
    "warnings": [
     "Serie 'bcra:1190' (Tasa de interés de depósitos a plazo fijo en pesos de personas humanas): un período del colapso a mensual no está cubierto entero — diciembre 2026: datos del 2026-12-01 al 2026-12-23. Ese punto trae periodo_incompleto=true (datos_hasta dice hasta dónde llega) y su valor resume sólo lo que entró: no es el dato del período completo ni es comparable con los períodos enteros. Al citarlo, decí qué tramo cubre (p. ej. \"acumulada enero-septiembre\", no \"la del año\").",
-    "Serie 'bcra:31' (Unidad de valor adquisitivo (base 31.3.16=14.05)): un período del colapso a mensual no está cubierto entero — diciembre 2026: datos del 2026-12-01 al 2026-12-24. Ese punto trae periodo_incompleto=true (datos_hasta dice hasta dónde llega) y su valor resume sólo lo que entró: no es el dato del período completo ni es comparable con los períodos enteros. Al citarlo, decí qué tramo cubre (p. ej. \"acumulada enero-septiembre\", no \"la del año\").",
+    "Serie 'bcra:31' (Unidad de valor adquisitivo (base 31.3.16=14.05)): un período del colapso a mensual no está cubierto entero — diciembre 2026: datos del 2026-12-01 al 2026-12-25. Ese punto trae periodo_incompleto=true (datos_hasta dice hasta dónde llega) y su valor resume sólo lo que entró: no es el dato del período completo ni es comparable con los períodos enteros. Al citarlo, decí qué tramo cubre (p. ej. \"acumulada enero-septiembre\", no \"la del año\").",
     "Serie 'indec:148.3_INIVELNAL_DICI_M_26' (Inflación mensual (variación % del IPC nacional, INDEC)): se pidió desde 2016-12-01 pero los datos disponibles arrancan en 2017-01-01. El rango fue truncado.",
     "Los bloques aplican representation_mode distintos (pct_change, value); el campo de nivel superior reporta el pedido 'value'. Leé representation_mode de cada serie."
    ]
@@ -8833,7 +8831,7 @@
      },
      {
       "fecha": "2025-10-10",
-      "motivo": "Puente turístico no laborable"
+      "motivo": "Día del Respeto a la Diversidad Cultural (12/10)"
      },
      {
       "fecha": "2025-11-21",
@@ -9396,7 +9394,7 @@
      "fecha": "2025-08-01",
      "compra": null,
      "venta": 1357.34,
-     "n_observaciones": 20,
+     "n_observaciones": 19,
      "periodo_hasta": "2025-08-31"
     },
     {
@@ -9417,7 +9415,7 @@
      "fecha": "2025-11-01",
      "compra": null,
      "venta": 1476.42,
-     "n_observaciones": 18,
+     "n_observaciones": 19,
      "periodo_hasta": "2025-11-30"
     },
     {
@@ -9445,7 +9443,7 @@
      "fecha": "2026-03-01",
      "compra": null,
      "venta": 1422.84,
-     "n_observaciones": 20,
+     "n_observaciones": 21,
      "periodo_hasta": "2026-03-31"
     },
     {
@@ -9473,7 +9471,7 @@
      "fecha": "2026-07-01",
      "compra": null,
      "venta": 1517.67,
-     "n_observaciones": 21,
+     "n_observaciones": 22,
      "periodo_hasta": "2026-07-31"
     },
     {
@@ -9508,7 +9506,7 @@
      "fecha": "2026-12-01",
      "compra": null,
      "venta": 1664.79,
-     "n_observaciones": 16,
+     "n_observaciones": 17,
      "periodo_hasta": "2026-12-31",
      "periodo_incompleto": true
     }
@@ -9516,158 +9514,20 @@
    "registros": 82,
    "frecuencia": "mensual",
    "funcion_colapso": "last",
-   "observaciones_totales": 1878,
+   "observaciones_totales": 1881,
    "nota_colapso": "Cada punto es el colapso 'last' de los días del período y va rotulado con el PRIMER día del período (fecha=2026-02-01 significa \"febrero 2026\" completo, no el valor del 1 de febrero); el último día nominal del período está en periodo_hasta. n_observaciones es la cantidad de días con fila en la serie que entraron al bucket (suman observaciones_totales; cuenta días, no valores por columna: mep y ccl traen compra nula todos los días, así que un bucket puede devolver compra=null con n_observaciones alto) y periodo_incompleto marca los buckets cuyo período no está cubierto entero por el rango consultado: no son comparables con los completos. Los huecos DENTRO de un período no se marcan ahí — se leen en n_observaciones y en cobertura.",
    "cobertura": {
     "desde": "2020-03-20",
     "hasta": "2026-12-24",
-    "dias_habiles_del_rango": 1665,
-    "dias_devueltos": 1665,
-    "dias_habiles_faltantes_total": 0,
-    "dias_habiles_faltantes": [],
-    "cobertura_pct": 100,
+    "dias_habiles_del_rango": 1669,
+    "dias_devueltos": 1668,
+    "dias_habiles_faltantes_total": 1,
+    "dias_habiles_faltantes": [
+     "2025-08-13"
+    ],
+    "cobertura_pct": 99.94,
     "dias_no_habiles_con_dato": 213,
     "dias_sin_mercado": [
-     {
-      "fecha": "2020-04-09",
-      "motivo": "Jueves Santo (día no laborable)"
-     },
-     {
-      "fecha": "2021-01-01",
-      "motivo": "Año nuevo"
-     },
-     {
-      "fecha": "2021-02-15",
-      "motivo": "Carnaval"
-     },
-     {
-      "fecha": "2021-02-16",
-      "motivo": "Carnaval"
-     },
-     {
-      "fecha": "2021-03-24",
-      "motivo": "Día Nacional de la Memoria por la Verdad y la Justicia"
-     },
-     {
-      "fecha": "2021-04-01",
-      "motivo": "Jueves Santo (día no laborable)"
-     },
-     {
-      "fecha": "2021-04-02",
-      "motivo": "Viernes Santo"
-     },
-     {
-      "fecha": "2021-05-24",
-      "motivo": "Feriado Puente Turístico"
-     },
-     {
-      "fecha": "2021-05-25",
-      "motivo": "Día de la Revolución de Mayo"
-     },
-     {
-      "fecha": "2021-06-21",
-      "motivo": "Paso a la Inmortalidad del General Martín Miguel de Güemes (17/06)"
-     },
-     {
-      "fecha": "2021-07-09",
-      "motivo": "Día de la Independencia"
-     },
-     {
-      "fecha": "2021-08-16",
-      "motivo": "Paso a la Inmortalidad del Gral. José de San Martín (17/08)"
-     },
-     {
-      "fecha": "2021-10-08",
-      "motivo": "Feriado Puente Turístico"
-     },
-     {
-      "fecha": "2021-10-11",
-      "motivo": "Día del Respeto a la Diversidad Cultural (12/10)"
-     },
-     {
-      "fecha": "2021-11-22",
-      "motivo": "Feriado Puente Turístico"
-     },
-     {
-      "fecha": "2021-12-08",
-      "motivo": "Día de la Inmaculada Concepción de María"
-     },
-     {
-      "fecha": "2022-02-28",
-      "motivo": "Carnaval"
-     },
-     {
-      "fecha": "2022-03-01",
-      "motivo": "Carnaval"
-     },
-     {
-      "fecha": "2022-03-24",
-      "motivo": "Día Nacional de la Memoria por la Verdad y la Justicia"
-     },
-     {
-      "fecha": "2022-04-14",
-      "motivo": "Jueves Santo (día no laborable)"
-     },
-     {
-      "fecha": "2022-04-15",
-      "motivo": "Viernes Santo"
-     },
-     {
-      "fecha": "2022-05-18",
-      "motivo": "Censo Nacional"
-     },
-     {
-      "fecha": "2022-05-25",
-      "motivo": "Día de la Revolución de Mayo"
-     },
-     {
-      "fecha": "2022-06-17",
-      "motivo": "Feriado Puente Turístico"
-     },
-     {
-      "fecha": "2022-06-20",
-      "motivo": "Paso a la Inmortalidad del General Manuel Belgrano"
-     },
-     {
-      "fecha": "2022-08-15",
-      "motivo": "Paso a la Inmortalidad del Gral. José de San Martín"
-     },
-     {
-      "fecha": "2022-09-02",
-      "motivo": "Decreto de Necesidad y Urgencia 573/2022"
-     },
-     {
-      "fecha": "2022-10-07",
-      "motivo": "Feriado Puente Turístico"
-     },
-     {
-      "fecha": "2022-10-10",
-      "motivo": "Día del Respeto a la Diversidad Cultural"
-     },
-     {
-      "fecha": "2022-11-21",
-      "motivo": "Feriado Puente Turístico"
-     },
-     {
-      "fecha": "2022-12-08",
-      "motivo": "Día de la Inmaculada Concepción de María"
-     },
-     {
-      "fecha": "2022-12-09",
-      "motivo": "Feriado Puente Turístico"
-     },
-     {
-      "fecha": "2023-02-20",
-      "motivo": "Carnaval"
-     },
-     {
-      "fecha": "2023-02-21",
-      "motivo": "Carnaval"
-     },
-     {
-      "fecha": "2023-03-24",
-      "motivo": "Día Nacional de la Memoria por la Verdad y la Justicia"
-     },
      {
       "fecha": "2023-04-06",
       "motivo": "Jueves Santo (día no laborable)"
@@ -9834,11 +9694,7 @@
      },
      {
       "fecha": "2025-10-10",
-      "motivo": "Puente turístico no laborable"
-     },
-     {
-      "fecha": "2025-11-21",
-      "motivo": "Puente turístico no laborable"
+      "motivo": "Día del Respeto a la Diversidad Cultural (12/10)"
      },
      {
       "fecha": "2025-11-24",
@@ -9863,10 +9719,6 @@
      {
       "fecha": "2026-02-17",
       "motivo": "Carnaval"
-     },
-     {
-      "fecha": "2026-03-23",
-      "motivo": "Puente turístico no laborable"
      },
      {
       "fecha": "2026-03-24",
@@ -9897,10 +9749,6 @@
       "motivo": "Día de la Independencia"
      },
      {
-      "fecha": "2026-07-10",
-      "motivo": "Puente turístico no laborable"
-     },
-     {
       "fecha": "2026-08-17",
       "motivo": "Paso a la Inmortalidad del Gral. José de San Martín"
      },
@@ -9921,437 +9769,13 @@
       "motivo": "Día de la Soberanía Nacional (20/11)"
      },
      {
-      "fecha": "2026-12-07",
-      "motivo": "Puente turístico no laborable"
-     },
-     {
       "fecha": "2026-12-08",
       "motivo": "Día de la Inmaculada Concepción de María"
      }
     ],
-    "nota": "Esta serie cotiza lunes a viernes. La serie cubre los 1665 días hábiles (lun-vie) de la ventana 2020-03-20 a 2026-12-24. Hubo 100 días hábiles sin mercado en la ventana (feriados, Día del Bancario o feriado bancario, en dias_sin_mercado): no tienen cotización propia, no se devuelven en 'datos' y no cuentan como días hábiles en cobertura_pct. La ventana arranca el 2020-03-20 (primer día con dato) y no el 2020-03-01 que pediste."
+    "nota": "Esta serie cotiza lunes a viernes. Faltan 1 de los 1669 días hábiles (lun-vie) de la ventana 2020-03-20 a 2026-12-24: cualquier promedio, volatilidad o conteo de días calculado sobre esta serie NO cubre esos días. Antes de 2021 los feriados nacionales cuentan como día hábil sin dato (el mercado no cotiza esos días): parte de esos faltantes son feriados y no huecos del collector. Hubo 96 días hábiles sin mercado en la ventana (feriados, Día del Bancario o feriado bancario, en dias_sin_mercado): no tienen cotización propia, no se devuelven en 'datos' y no cuentan como días hábiles en cobertura_pct. La ventana arranca el 2020-03-20 (primer día con dato) y no el 2020-03-01 que pediste."
    },
    "data_issues": [
-    {
-     "fecha": "2020-04-16",
-     "problema": "El CCL (102.1) quedó por debajo del MEP (103.37) ese día. Es inusual (el CCL suele cotizar igual o por encima del MEP) y puede deberse a un precio de cierre desfasado en la fuente. Verificá contra la fuente oficial antes de usarlo."
-    },
-    {
-     "fecha": "2020-06-22",
-     "problema": "El CCL (105.49) quedó por debajo del MEP (108.12) ese día. Es inusual (el CCL suele cotizar igual o por encima del MEP) y puede deberse a un precio de cierre desfasado en la fuente. Verificá contra la fuente oficial antes de usarlo."
-    },
-    {
-     "fecha": "2020-09-10",
-     "problema": "El CCL (120.91) quedó por debajo del MEP (123.41) ese día. Es inusual (el CCL suele cotizar igual o por encima del MEP) y puede deberse a un precio de cierre desfasado en la fuente. Verificá contra la fuente oficial antes de usarlo."
-    },
-    {
-     "fecha": "2021-01-07",
-     "problema": "El CCL (145.29) quedó por debajo del MEP (145.84) ese día. Es inusual (el CCL suele cotizar igual o por encima del MEP) y puede deberse a un precio de cierre desfasado en la fuente. Verificá contra la fuente oficial antes de usarlo."
-    },
-    {
-     "fecha": "2021-02-05",
-     "problema": "El CCL (147.14) quedó por debajo del MEP (149.6) ese día. Es inusual (el CCL suele cotizar igual o por encima del MEP) y puede deberse a un precio de cierre desfasado en la fuente. Verificá contra la fuente oficial antes de usarlo."
-    },
-    {
-     "fecha": "2021-02-06",
-     "problema": "El CCL (147.14) quedó por debajo del MEP (149.6) ese día. Es inusual (el CCL suele cotizar igual o por encima del MEP) y puede deberse a un precio de cierre desfasado en la fuente. Verificá contra la fuente oficial antes de usarlo."
-    },
-    {
-     "fecha": "2021-02-07",
-     "problema": "El CCL (147.14) quedó por debajo del MEP (149.6) ese día. Es inusual (el CCL suele cotizar igual o por encima del MEP) y puede deberse a un precio de cierre desfasado en la fuente. Verificá contra la fuente oficial antes de usarlo."
-    },
-    {
-     "fecha": "2021-02-08",
-     "problema": "El CCL (147.14) quedó por debajo del MEP (149.6) ese día. Es inusual (el CCL suele cotizar igual o por encima del MEP) y puede deberse a un precio de cierre desfasado en la fuente. Verificá contra la fuente oficial antes de usarlo."
-    },
-    {
-     "fecha": "2021-03-09",
-     "problema": "El CCL (144.73) quedó por debajo del MEP (145.39) ese día. Es inusual (el CCL suele cotizar igual o por encima del MEP) y puede deberse a un precio de cierre desfasado en la fuente. Verificá contra la fuente oficial antes de usarlo."
-    },
-    {
-     "fecha": "2021-08-13",
-     "problema": "El CCL (165.31) quedó por debajo del MEP (169.45) ese día. Es inusual (el CCL suele cotizar igual o por encima del MEP) y puede deberse a un precio de cierre desfasado en la fuente. Verificá contra la fuente oficial antes de usarlo."
-    },
-    {
-     "fecha": "2021-08-14",
-     "problema": "El CCL (165.31) quedó por debajo del MEP (169.45) ese día. Es inusual (el CCL suele cotizar igual o por encima del MEP) y puede deberse a un precio de cierre desfasado en la fuente. Verificá contra la fuente oficial antes de usarlo."
-    },
-    {
-     "fecha": "2021-08-15",
-     "problema": "El CCL (165.31) quedó por debajo del MEP (169.45) ese día. Es inusual (el CCL suele cotizar igual o por encima del MEP) y puede deberse a un precio de cierre desfasado en la fuente. Verificá contra la fuente oficial antes de usarlo."
-    },
-    {
-     "fecha": "2021-08-17",
-     "problema": "El CCL (167.27) quedó por debajo del MEP (169.41) ese día. Es inusual (el CCL suele cotizar igual o por encima del MEP) y puede deberse a un precio de cierre desfasado en la fuente. Verificá contra la fuente oficial antes de usarlo."
-    },
-    {
-     "fecha": "2021-08-18",
-     "problema": "El CCL (168.01) quedó por debajo del MEP (169.39) ese día. Es inusual (el CCL suele cotizar igual o por encima del MEP) y puede deberse a un precio de cierre desfasado en la fuente. Verificá contra la fuente oficial antes de usarlo."
-    },
-    {
-     "fecha": "2021-08-19",
-     "problema": "El CCL (168.64) quedó por debajo del MEP (169.36) ese día. Es inusual (el CCL suele cotizar igual o por encima del MEP) y puede deberse a un precio de cierre desfasado en la fuente. Verificá contra la fuente oficial antes de usarlo."
-    },
-    {
-     "fecha": "2021-08-20",
-     "problema": "El CCL (169.27) quedó por debajo del MEP (169.32) ese día. Es inusual (el CCL suele cotizar igual o por encima del MEP) y puede deberse a un precio de cierre desfasado en la fuente. Verificá contra la fuente oficial antes de usarlo."
-    },
-    {
-     "fecha": "2021-08-21",
-     "problema": "El CCL (169.27) quedó por debajo del MEP (169.32) ese día. Es inusual (el CCL suele cotizar igual o por encima del MEP) y puede deberse a un precio de cierre desfasado en la fuente. Verificá contra la fuente oficial antes de usarlo."
-    },
-    {
-     "fecha": "2021-08-22",
-     "problema": "El CCL (169.27) quedó por debajo del MEP (169.32) ese día. Es inusual (el CCL suele cotizar igual o por encima del MEP) y puede deberse a un precio de cierre desfasado en la fuente. Verificá contra la fuente oficial antes de usarlo."
-    },
-    {
-     "fecha": "2021-08-23",
-     "problema": "El CCL (167.55) quedó por debajo del MEP (169.46) ese día. Es inusual (el CCL suele cotizar igual o por encima del MEP) y puede deberse a un precio de cierre desfasado en la fuente. Verificá contra la fuente oficial antes de usarlo."
-    },
-    {
-     "fecha": "2021-08-24",
-     "problema": "El CCL (169.38) quedó por debajo del MEP (169.43) ese día. Es inusual (el CCL suele cotizar igual o por encima del MEP) y puede deberse a un precio de cierre desfasado en la fuente. Verificá contra la fuente oficial antes de usarlo."
-    },
-    {
-     "fecha": "2021-08-25",
-     "problema": "El CCL (169.62) quedó por debajo del MEP (169.66) ese día. Es inusual (el CCL suele cotizar igual o por encima del MEP) y puede deberse a un precio de cierre desfasado en la fuente. Verificá contra la fuente oficial antes de usarlo."
-    },
-    {
-     "fecha": "2021-08-26",
-     "problema": "El CCL (169.86) quedó por debajo del MEP (169.96) ese día. Es inusual (el CCL suele cotizar igual o por encima del MEP) y puede deberse a un precio de cierre desfasado en la fuente. Verificá contra la fuente oficial antes de usarlo."
-    },
-    {
-     "fecha": "2021-08-27",
-     "problema": "El CCL (169.87) quedó por debajo del MEP (169.97) ese día. Es inusual (el CCL suele cotizar igual o por encima del MEP) y puede deberse a un precio de cierre desfasado en la fuente. Verificá contra la fuente oficial antes de usarlo."
-    },
-    {
-     "fecha": "2021-08-28",
-     "problema": "El CCL (169.87) quedó por debajo del MEP (169.97) ese día. Es inusual (el CCL suele cotizar igual o por encima del MEP) y puede deberse a un precio de cierre desfasado en la fuente. Verificá contra la fuente oficial antes de usarlo."
-    },
-    {
-     "fecha": "2021-08-29",
-     "problema": "El CCL (169.87) quedó por debajo del MEP (169.97) ese día. Es inusual (el CCL suele cotizar igual o por encima del MEP) y puede deberse a un precio de cierre desfasado en la fuente. Verificá contra la fuente oficial antes de usarlo."
-    },
-    {
-     "fecha": "2022-01-24",
-     "problema": "El CCL (217.68) quedó por debajo del MEP (219.09) ese día. Es inusual (el CCL suele cotizar igual o por encima del MEP) y puede deberse a un precio de cierre desfasado en la fuente. Verificá contra la fuente oficial antes de usarlo."
-    },
-    {
-     "fecha": "2022-03-31",
-     "problema": "El CCL (190.28) quedó por debajo del MEP (190.56) ese día. Es inusual (el CCL suele cotizar igual o por encima del MEP) y puede deberse a un precio de cierre desfasado en la fuente. Verificá contra la fuente oficial antes de usarlo."
-    },
-    {
-     "fecha": "2022-04-01",
-     "problema": "El CCL (189.52) quedó por debajo del MEP (189.75) ese día. Es inusual (el CCL suele cotizar igual o por encima del MEP) y puede deberse a un precio de cierre desfasado en la fuente. Verificá contra la fuente oficial antes de usarlo."
-    },
-    {
-     "fecha": "2022-04-04",
-     "problema": "El CCL (190.49) quedó por debajo del MEP (190.88) ese día. Es inusual (el CCL suele cotizar igual o por encima del MEP) y puede deberse a un precio de cierre desfasado en la fuente. Verificá contra la fuente oficial antes de usarlo."
-    },
-    {
-     "fecha": "2022-04-05",
-     "problema": "El CCL (190) quedó por debajo del MEP (190.17) ese día. Es inusual (el CCL suele cotizar igual o por encima del MEP) y puede deberse a un precio de cierre desfasado en la fuente. Verificá contra la fuente oficial antes de usarlo."
-    },
-    {
-     "fecha": "2022-04-06",
-     "problema": "El CCL (189.58) quedó por debajo del MEP (190.21) ese día. Es inusual (el CCL suele cotizar igual o por encima del MEP) y puede deberse a un precio de cierre desfasado en la fuente. Verificá contra la fuente oficial antes de usarlo."
-    },
-    {
-     "fecha": "2022-04-07",
-     "problema": "El CCL (191.01) quedó por debajo del MEP (192.32) ese día. Es inusual (el CCL suele cotizar igual o por encima del MEP) y puede deberse a un precio de cierre desfasado en la fuente. Verificá contra la fuente oficial antes de usarlo."
-    },
-    {
-     "fecha": "2022-04-08",
-     "problema": "El CCL (190.06) quedó por debajo del MEP (191.15) ese día. Es inusual (el CCL suele cotizar igual o por encima del MEP) y puede deberse a un precio de cierre desfasado en la fuente. Verificá contra la fuente oficial antes de usarlo."
-    },
-    {
-     "fecha": "2022-04-11",
-     "problema": "El CCL (190.97) quedó por debajo del MEP (191.31) ese día. Es inusual (el CCL suele cotizar igual o por encima del MEP) y puede deberse a un precio de cierre desfasado en la fuente. Verificá contra la fuente oficial antes de usarlo."
-    },
-    {
-     "fecha": "2022-04-12",
-     "problema": "El CCL (190.8) quedó por debajo del MEP (191.67) ese día. Es inusual (el CCL suele cotizar igual o por encima del MEP) y puede deberse a un precio de cierre desfasado en la fuente. Verificá contra la fuente oficial antes de usarlo."
-    },
-    {
-     "fecha": "2022-04-13",
-     "problema": "El CCL (190.53) quedó por debajo del MEP (191.33) ese día. Es inusual (el CCL suele cotizar igual o por encima del MEP) y puede deberse a un precio de cierre desfasado en la fuente. Verificá contra la fuente oficial antes de usarlo."
-    },
-    {
-     "fecha": "2022-04-18",
-     "problema": "El CCL (188.74) quedó por debajo del MEP (189.3) ese día. Es inusual (el CCL suele cotizar igual o por encima del MEP) y puede deberse a un precio de cierre desfasado en la fuente. Verificá contra la fuente oficial antes de usarlo."
-    },
-    {
-     "fecha": "2022-04-19",
-     "problema": "El CCL (191.12) quedó por debajo del MEP (191.69) ese día. Es inusual (el CCL suele cotizar igual o por encima del MEP) y puede deberse a un precio de cierre desfasado en la fuente. Verificá contra la fuente oficial antes de usarlo."
-    },
-    {
-     "fecha": "2022-04-20",
-     "problema": "El CCL (194.66) quedó por debajo del MEP (195.24) ese día. Es inusual (el CCL suele cotizar igual o por encima del MEP) y puede deberse a un precio de cierre desfasado en la fuente. Verificá contra la fuente oficial antes de usarlo."
-    },
-    {
-     "fecha": "2022-04-21",
-     "problema": "El CCL (203.73) quedó por debajo del MEP (203.97) ese día. Es inusual (el CCL suele cotizar igual o por encima del MEP) y puede deberse a un precio de cierre desfasado en la fuente. Verificá contra la fuente oficial antes de usarlo."
-    },
-    {
-     "fecha": "2022-05-06",
-     "problema": "El CCL (208.16) quedó por debajo del MEP (208.49) ese día. Es inusual (el CCL suele cotizar igual o por encima del MEP) y puede deberse a un precio de cierre desfasado en la fuente. Verificá contra la fuente oficial antes de usarlo."
-    },
-    {
-     "fecha": "2023-05-03",
-     "problema": "El CCL (427.27) quedó por debajo del MEP (431.03) ese día. Es inusual (el CCL suele cotizar igual o por encima del MEP) y puede deberse a un precio de cierre desfasado en la fuente. Verificá contra la fuente oficial antes de usarlo."
-    },
-    {
-     "fecha": "2023-05-04",
-     "problema": "El CCL (420.79) quedó por debajo del MEP (430.19) ese día. Es inusual (el CCL suele cotizar igual o por encima del MEP) y puede deberse a un precio de cierre desfasado en la fuente. Verificá contra la fuente oficial antes de usarlo."
-    },
-    {
-     "fecha": "2023-10-30",
-     "problema": "El CCL (853.07) quedó por debajo del MEP (859.75) ese día. Es inusual (el CCL suele cotizar igual o por encima del MEP) y puede deberse a un precio de cierre desfasado en la fuente. Verificá contra la fuente oficial antes de usarlo."
-    },
-    {
-     "fecha": "2023-11-08",
-     "problema": "El CCL (823.26) quedó por debajo del MEP (840.97) ese día. Es inusual (el CCL suele cotizar igual o por encima del MEP) y puede deberse a un precio de cierre desfasado en la fuente. Verificá contra la fuente oficial antes de usarlo."
-    },
-    {
-     "fecha": "2023-11-10",
-     "problema": "El CCL (877.02) quedó por debajo del MEP (881.71) ese día. Es inusual (el CCL suele cotizar igual o por encima del MEP) y puede deberse a un precio de cierre desfasado en la fuente. Verificá contra la fuente oficial antes de usarlo."
-    },
-    {
-     "fecha": "2023-11-15",
-     "problema": "El CCL (875.19) quedó por debajo del MEP (882.35) ese día. Es inusual (el CCL suele cotizar igual o por encima del MEP) y puede deberse a un precio de cierre desfasado en la fuente. Verificá contra la fuente oficial antes de usarlo."
-    },
-    {
-     "fecha": "2023-11-21",
-     "problema": "El CCL (881.85) quedó por debajo del MEP (930.44) ese día. Es inusual (el CCL suele cotizar igual o por encima del MEP) y puede deberse a un precio de cierre desfasado en la fuente. Verificá contra la fuente oficial antes de usarlo."
-    },
-    {
-     "fecha": "2023-11-22",
-     "problema": "El CCL (947.16) quedó por debajo del MEP (984.19) ese día. Es inusual (el CCL suele cotizar igual o por encima del MEP) y puede deberse a un precio de cierre desfasado en la fuente. Verificá contra la fuente oficial antes de usarlo."
-    },
-    {
-     "fecha": "2023-11-23",
-     "problema": "El CCL (962) quedó por debajo del MEP (1006.39) ese día. Es inusual (el CCL suele cotizar igual o por encima del MEP) y puede deberse a un precio de cierre desfasado en la fuente. Verificá contra la fuente oficial antes de usarlo."
-    },
-    {
-     "fecha": "2023-11-24",
-     "problema": "El CCL (925.18) quedó por debajo del MEP (972.75) ese día. Es inusual (el CCL suele cotizar igual o por encima del MEP) y puede deberse a un precio de cierre desfasado en la fuente. Verificá contra la fuente oficial antes de usarlo."
-    },
-    {
-     "fecha": "2023-11-27",
-     "problema": "El CCL (858.28) quedó por debajo del MEP (889.15) ese día. Es inusual (el CCL suele cotizar igual o por encima del MEP) y puede deberse a un precio de cierre desfasado en la fuente. Verificá contra la fuente oficial antes de usarlo."
-    },
-    {
-     "fecha": "2023-11-28",
-     "problema": "El CCL (848.9) quedó por debajo del MEP (867.12) ese día. Es inusual (el CCL suele cotizar igual o por encima del MEP) y puede deberse a un precio de cierre desfasado en la fuente. Verificá contra la fuente oficial antes de usarlo."
-    },
-    {
-     "fecha": "2023-11-29",
-     "problema": "El CCL (820.27) quedó por debajo del MEP (838.16) ese día. Es inusual (el CCL suele cotizar igual o por encima del MEP) y puede deberse a un precio de cierre desfasado en la fuente. Verificá contra la fuente oficial antes de usarlo."
-    },
-    {
-     "fecha": "2023-11-30",
-     "problema": "El CCL (836.84) quedó por debajo del MEP (858.82) ese día. Es inusual (el CCL suele cotizar igual o por encima del MEP) y puede deberse a un precio de cierre desfasado en la fuente. Verificá contra la fuente oficial antes de usarlo."
-    },
-    {
-     "fecha": "2023-12-01",
-     "problema": "El CCL (904.36) quedó por debajo del MEP (907.69) ese día. Es inusual (el CCL suele cotizar igual o por encima del MEP) y puede deberse a un precio de cierre desfasado en la fuente. Verificá contra la fuente oficial antes de usarlo."
-    },
-    {
-     "fecha": "2023-12-04",
-     "problema": "El CCL (890.78) quedó por debajo del MEP (913.05) ese día. Es inusual (el CCL suele cotizar igual o por encima del MEP) y puede deberse a un precio de cierre desfasado en la fuente. Verificá contra la fuente oficial antes de usarlo."
-    },
-    {
-     "fecha": "2023-12-05",
-     "problema": "El CCL (909.52) quedó por debajo del MEP (934.71) ese día. Es inusual (el CCL suele cotizar igual o por encima del MEP) y puede deberse a un precio de cierre desfasado en la fuente. Verificá contra la fuente oficial antes de usarlo."
-    },
-    {
-     "fecha": "2023-12-13",
-     "problema": "El CCL (1008.09) quedó por debajo del MEP (1037.29) ese día. Es inusual (el CCL suele cotizar igual o por encima del MEP) y puede deberse a un precio de cierre desfasado en la fuente. Verificá contra la fuente oficial antes de usarlo."
-    },
-    {
-     "fecha": "2023-12-18",
-     "problema": "El CCL (946.65) quedó por debajo del MEP (963.22) ese día. Es inusual (el CCL suele cotizar igual o por encima del MEP) y puede deberse a un precio de cierre desfasado en la fuente. Verificá contra la fuente oficial antes de usarlo."
-    },
-    {
-     "fecha": "2023-12-19",
-     "problema": "El CCL (951.01) quedó por debajo del MEP (964.69) ese día. Es inusual (el CCL suele cotizar igual o por encima del MEP) y puede deberse a un precio de cierre desfasado en la fuente. Verificá contra la fuente oficial antes de usarlo."
-    },
-    {
-     "fecha": "2023-12-20",
-     "problema": "El CCL (945.11) quedó por debajo del MEP (946.47) ese día. Es inusual (el CCL suele cotizar igual o por encima del MEP) y puede deberse a un precio de cierre desfasado en la fuente. Verificá contra la fuente oficial antes de usarlo."
-    },
-    {
-     "fecha": "2023-12-21",
-     "problema": "El CCL (944.88) quedó por debajo del MEP (971.88) ese día. Es inusual (el CCL suele cotizar igual o por encima del MEP) y puede deberse a un precio de cierre desfasado en la fuente. Verificá contra la fuente oficial antes de usarlo."
-    },
-    {
-     "fecha": "2023-12-22",
-     "problema": "El CCL (941.72) quedó por debajo del MEP (954.23) ese día. Es inusual (el CCL suele cotizar igual o por encima del MEP) y puede deberse a un precio de cierre desfasado en la fuente. Verificá contra la fuente oficial antes de usarlo."
-    },
-    {
-     "fecha": "2023-12-26",
-     "problema": "El CCL (901.25) quedó por debajo del MEP (939.7) ese día. Es inusual (el CCL suele cotizar igual o por encima del MEP) y puede deberse a un precio de cierre desfasado en la fuente. Verificá contra la fuente oficial antes de usarlo."
-    },
-    {
-     "fecha": "2023-12-27",
-     "problema": "El CCL (870.97) quedó por debajo del MEP (932.59) ese día. Es inusual (el CCL suele cotizar igual o por encima del MEP) y puede deberse a un precio de cierre desfasado en la fuente. Verificá contra la fuente oficial antes de usarlo."
-    },
-    {
-     "fecha": "2023-12-28",
-     "problema": "El CCL (945.02) quedó por debajo del MEP (950.24) ese día. Es inusual (el CCL suele cotizar igual o por encima del MEP) y puede deberse a un precio de cierre desfasado en la fuente. Verificá contra la fuente oficial antes de usarlo."
-    },
-    {
-     "fecha": "2023-12-29",
-     "problema": "El CCL (973.31) quedó por debajo del MEP (995) ese día. Es inusual (el CCL suele cotizar igual o por encima del MEP) y puede deberse a un precio de cierre desfasado en la fuente. Verificá contra la fuente oficial antes de usarlo."
-    },
-    {
-     "fecha": "2024-07-01",
-     "problema": "El CCL (1412.48) quedó por debajo del MEP (1413.01) ese día. Es inusual (el CCL suele cotizar igual o por encima del MEP) y puede deberse a un precio de cierre desfasado en la fuente. Verificá contra la fuente oficial antes de usarlo."
-    },
-    {
-     "fecha": "2024-07-05",
-     "problema": "El CCL (1392.38) quedó por debajo del MEP (1396.24) ese día. Es inusual (el CCL suele cotizar igual o por encima del MEP) y puede deberse a un precio de cierre desfasado en la fuente. Verificá contra la fuente oficial antes de usarlo."
-    },
-    {
-     "fecha": "2024-07-08",
-     "problema": "El CCL (1386.59) quedó por debajo del MEP (1386.86) ese día. Es inusual (el CCL suele cotizar igual o por encima del MEP) y puede deberse a un precio de cierre desfasado en la fuente. Verificá contra la fuente oficial antes de usarlo."
-    },
-    {
-     "fecha": "2024-07-15",
-     "problema": "El CCL (1307.18) quedó por debajo del MEP (1307.54) ese día. Es inusual (el CCL suele cotizar igual o por encima del MEP) y puede deberse a un precio de cierre desfasado en la fuente. Verificá contra la fuente oficial antes de usarlo."
-    },
-    {
-     "fecha": "2024-07-19",
-     "problema": "El CCL (1328.48) quedó por debajo del MEP (1331.7) ese día. Es inusual (el CCL suele cotizar igual o por encima del MEP) y puede deberse a un precio de cierre desfasado en la fuente. Verificá contra la fuente oficial antes de usarlo."
-    },
-    {
-     "fecha": "2024-07-22",
-     "problema": "El CCL (1329.81) quedó por debajo del MEP (1333.37) ese día. Es inusual (el CCL suele cotizar igual o por encima del MEP) y puede deberse a un precio de cierre desfasado en la fuente. Verificá contra la fuente oficial antes de usarlo."
-    },
-    {
-     "fecha": "2024-07-24",
-     "problema": "El CCL (1335.69) quedó por debajo del MEP (1337.51) ese día. Es inusual (el CCL suele cotizar igual o por encima del MEP) y puede deberse a un precio de cierre desfasado en la fuente. Verificá contra la fuente oficial antes de usarlo."
-    },
-    {
-     "fecha": "2024-07-25",
-     "problema": "El CCL (1329.53) quedó por debajo del MEP (1332.77) ese día. Es inusual (el CCL suele cotizar igual o por encima del MEP) y puede deberse a un precio de cierre desfasado en la fuente. Verificá contra la fuente oficial antes de usarlo."
-    },
-    {
-     "fecha": "2024-07-26",
-     "problema": "El CCL (1317.85) quedó por debajo del MEP (1323.15) ese día. Es inusual (el CCL suele cotizar igual o por encima del MEP) y puede deberse a un precio de cierre desfasado en la fuente. Verificá contra la fuente oficial antes de usarlo."
-    },
-    {
-     "fecha": "2024-07-29",
-     "problema": "El CCL (1294.23) quedó por debajo del MEP (1296.57) ese día. Es inusual (el CCL suele cotizar igual o por encima del MEP) y puede deberse a un precio de cierre desfasado en la fuente. Verificá contra la fuente oficial antes de usarlo."
-    },
-    {
-     "fecha": "2024-07-30",
-     "problema": "El CCL (1265.05) quedó por debajo del MEP (1267.95) ese día. Es inusual (el CCL suele cotizar igual o por encima del MEP) y puede deberse a un precio de cierre desfasado en la fuente. Verificá contra la fuente oficial antes de usarlo."
-    },
-    {
-     "fecha": "2024-07-31",
-     "problema": "El CCL (1285.41) quedó por debajo del MEP (1293.33) ese día. Es inusual (el CCL suele cotizar igual o por encima del MEP) y puede deberse a un precio de cierre desfasado en la fuente. Verificá contra la fuente oficial antes de usarlo."
-    },
-    {
-     "fecha": "2024-08-02",
-     "problema": "El CCL (1321.96) quedó por debajo del MEP (1334.04) ese día. Es inusual (el CCL suele cotizar igual o por encima del MEP) y puede deberse a un precio de cierre desfasado en la fuente. Verificá contra la fuente oficial antes de usarlo."
-    },
-    {
-     "fecha": "2024-08-05",
-     "problema": "El CCL (1337.52) quedó por debajo del MEP (1346.09) ese día. Es inusual (el CCL suele cotizar igual o por encima del MEP) y puede deberse a un precio de cierre desfasado en la fuente. Verificá contra la fuente oficial antes de usarlo."
-    },
-    {
-     "fecha": "2024-08-07",
-     "problema": "El CCL (1327.03) quedó por debajo del MEP (1331.95) ese día. Es inusual (el CCL suele cotizar igual o por encima del MEP) y puede deberse a un precio de cierre desfasado en la fuente. Verificá contra la fuente oficial antes de usarlo."
-    },
-    {
-     "fecha": "2024-08-09",
-     "problema": "El CCL (1297.87) quedó por debajo del MEP (1298.27) ese día. Es inusual (el CCL suele cotizar igual o por encima del MEP) y puede deberse a un precio de cierre desfasado en la fuente. Verificá contra la fuente oficial antes de usarlo."
-    },
-    {
-     "fecha": "2024-08-12",
-     "problema": "El CCL (1281.35) quedó por debajo del MEP (1284.35) ese día. Es inusual (el CCL suele cotizar igual o por encima del MEP) y puede deberse a un precio de cierre desfasado en la fuente. Verificá contra la fuente oficial antes de usarlo."
-    },
-    {
-     "fecha": "2024-08-13",
-     "problema": "El CCL (1266.98) quedó por debajo del MEP (1272.49) ese día. Es inusual (el CCL suele cotizar igual o por encima del MEP) y puede deberse a un precio de cierre desfasado en la fuente. Verificá contra la fuente oficial antes de usarlo."
-    },
-    {
-     "fecha": "2024-08-15",
-     "problema": "El CCL (1275.84) quedó por debajo del MEP (1276.21) ese día. Es inusual (el CCL suele cotizar igual o por encima del MEP) y puede deberse a un precio de cierre desfasado en la fuente. Verificá contra la fuente oficial antes de usarlo."
-    },
-    {
-     "fecha": "2024-08-16",
-     "problema": "El CCL (1292.11) quedó por debajo del MEP (1295.3) ese día. Es inusual (el CCL suele cotizar igual o por encima del MEP) y puede deberse a un precio de cierre desfasado en la fuente. Verificá contra la fuente oficial antes de usarlo."
-    },
-    {
-     "fecha": "2024-08-19",
-     "problema": "El CCL (1286.6) quedó por debajo del MEP (1290.1) ese día. Es inusual (el CCL suele cotizar igual o por encima del MEP) y puede deberse a un precio de cierre desfasado en la fuente. Verificá contra la fuente oficial antes de usarlo."
-    },
-    {
-     "fecha": "2024-08-21",
-     "problema": "El CCL (1286.66) quedó por debajo del MEP (1291.75) ese día. Es inusual (el CCL suele cotizar igual o por encima del MEP) y puede deberse a un precio de cierre desfasado en la fuente. Verificá contra la fuente oficial antes de usarlo."
-    },
-    {
-     "fecha": "2025-02-12",
-     "problema": "El CCL (1185.19) quedó por debajo del MEP (1186.35) ese día. Es inusual (el CCL suele cotizar igual o por encima del MEP) y puede deberse a un precio de cierre desfasado en la fuente. Verificá contra la fuente oficial antes de usarlo."
-    },
-    {
-     "fecha": "2025-02-25",
-     "problema": "El CCL (1208.21) quedó por debajo del MEP (1211.96) ese día. Es inusual (el CCL suele cotizar igual o por encima del MEP) y puede deberse a un precio de cierre desfasado en la fuente. Verificá contra la fuente oficial antes de usarlo."
-    },
-    {
-     "fecha": "2025-02-28",
-     "problema": "El CCL (1219.98) quedó por debajo del MEP (1228.48) ese día. Es inusual (el CCL suele cotizar igual o por encima del MEP) y puede deberse a un precio de cierre desfasado en la fuente. Verificá contra la fuente oficial antes de usarlo."
-    },
-    {
-     "fecha": "2025-03-06",
-     "problema": "El CCL (1227.65) quedó por debajo del MEP (1237.86) ese día. Es inusual (el CCL suele cotizar igual o por encima del MEP) y puede deberse a un precio de cierre desfasado en la fuente. Verificá contra la fuente oficial antes de usarlo."
-    },
-    {
-     "fecha": "2025-03-07",
-     "problema": "El CCL (1219.73) quedó por debajo del MEP (1221.93) ese día. Es inusual (el CCL suele cotizar igual o por encima del MEP) y puede deberse a un precio de cierre desfasado en la fuente. Verificá contra la fuente oficial antes de usarlo."
-    },
-    {
-     "fecha": "2025-03-11",
-     "problema": "El CCL (1226.42) quedó por debajo del MEP (1230.38) ese día. Es inusual (el CCL suele cotizar igual o por encima del MEP) y puede deberse a un precio de cierre desfasado en la fuente. Verificá contra la fuente oficial antes de usarlo."
-    },
-    {
-     "fecha": "2025-03-13",
-     "problema": "El CCL (1233.48) quedó por debajo del MEP (1233.55) ese día. Es inusual (el CCL suele cotizar igual o por encima del MEP) y puede deberse a un precio de cierre desfasado en la fuente. Verificá contra la fuente oficial antes de usarlo."
-    },
-    {
-     "fecha": "2025-03-18",
-     "problema": "El CCL (1299.01) quedó por debajo del MEP (1299.32) ese día. Es inusual (el CCL suele cotizar igual o por encima del MEP) y puede deberse a un precio de cierre desfasado en la fuente. Verificá contra la fuente oficial antes de usarlo."
-    },
-    {
-     "fecha": "2025-03-20",
-     "problema": "El CCL (1283.89) quedó por debajo del MEP (1287.59) ese día. Es inusual (el CCL suele cotizar igual o por encima del MEP) y puede deberse a un precio de cierre desfasado en la fuente. Verificá contra la fuente oficial antes de usarlo."
-    },
-    {
-     "fecha": "2025-03-21",
-     "problema": "El CCL (1286.95) quedó por debajo del MEP (1287.22) ese día. Es inusual (el CCL suele cotizar igual o por encima del MEP) y puede deberse a un precio de cierre desfasado en la fuente. Verificá contra la fuente oficial antes de usarlo."
-    },
-    {
-     "fecha": "2025-04-01",
-     "problema": "El CCL (1307.92) quedó por debajo del MEP (1314.47) ese día. Es inusual (el CCL suele cotizar igual o por encima del MEP) y puede deberse a un precio de cierre desfasado en la fuente. Verificá contra la fuente oficial antes de usarlo."
-    },
-    {
-     "fecha": "2025-04-04",
-     "problema": "El CCL (1337.05) quedó por debajo del MEP (1340.44) ese día. Es inusual (el CCL suele cotizar igual o por encima del MEP) y puede deberse a un precio de cierre desfasado en la fuente. Verificá contra la fuente oficial antes de usarlo."
-    },
-    {
-     "fecha": "2025-04-07",
-     "problema": "El CCL (1360.25) quedó por debajo del MEP (1370.35) ese día. Es inusual (el CCL suele cotizar igual o por encima del MEP) y puede deberse a un precio de cierre desfasado en la fuente. Verificá contra la fuente oficial antes de usarlo."
-    },
-    {
-     "fecha": "2025-04-08",
-     "problema": "El CCL (1368.39) quedó por debajo del MEP (1376.58) ese día. Es inusual (el CCL suele cotizar igual o por encima del MEP) y puede deberse a un precio de cierre desfasado en la fuente. Verificá contra la fuente oficial antes de usarlo."
-    },
-    {
-     "fecha": "2025-06-19",
-     "problema": "El CCL (1157.71) quedó por debajo del MEP (1174.03) ese día. Es inusual (el CCL suele cotizar igual o por encima del MEP) y puede deberse a un precio de cierre desfasado en la fuente. Verificá contra la fuente oficial antes de usarlo."
-    },
     {
      "fecha": "2025-06-23",
      "problema": "El CCL (1182.97) quedó por debajo del MEP (1185.15) ese día. Es inusual (el CCL suele cotizar igual o por encima del MEP) y puede deberse a un precio de cierre desfasado en la fuente. Verificá contra la fuente oficial antes de usarlo."
@@ -10410,199 +9834,7 @@
     }
    ],
    "warnings": [
-    "La fila del 2020-03-21 (sábado) tiene compra y venta idénticas a las del 2020-03-20. Esta serie no cotiza fines de semana: el valor parece copiado del día hábil anterior, no una rueda real.",
-    "La fila del 2020-03-22 (domingo) tiene compra y venta idénticas a las del 2020-03-20. Esta serie no cotiza fines de semana: el valor parece copiado del día hábil anterior, no una rueda real.",
-    "La fila del 2020-03-28 (sábado) tiene compra y venta idénticas a las del 2020-03-27. Esta serie no cotiza fines de semana: el valor parece copiado del día hábil anterior, no una rueda real.",
-    "La fila del 2020-03-29 (domingo) tiene compra y venta idénticas a las del 2020-03-27. Esta serie no cotiza fines de semana: el valor parece copiado del día hábil anterior, no una rueda real.",
-    "La fila del 2020-04-04 (sábado) tiene compra y venta idénticas a las del 2020-04-03. Esta serie no cotiza fines de semana: el valor parece copiado del día hábil anterior, no una rueda real.",
-    "La fila del 2020-04-05 (domingo) tiene compra y venta idénticas a las del 2020-04-03. Esta serie no cotiza fines de semana: el valor parece copiado del día hábil anterior, no una rueda real.",
-    "La fila del 2020-04-11 (sábado) tiene compra y venta idénticas a las del 2020-04-10. Esta serie no cotiza fines de semana: el valor parece copiado del día hábil anterior, no una rueda real.",
-    "La fila del 2020-04-12 (domingo) tiene compra y venta idénticas a las del 2020-04-10. Esta serie no cotiza fines de semana: el valor parece copiado del día hábil anterior, no una rueda real.",
-    "La fila del 2020-04-18 (sábado) tiene compra y venta idénticas a las del 2020-04-17. Esta serie no cotiza fines de semana: el valor parece copiado del día hábil anterior, no una rueda real.",
-    "La fila del 2020-04-19 (domingo) tiene compra y venta idénticas a las del 2020-04-17. Esta serie no cotiza fines de semana: el valor parece copiado del día hábil anterior, no una rueda real.",
-    "La fila del 2020-04-25 (sábado) tiene compra y venta idénticas a las del 2020-04-24. Esta serie no cotiza fines de semana: el valor parece copiado del día hábil anterior, no una rueda real.",
-    "La fila del 2020-04-26 (domingo) tiene compra y venta idénticas a las del 2020-04-24. Esta serie no cotiza fines de semana: el valor parece copiado del día hábil anterior, no una rueda real.",
-    "La fila del 2020-05-02 (sábado) tiene compra y venta idénticas a las del 2020-05-01. Esta serie no cotiza fines de semana: el valor parece copiado del día hábil anterior, no una rueda real.",
-    "La fila del 2020-05-03 (domingo) tiene compra y venta idénticas a las del 2020-05-01. Esta serie no cotiza fines de semana: el valor parece copiado del día hábil anterior, no una rueda real.",
-    "La fila del 2020-05-09 (sábado) tiene compra y venta idénticas a las del 2020-05-08. Esta serie no cotiza fines de semana: el valor parece copiado del día hábil anterior, no una rueda real.",
-    "La fila del 2020-05-10 (domingo) tiene compra y venta idénticas a las del 2020-05-08. Esta serie no cotiza fines de semana: el valor parece copiado del día hábil anterior, no una rueda real.",
-    "La fila del 2020-05-16 (sábado) tiene compra y venta idénticas a las del 2020-05-15. Esta serie no cotiza fines de semana: el valor parece copiado del día hábil anterior, no una rueda real.",
-    "La fila del 2020-05-17 (domingo) tiene compra y venta idénticas a las del 2020-05-15. Esta serie no cotiza fines de semana: el valor parece copiado del día hábil anterior, no una rueda real.",
-    "La fila del 2020-05-23 (sábado) tiene compra y venta idénticas a las del 2020-05-22. Esta serie no cotiza fines de semana: el valor parece copiado del día hábil anterior, no una rueda real.",
-    "La fila del 2020-05-24 (domingo) tiene compra y venta idénticas a las del 2020-05-22. Esta serie no cotiza fines de semana: el valor parece copiado del día hábil anterior, no una rueda real.",
-    "La fila del 2020-05-30 (sábado) tiene compra y venta idénticas a las del 2020-05-29. Esta serie no cotiza fines de semana: el valor parece copiado del día hábil anterior, no una rueda real.",
-    "La fila del 2020-05-31 (domingo) tiene compra y venta idénticas a las del 2020-05-29. Esta serie no cotiza fines de semana: el valor parece copiado del día hábil anterior, no una rueda real.",
-    "La fila del 2020-06-06 (sábado) tiene compra y venta idénticas a las del 2020-06-05. Esta serie no cotiza fines de semana: el valor parece copiado del día hábil anterior, no una rueda real.",
-    "La fila del 2020-06-07 (domingo) tiene compra y venta idénticas a las del 2020-06-05. Esta serie no cotiza fines de semana: el valor parece copiado del día hábil anterior, no una rueda real.",
-    "La fila del 2020-06-13 (sábado) tiene compra y venta idénticas a las del 2020-06-12. Esta serie no cotiza fines de semana: el valor parece copiado del día hábil anterior, no una rueda real.",
-    "La fila del 2020-06-14 (domingo) tiene compra y venta idénticas a las del 2020-06-12. Esta serie no cotiza fines de semana: el valor parece copiado del día hábil anterior, no una rueda real.",
-    "La fila del 2020-06-20 (sábado) tiene compra y venta idénticas a las del 2020-06-19. Esta serie no cotiza fines de semana: el valor parece copiado del día hábil anterior, no una rueda real.",
-    "La fila del 2020-06-21 (domingo) tiene compra y venta idénticas a las del 2020-06-19. Esta serie no cotiza fines de semana: el valor parece copiado del día hábil anterior, no una rueda real.",
-    "La fila del 2020-06-27 (sábado) tiene compra y venta idénticas a las del 2020-06-26. Esta serie no cotiza fines de semana: el valor parece copiado del día hábil anterior, no una rueda real.",
-    "La fila del 2020-06-28 (domingo) tiene compra y venta idénticas a las del 2020-06-26. Esta serie no cotiza fines de semana: el valor parece copiado del día hábil anterior, no una rueda real.",
-    "La fila del 2020-07-04 (sábado) tiene compra y venta idénticas a las del 2020-07-03. Esta serie no cotiza fines de semana: el valor parece copiado del día hábil anterior, no una rueda real.",
-    "La fila del 2020-07-05 (domingo) tiene compra y venta idénticas a las del 2020-07-03. Esta serie no cotiza fines de semana: el valor parece copiado del día hábil anterior, no una rueda real.",
-    "La fila del 2020-07-11 (sábado) tiene compra y venta idénticas a las del 2020-07-10. Esta serie no cotiza fines de semana: el valor parece copiado del día hábil anterior, no una rueda real.",
-    "La fila del 2020-07-12 (domingo) tiene compra y venta idénticas a las del 2020-07-10. Esta serie no cotiza fines de semana: el valor parece copiado del día hábil anterior, no una rueda real.",
-    "La fila del 2020-07-18 (sábado) tiene compra y venta idénticas a las del 2020-07-17. Esta serie no cotiza fines de semana: el valor parece copiado del día hábil anterior, no una rueda real.",
-    "La fila del 2020-07-19 (domingo) tiene compra y venta idénticas a las del 2020-07-17. Esta serie no cotiza fines de semana: el valor parece copiado del día hábil anterior, no una rueda real.",
-    "La fila del 2020-07-25 (sábado) tiene compra y venta idénticas a las del 2020-07-24. Esta serie no cotiza fines de semana: el valor parece copiado del día hábil anterior, no una rueda real.",
-    "La fila del 2020-07-26 (domingo) tiene compra y venta idénticas a las del 2020-07-24. Esta serie no cotiza fines de semana: el valor parece copiado del día hábil anterior, no una rueda real.",
-    "La fila del 2020-08-01 (sábado) tiene compra y venta idénticas a las del 2020-07-31. Esta serie no cotiza fines de semana: el valor parece copiado del día hábil anterior, no una rueda real.",
-    "La fila del 2020-08-02 (domingo) tiene compra y venta idénticas a las del 2020-07-31. Esta serie no cotiza fines de semana: el valor parece copiado del día hábil anterior, no una rueda real.",
-    "La fila del 2020-08-08 (sábado) tiene compra y venta idénticas a las del 2020-08-07. Esta serie no cotiza fines de semana: el valor parece copiado del día hábil anterior, no una rueda real.",
-    "La fila del 2020-08-09 (domingo) tiene compra y venta idénticas a las del 2020-08-07. Esta serie no cotiza fines de semana: el valor parece copiado del día hábil anterior, no una rueda real.",
-    "La fila del 2020-08-15 (sábado) tiene compra y venta idénticas a las del 2020-08-14. Esta serie no cotiza fines de semana: el valor parece copiado del día hábil anterior, no una rueda real.",
-    "La fila del 2020-08-16 (domingo) tiene compra y venta idénticas a las del 2020-08-14. Esta serie no cotiza fines de semana: el valor parece copiado del día hábil anterior, no una rueda real.",
-    "La fila del 2020-08-22 (sábado) tiene compra y venta idénticas a las del 2020-08-21. Esta serie no cotiza fines de semana: el valor parece copiado del día hábil anterior, no una rueda real.",
-    "La fila del 2020-08-23 (domingo) tiene compra y venta idénticas a las del 2020-08-21. Esta serie no cotiza fines de semana: el valor parece copiado del día hábil anterior, no una rueda real.",
-    "La fila del 2020-08-29 (sábado) tiene compra y venta idénticas a las del 2020-08-28. Esta serie no cotiza fines de semana: el valor parece copiado del día hábil anterior, no una rueda real.",
-    "La fila del 2020-08-30 (domingo) tiene compra y venta idénticas a las del 2020-08-28. Esta serie no cotiza fines de semana: el valor parece copiado del día hábil anterior, no una rueda real.",
-    "La fila del 2020-09-05 (sábado) tiene compra y venta idénticas a las del 2020-09-04. Esta serie no cotiza fines de semana: el valor parece copiado del día hábil anterior, no una rueda real.",
-    "La fila del 2020-09-06 (domingo) tiene compra y venta idénticas a las del 2020-09-04. Esta serie no cotiza fines de semana: el valor parece copiado del día hábil anterior, no una rueda real.",
-    "La fila del 2020-09-12 (sábado) tiene compra y venta idénticas a las del 2020-09-11. Esta serie no cotiza fines de semana: el valor parece copiado del día hábil anterior, no una rueda real.",
-    "La fila del 2020-09-13 (domingo) tiene compra y venta idénticas a las del 2020-09-11. Esta serie no cotiza fines de semana: el valor parece copiado del día hábil anterior, no una rueda real.",
-    "La fila del 2020-09-19 (sábado) tiene compra y venta idénticas a las del 2020-09-18. Esta serie no cotiza fines de semana: el valor parece copiado del día hábil anterior, no una rueda real.",
-    "La fila del 2020-09-20 (domingo) tiene compra y venta idénticas a las del 2020-09-18. Esta serie no cotiza fines de semana: el valor parece copiado del día hábil anterior, no una rueda real.",
-    "La fila del 2020-09-26 (sábado) tiene compra y venta idénticas a las del 2020-09-25. Esta serie no cotiza fines de semana: el valor parece copiado del día hábil anterior, no una rueda real.",
-    "La fila del 2020-09-27 (domingo) tiene compra y venta idénticas a las del 2020-09-25. Esta serie no cotiza fines de semana: el valor parece copiado del día hábil anterior, no una rueda real.",
-    "La fila del 2020-10-03 (sábado) tiene compra y venta idénticas a las del 2020-10-02. Esta serie no cotiza fines de semana: el valor parece copiado del día hábil anterior, no una rueda real.",
-    "La fila del 2020-10-04 (domingo) tiene compra y venta idénticas a las del 2020-10-02. Esta serie no cotiza fines de semana: el valor parece copiado del día hábil anterior, no una rueda real.",
-    "La fila del 2020-10-10 (sábado) tiene compra y venta idénticas a las del 2020-10-09. Esta serie no cotiza fines de semana: el valor parece copiado del día hábil anterior, no una rueda real.",
-    "La fila del 2020-10-11 (domingo) tiene compra y venta idénticas a las del 2020-10-09. Esta serie no cotiza fines de semana: el valor parece copiado del día hábil anterior, no una rueda real.",
-    "La fila del 2020-10-17 (sábado) tiene compra y venta idénticas a las del 2020-10-16. Esta serie no cotiza fines de semana: el valor parece copiado del día hábil anterior, no una rueda real.",
-    "La fila del 2020-10-18 (domingo) tiene compra y venta idénticas a las del 2020-10-16. Esta serie no cotiza fines de semana: el valor parece copiado del día hábil anterior, no una rueda real.",
-    "La fila del 2020-10-24 (sábado) tiene compra y venta idénticas a las del 2020-10-23. Esta serie no cotiza fines de semana: el valor parece copiado del día hábil anterior, no una rueda real.",
-    "La fila del 2020-10-25 (domingo) tiene compra y venta idénticas a las del 2020-10-23. Esta serie no cotiza fines de semana: el valor parece copiado del día hábil anterior, no una rueda real.",
-    "La fila del 2020-10-31 (sábado) tiene compra y venta idénticas a las del 2020-10-30. Esta serie no cotiza fines de semana: el valor parece copiado del día hábil anterior, no una rueda real.",
-    "La fila del 2020-11-01 (domingo) tiene compra y venta idénticas a las del 2020-10-30. Esta serie no cotiza fines de semana: el valor parece copiado del día hábil anterior, no una rueda real.",
-    "La fila del 2020-11-07 (sábado) tiene compra y venta idénticas a las del 2020-11-06. Esta serie no cotiza fines de semana: el valor parece copiado del día hábil anterior, no una rueda real.",
-    "La fila del 2020-11-08 (domingo) tiene compra y venta idénticas a las del 2020-11-06. Esta serie no cotiza fines de semana: el valor parece copiado del día hábil anterior, no una rueda real.",
-    "La fila del 2020-11-14 (sábado) tiene compra y venta idénticas a las del 2020-11-13. Esta serie no cotiza fines de semana: el valor parece copiado del día hábil anterior, no una rueda real.",
-    "La fila del 2020-11-15 (domingo) tiene compra y venta idénticas a las del 2020-11-13. Esta serie no cotiza fines de semana: el valor parece copiado del día hábil anterior, no una rueda real.",
-    "La fila del 2020-11-21 (sábado) tiene compra y venta idénticas a las del 2020-11-20. Esta serie no cotiza fines de semana: el valor parece copiado del día hábil anterior, no una rueda real.",
-    "La fila del 2020-11-22 (domingo) tiene compra y venta idénticas a las del 2020-11-20. Esta serie no cotiza fines de semana: el valor parece copiado del día hábil anterior, no una rueda real.",
-    "La fila del 2020-11-28 (sábado) tiene compra y venta idénticas a las del 2020-11-27. Esta serie no cotiza fines de semana: el valor parece copiado del día hábil anterior, no una rueda real.",
-    "La fila del 2020-11-29 (domingo) tiene compra y venta idénticas a las del 2020-11-27. Esta serie no cotiza fines de semana: el valor parece copiado del día hábil anterior, no una rueda real.",
-    "La fila del 2020-12-05 (sábado) tiene compra y venta idénticas a las del 2020-12-04. Esta serie no cotiza fines de semana: el valor parece copiado del día hábil anterior, no una rueda real.",
-    "La fila del 2020-12-06 (domingo) tiene compra y venta idénticas a las del 2020-12-04. Esta serie no cotiza fines de semana: el valor parece copiado del día hábil anterior, no una rueda real.",
-    "La fila del 2020-12-12 (sábado) tiene compra y venta idénticas a las del 2020-12-11. Esta serie no cotiza fines de semana: el valor parece copiado del día hábil anterior, no una rueda real.",
-    "La fila del 2020-12-13 (domingo) tiene compra y venta idénticas a las del 2020-12-11. Esta serie no cotiza fines de semana: el valor parece copiado del día hábil anterior, no una rueda real.",
-    "La fila del 2020-12-19 (sábado) tiene compra y venta idénticas a las del 2020-12-18. Esta serie no cotiza fines de semana: el valor parece copiado del día hábil anterior, no una rueda real.",
-    "La fila del 2020-12-20 (domingo) tiene compra y venta idénticas a las del 2020-12-18. Esta serie no cotiza fines de semana: el valor parece copiado del día hábil anterior, no una rueda real.",
-    "La fila del 2020-12-26 (sábado) tiene compra y venta idénticas a las del 2020-12-25. Esta serie no cotiza fines de semana: el valor parece copiado del día hábil anterior, no una rueda real.",
-    "La fila del 2020-12-27 (domingo) tiene compra y venta idénticas a las del 2020-12-25. Esta serie no cotiza fines de semana: el valor parece copiado del día hábil anterior, no una rueda real.",
-    "La fila del 2021-01-02 (sábado) tiene compra y venta idénticas a las del 2020-12-31. Esta serie no cotiza fines de semana: el valor parece copiado del día hábil anterior, no una rueda real.",
-    "La fila del 2021-01-03 (domingo) tiene compra y venta idénticas a las del 2020-12-31. Esta serie no cotiza fines de semana: el valor parece copiado del día hábil anterior, no una rueda real.",
-    "La fila del 2021-01-09 (sábado) tiene compra y venta idénticas a las del 2021-01-08. Esta serie no cotiza fines de semana: el valor parece copiado del día hábil anterior, no una rueda real.",
-    "La fila del 2021-01-10 (domingo) tiene compra y venta idénticas a las del 2021-01-08. Esta serie no cotiza fines de semana: el valor parece copiado del día hábil anterior, no una rueda real.",
-    "La fila del 2021-01-16 (sábado) tiene compra y venta idénticas a las del 2021-01-15. Esta serie no cotiza fines de semana: el valor parece copiado del día hábil anterior, no una rueda real.",
-    "La fila del 2021-01-17 (domingo) tiene compra y venta idénticas a las del 2021-01-15. Esta serie no cotiza fines de semana: el valor parece copiado del día hábil anterior, no una rueda real.",
-    "La fila del 2021-01-23 (sábado) tiene compra y venta idénticas a las del 2021-01-22. Esta serie no cotiza fines de semana: el valor parece copiado del día hábil anterior, no una rueda real.",
-    "La fila del 2021-01-24 (domingo) tiene compra y venta idénticas a las del 2021-01-22. Esta serie no cotiza fines de semana: el valor parece copiado del día hábil anterior, no una rueda real.",
-    "La fila del 2021-01-30 (sábado) tiene compra y venta idénticas a las del 2021-01-29. Esta serie no cotiza fines de semana: el valor parece copiado del día hábil anterior, no una rueda real.",
-    "La fila del 2021-01-31 (domingo) tiene compra y venta idénticas a las del 2021-01-29. Esta serie no cotiza fines de semana: el valor parece copiado del día hábil anterior, no una rueda real.",
-    "La fila del 2021-02-06 (sábado) tiene compra y venta idénticas a las del 2021-02-05. Esta serie no cotiza fines de semana: el valor parece copiado del día hábil anterior, no una rueda real.",
-    "La fila del 2021-02-07 (domingo) tiene compra y venta idénticas a las del 2021-02-05. Esta serie no cotiza fines de semana: el valor parece copiado del día hábil anterior, no una rueda real.",
-    "La fila del 2021-02-13 (sábado) tiene compra y venta idénticas a las del 2021-02-12. Esta serie no cotiza fines de semana: el valor parece copiado del día hábil anterior, no una rueda real.",
-    "La fila del 2021-02-14 (domingo) tiene compra y venta idénticas a las del 2021-02-12. Esta serie no cotiza fines de semana: el valor parece copiado del día hábil anterior, no una rueda real.",
-    "La fila del 2021-02-20 (sábado) tiene compra y venta idénticas a las del 2021-02-19. Esta serie no cotiza fines de semana: el valor parece copiado del día hábil anterior, no una rueda real.",
-    "La fila del 2021-02-21 (domingo) tiene compra y venta idénticas a las del 2021-02-19. Esta serie no cotiza fines de semana: el valor parece copiado del día hábil anterior, no una rueda real.",
-    "La fila del 2021-02-27 (sábado) tiene compra y venta idénticas a las del 2021-02-26. Esta serie no cotiza fines de semana: el valor parece copiado del día hábil anterior, no una rueda real.",
-    "La fila del 2021-02-28 (domingo) tiene compra y venta idénticas a las del 2021-02-26. Esta serie no cotiza fines de semana: el valor parece copiado del día hábil anterior, no una rueda real.",
-    "La fila del 2021-03-06 (sábado) tiene compra y venta idénticas a las del 2021-03-05. Esta serie no cotiza fines de semana: el valor parece copiado del día hábil anterior, no una rueda real.",
-    "La fila del 2021-03-07 (domingo) tiene compra y venta idénticas a las del 2021-03-05. Esta serie no cotiza fines de semana: el valor parece copiado del día hábil anterior, no una rueda real.",
-    "La fila del 2021-03-13 (sábado) tiene compra y venta idénticas a las del 2021-03-12. Esta serie no cotiza fines de semana: el valor parece copiado del día hábil anterior, no una rueda real.",
-    "La fila del 2021-03-14 (domingo) tiene compra y venta idénticas a las del 2021-03-12. Esta serie no cotiza fines de semana: el valor parece copiado del día hábil anterior, no una rueda real.",
-    "La fila del 2021-03-20 (sábado) tiene compra y venta idénticas a las del 2021-03-19. Esta serie no cotiza fines de semana: el valor parece copiado del día hábil anterior, no una rueda real.",
-    "La fila del 2021-03-21 (domingo) tiene compra y venta idénticas a las del 2021-03-19. Esta serie no cotiza fines de semana: el valor parece copiado del día hábil anterior, no una rueda real.",
-    "La fila del 2021-03-27 (sábado) tiene compra y venta idénticas a las del 2021-03-26. Esta serie no cotiza fines de semana: el valor parece copiado del día hábil anterior, no una rueda real.",
-    "La fila del 2021-03-28 (domingo) tiene compra y venta idénticas a las del 2021-03-26. Esta serie no cotiza fines de semana: el valor parece copiado del día hábil anterior, no una rueda real.",
-    "La fila del 2021-04-03 (sábado) tiene compra y venta idénticas a las del 2021-03-31. Esta serie no cotiza fines de semana: el valor parece copiado del día hábil anterior, no una rueda real.",
-    "La fila del 2021-04-04 (domingo) tiene compra y venta idénticas a las del 2021-03-31. Esta serie no cotiza fines de semana: el valor parece copiado del día hábil anterior, no una rueda real.",
-    "La fila del 2021-04-10 (sábado) tiene compra y venta idénticas a las del 2021-04-09. Esta serie no cotiza fines de semana: el valor parece copiado del día hábil anterior, no una rueda real.",
-    "La fila del 2021-04-11 (domingo) tiene compra y venta idénticas a las del 2021-04-09. Esta serie no cotiza fines de semana: el valor parece copiado del día hábil anterior, no una rueda real.",
-    "La fila del 2021-04-17 (sábado) tiene compra y venta idénticas a las del 2021-04-16. Esta serie no cotiza fines de semana: el valor parece copiado del día hábil anterior, no una rueda real.",
-    "La fila del 2021-04-18 (domingo) tiene compra y venta idénticas a las del 2021-04-16. Esta serie no cotiza fines de semana: el valor parece copiado del día hábil anterior, no una rueda real.",
-    "La fila del 2021-04-24 (sábado) tiene compra y venta idénticas a las del 2021-04-23. Esta serie no cotiza fines de semana: el valor parece copiado del día hábil anterior, no una rueda real.",
-    "La fila del 2021-04-25 (domingo) tiene compra y venta idénticas a las del 2021-04-23. Esta serie no cotiza fines de semana: el valor parece copiado del día hábil anterior, no una rueda real.",
-    "La fila del 2021-05-02 (domingo) tiene compra y venta idénticas a las del 2021-04-30. Esta serie no cotiza fines de semana: el valor parece copiado del día hábil anterior, no una rueda real.",
-    "La fila del 2021-05-08 (sábado) tiene compra y venta idénticas a las del 2021-05-07. Esta serie no cotiza fines de semana: el valor parece copiado del día hábil anterior, no una rueda real.",
-    "La fila del 2021-05-09 (domingo) tiene compra y venta idénticas a las del 2021-05-07. Esta serie no cotiza fines de semana: el valor parece copiado del día hábil anterior, no una rueda real.",
-    "La fila del 2021-05-15 (sábado) tiene compra y venta idénticas a las del 2021-05-14. Esta serie no cotiza fines de semana: el valor parece copiado del día hábil anterior, no una rueda real.",
-    "La fila del 2021-05-16 (domingo) tiene compra y venta idénticas a las del 2021-05-14. Esta serie no cotiza fines de semana: el valor parece copiado del día hábil anterior, no una rueda real.",
-    "La fila del 2021-05-22 (sábado) tiene compra y venta idénticas a las del 2021-05-21. Esta serie no cotiza fines de semana: el valor parece copiado del día hábil anterior, no una rueda real.",
-    "La fila del 2021-05-23 (domingo) tiene compra y venta idénticas a las del 2021-05-21. Esta serie no cotiza fines de semana: el valor parece copiado del día hábil anterior, no una rueda real.",
-    "La fila del 2021-05-29 (sábado) tiene compra y venta idénticas a las del 2021-05-28. Esta serie no cotiza fines de semana: el valor parece copiado del día hábil anterior, no una rueda real.",
-    "La fila del 2021-05-30 (domingo) tiene compra y venta idénticas a las del 2021-05-28. Esta serie no cotiza fines de semana: el valor parece copiado del día hábil anterior, no una rueda real.",
-    "La fila del 2021-06-05 (sábado) tiene compra y venta idénticas a las del 2021-06-04. Esta serie no cotiza fines de semana: el valor parece copiado del día hábil anterior, no una rueda real.",
-    "La fila del 2021-06-06 (domingo) tiene compra y venta idénticas a las del 2021-06-04. Esta serie no cotiza fines de semana: el valor parece copiado del día hábil anterior, no una rueda real.",
-    "La fila del 2021-06-12 (sábado) tiene compra y venta idénticas a las del 2021-06-11. Esta serie no cotiza fines de semana: el valor parece copiado del día hábil anterior, no una rueda real.",
-    "La fila del 2021-06-13 (domingo) tiene compra y venta idénticas a las del 2021-06-11. Esta serie no cotiza fines de semana: el valor parece copiado del día hábil anterior, no una rueda real.",
-    "La fila del 2021-06-19 (sábado) tiene compra y venta idénticas a las del 2021-06-18. Esta serie no cotiza fines de semana: el valor parece copiado del día hábil anterior, no una rueda real.",
-    "La fila del 2021-06-26 (sábado) tiene compra y venta idénticas a las del 2021-06-25. Esta serie no cotiza fines de semana: el valor parece copiado del día hábil anterior, no una rueda real.",
-    "La fila del 2021-06-27 (domingo) tiene compra y venta idénticas a las del 2021-06-25. Esta serie no cotiza fines de semana: el valor parece copiado del día hábil anterior, no una rueda real.",
-    "La fila del 2021-07-03 (sábado) tiene compra y venta idénticas a las del 2021-07-02. Esta serie no cotiza fines de semana: el valor parece copiado del día hábil anterior, no una rueda real.",
-    "La fila del 2021-07-04 (domingo) tiene compra y venta idénticas a las del 2021-07-02. Esta serie no cotiza fines de semana: el valor parece copiado del día hábil anterior, no una rueda real.",
-    "La fila del 2021-07-10 (sábado) tiene compra y venta idénticas a las del 2021-07-08. Esta serie no cotiza fines de semana: el valor parece copiado del día hábil anterior, no una rueda real.",
-    "La fila del 2021-07-11 (domingo) tiene compra y venta idénticas a las del 2021-07-08. Esta serie no cotiza fines de semana: el valor parece copiado del día hábil anterior, no una rueda real.",
-    "La fila del 2021-07-17 (sábado) tiene compra y venta idénticas a las del 2021-07-16. Esta serie no cotiza fines de semana: el valor parece copiado del día hábil anterior, no una rueda real.",
-    "La fila del 2021-07-18 (domingo) tiene compra y venta idénticas a las del 2021-07-16. Esta serie no cotiza fines de semana: el valor parece copiado del día hábil anterior, no una rueda real.",
-    "La fila del 2021-07-24 (sábado) tiene compra y venta idénticas a las del 2021-07-23. Esta serie no cotiza fines de semana: el valor parece copiado del día hábil anterior, no una rueda real.",
-    "La fila del 2021-07-25 (domingo) tiene compra y venta idénticas a las del 2021-07-23. Esta serie no cotiza fines de semana: el valor parece copiado del día hábil anterior, no una rueda real.",
-    "La fila del 2021-07-31 (sábado) tiene compra y venta idénticas a las del 2021-07-30. Esta serie no cotiza fines de semana: el valor parece copiado del día hábil anterior, no una rueda real.",
-    "La fila del 2021-08-01 (domingo) tiene compra y venta idénticas a las del 2021-07-30. Esta serie no cotiza fines de semana: el valor parece copiado del día hábil anterior, no una rueda real.",
-    "La fila del 2021-08-07 (sábado) tiene compra y venta idénticas a las del 2021-08-06. Esta serie no cotiza fines de semana: el valor parece copiado del día hábil anterior, no una rueda real.",
-    "La fila del 2021-08-08 (domingo) tiene compra y venta idénticas a las del 2021-08-06. Esta serie no cotiza fines de semana: el valor parece copiado del día hábil anterior, no una rueda real.",
-    "La fila del 2021-08-14 (sábado) tiene compra y venta idénticas a las del 2021-08-13. Esta serie no cotiza fines de semana: el valor parece copiado del día hábil anterior, no una rueda real.",
-    "La fila del 2021-08-15 (domingo) tiene compra y venta idénticas a las del 2021-08-13. Esta serie no cotiza fines de semana: el valor parece copiado del día hábil anterior, no una rueda real.",
-    "La fila del 2021-08-21 (sábado) tiene compra y venta idénticas a las del 2021-08-20. Esta serie no cotiza fines de semana: el valor parece copiado del día hábil anterior, no una rueda real.",
-    "La fila del 2021-08-22 (domingo) tiene compra y venta idénticas a las del 2021-08-20. Esta serie no cotiza fines de semana: el valor parece copiado del día hábil anterior, no una rueda real.",
-    "La fila del 2021-08-28 (sábado) tiene compra y venta idénticas a las del 2021-08-27. Esta serie no cotiza fines de semana: el valor parece copiado del día hábil anterior, no una rueda real.",
-    "La fila del 2021-08-29 (domingo) tiene compra y venta idénticas a las del 2021-08-27. Esta serie no cotiza fines de semana: el valor parece copiado del día hábil anterior, no una rueda real.",
-    "La fila del 2021-09-04 (sábado) tiene compra y venta idénticas a las del 2021-09-03. Esta serie no cotiza fines de semana: el valor parece copiado del día hábil anterior, no una rueda real.",
-    "La fila del 2021-09-05 (domingo) tiene compra y venta idénticas a las del 2021-09-03. Esta serie no cotiza fines de semana: el valor parece copiado del día hábil anterior, no una rueda real.",
-    "La fila del 2021-09-11 (sábado) tiene compra y venta idénticas a las del 2021-09-10. Esta serie no cotiza fines de semana: el valor parece copiado del día hábil anterior, no una rueda real.",
-    "La fila del 2021-09-12 (domingo) tiene compra y venta idénticas a las del 2021-09-10. Esta serie no cotiza fines de semana: el valor parece copiado del día hábil anterior, no una rueda real.",
-    "La fila del 2021-09-18 (sábado) tiene compra y venta idénticas a las del 2021-09-17. Esta serie no cotiza fines de semana: el valor parece copiado del día hábil anterior, no una rueda real.",
-    "La fila del 2021-09-19 (domingo) tiene compra y venta idénticas a las del 2021-09-17. Esta serie no cotiza fines de semana: el valor parece copiado del día hábil anterior, no una rueda real.",
-    "La fila del 2021-09-25 (sábado) tiene compra y venta idénticas a las del 2021-09-24. Esta serie no cotiza fines de semana: el valor parece copiado del día hábil anterior, no una rueda real.",
-    "La fila del 2021-09-26 (domingo) tiene compra y venta idénticas a las del 2021-09-24. Esta serie no cotiza fines de semana: el valor parece copiado del día hábil anterior, no una rueda real.",
-    "La fila del 2021-10-02 (sábado) tiene compra y venta idénticas a las del 2021-10-01. Esta serie no cotiza fines de semana: el valor parece copiado del día hábil anterior, no una rueda real.",
-    "La fila del 2021-10-03 (domingo) tiene compra y venta idénticas a las del 2021-10-01. Esta serie no cotiza fines de semana: el valor parece copiado del día hábil anterior, no una rueda real.",
-    "La fila del 2021-10-09 (sábado) tiene compra y venta idénticas a las del 2021-10-07. Esta serie no cotiza fines de semana: el valor parece copiado del día hábil anterior, no una rueda real.",
-    "La fila del 2021-10-10 (domingo) tiene compra y venta idénticas a las del 2021-10-07. Esta serie no cotiza fines de semana: el valor parece copiado del día hábil anterior, no una rueda real.",
-    "La fila del 2021-10-16 (sábado) tiene compra y venta idénticas a las del 2021-10-15. Esta serie no cotiza fines de semana: el valor parece copiado del día hábil anterior, no una rueda real.",
-    "La fila del 2021-10-17 (domingo) tiene compra y venta idénticas a las del 2021-10-15. Esta serie no cotiza fines de semana: el valor parece copiado del día hábil anterior, no una rueda real.",
-    "La fila del 2021-10-23 (sábado) tiene compra y venta idénticas a las del 2021-10-22. Esta serie no cotiza fines de semana: el valor parece copiado del día hábil anterior, no una rueda real.",
-    "La fila del 2021-10-24 (domingo) tiene compra y venta idénticas a las del 2021-10-22. Esta serie no cotiza fines de semana: el valor parece copiado del día hábil anterior, no una rueda real.",
-    "La fila del 2021-10-30 (sábado) tiene compra y venta idénticas a las del 2021-10-29. Esta serie no cotiza fines de semana: el valor parece copiado del día hábil anterior, no una rueda real.",
-    "La fila del 2021-10-31 (domingo) tiene compra y venta idénticas a las del 2021-10-29. Esta serie no cotiza fines de semana: el valor parece copiado del día hábil anterior, no una rueda real.",
-    "La fila del 2021-11-06 (sábado) tiene compra y venta idénticas a las del 2021-11-05. Esta serie no cotiza fines de semana: el valor parece copiado del día hábil anterior, no una rueda real.",
-    "La fila del 2021-11-07 (domingo) tiene compra y venta idénticas a las del 2021-11-05. Esta serie no cotiza fines de semana: el valor parece copiado del día hábil anterior, no una rueda real.",
-    "La fila del 2021-11-13 (sábado) tiene compra y venta idénticas a las del 2021-11-12. Esta serie no cotiza fines de semana: el valor parece copiado del día hábil anterior, no una rueda real.",
-    "La fila del 2021-11-14 (domingo) tiene compra y venta idénticas a las del 2021-11-12. Esta serie no cotiza fines de semana: el valor parece copiado del día hábil anterior, no una rueda real.",
-    "La fila del 2021-11-21 (domingo) tiene compra y venta idénticas a las del 2021-11-19. Esta serie no cotiza fines de semana: el valor parece copiado del día hábil anterior, no una rueda real.",
-    "La fila del 2021-11-27 (sábado) tiene compra y venta idénticas a las del 2021-11-26. Esta serie no cotiza fines de semana: el valor parece copiado del día hábil anterior, no una rueda real.",
-    "La fila del 2021-11-28 (domingo) tiene compra y venta idénticas a las del 2021-11-26. Esta serie no cotiza fines de semana: el valor parece copiado del día hábil anterior, no una rueda real.",
-    "La fila del 2021-12-04 (sábado) tiene compra y venta idénticas a las del 2021-12-03. Esta serie no cotiza fines de semana: el valor parece copiado del día hábil anterior, no una rueda real.",
-    "La fila del 2021-12-05 (domingo) tiene compra y venta idénticas a las del 2021-12-03. Esta serie no cotiza fines de semana: el valor parece copiado del día hábil anterior, no una rueda real.",
-    "La fila del 2021-12-11 (sábado) tiene compra y venta idénticas a las del 2021-12-10. Esta serie no cotiza fines de semana: el valor parece copiado del día hábil anterior, no una rueda real.",
-    "La fila del 2021-12-12 (domingo) tiene compra y venta idénticas a las del 2021-12-10. Esta serie no cotiza fines de semana: el valor parece copiado del día hábil anterior, no una rueda real.",
-    "La fila del 2021-12-18 (sábado) tiene compra y venta idénticas a las del 2021-12-17. Esta serie no cotiza fines de semana: el valor parece copiado del día hábil anterior, no una rueda real.",
-    "La fila del 2021-12-19 (domingo) tiene compra y venta idénticas a las del 2021-12-17. Esta serie no cotiza fines de semana: el valor parece copiado del día hábil anterior, no una rueda real.",
-    "La fila del 2021-12-26 (domingo) tiene compra y venta idénticas a las del 2021-12-24. Esta serie no cotiza fines de semana: el valor parece copiado del día hábil anterior, no una rueda real.",
-    "La fila del 2022-01-02 (domingo) tiene compra y venta idénticas a las del 2021-12-31. Esta serie no cotiza fines de semana: el valor parece copiado del día hábil anterior, no una rueda real.",
-    "La fila del 2022-01-08 (sábado) tiene compra y venta idénticas a las del 2022-01-07. Esta serie no cotiza fines de semana: el valor parece copiado del día hábil anterior, no una rueda real.",
-    "La fila del 2022-01-09 (domingo) tiene compra y venta idénticas a las del 2022-01-07. Esta serie no cotiza fines de semana: el valor parece copiado del día hábil anterior, no una rueda real.",
-    "La fila del 2022-01-15 (sábado) tiene compra y venta idénticas a las del 2022-01-14. Esta serie no cotiza fines de semana: el valor parece copiado del día hábil anterior, no una rueda real.",
-    "La fila del 2022-01-16 (domingo) tiene compra y venta idénticas a las del 2022-01-14. Esta serie no cotiza fines de semana: el valor parece copiado del día hábil anterior, no una rueda real.",
-    "La fila del 2022-01-22 (sábado) tiene compra y venta idénticas a las del 2022-01-21. Esta serie no cotiza fines de semana: el valor parece copiado del día hábil anterior, no una rueda real.",
-    "La fila del 2022-01-23 (domingo) tiene compra y venta idénticas a las del 2022-01-21. Esta serie no cotiza fines de semana: el valor parece copiado del día hábil anterior, no una rueda real.",
-    "La fila del 2022-01-29 (sábado) tiene compra y venta idénticas a las del 2022-01-28. Esta serie no cotiza fines de semana: el valor parece copiado del día hábil anterior, no una rueda real.",
-    "La fila del 2022-01-30 (domingo) tiene compra y venta idénticas a las del 2022-01-28. Esta serie no cotiza fines de semana: el valor parece copiado del día hábil anterior, no una rueda real.",
-    "La fila del 2022-02-05 (sábado) tiene compra y venta idénticas a las del 2022-02-04. Esta serie no cotiza fines de semana: el valor parece copiado del día hábil anterior, no una rueda real.",
-    "La fila del 2022-02-06 (domingo) tiene compra y venta idénticas a las del 2022-02-04. Esta serie no cotiza fines de semana: el valor parece copiado del día hábil anterior, no una rueda real.",
+    "Por tamaño se listan sólo los casos más recientes de data_issues (14 de 119), warnings (20 de 213), cobertura.dias_sin_mercado (61 de 96): un rango de fechas más corto los trae todos.",
     "La fila del 2022-02-12 (sábado) tiene compra y venta idénticas a las del 2022-02-11. Esta serie no cotiza fines de semana: el valor parece copiado del día hábil anterior, no una rueda real.",
     "La fila del 2022-02-13 (domingo) tiene compra y venta idénticas a las del 2022-02-11. Esta serie no cotiza fines de semana: el valor parece copiado del día hábil anterior, no una rueda real.",
     "La fila del 2022-02-19 (sábado) tiene compra y venta idénticas a las del 2022-02-18. Esta serie no cotiza fines de semana: el valor parece copiado del día hábil anterior, no una rueda real.",
