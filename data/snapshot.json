@@ -1,5 +1,5 @@
 {
- "generado": "2027-01-01T02:17:58Z",
+ "generado": "2027-01-02T02:18:53Z",
  "origen": "Argentina Data MCP (https://argentinadata.mymcps.dev/mcp)",
  "calls": {
   "coyuntura": {
@@ -190,9 +190,10 @@
      "nombre": "Blue",
      "compra": 1695,
      "venta": 1715,
-     "fecha_actualizacion": "2026-12-30T19:45:00.000Z",
-     "fecha_dato": "2026-12-30",
-     "variacion": -0.29,
+     "fecha_actualizacion": "2026-12-30T19:40:00.000Z",
+     "fecha_dato": "2026-12-31",
+     "variacion": 0,
+     "variacion_desde": "2026-12-30",
      "spread_vs_oficial": 3.58,
      "spread_vs_mayorista": 5.21,
      "tendencia_semanal_pct": 0.59,
@@ -207,10 +208,11 @@
      "fecha_actualizacion": "2026-12-30T19:45:00.000Z",
      "fecha_dato": "2026-12-30",
      "variacion": 0,
+     "variacion_desde": null,
      "spread_vs_oficial": -0.04,
      "spread_vs_mayorista": 1.53,
      "tendencia_semanal_pct": 0,
-     "tendencia_semanal_desde": "2026-12-24",
+     "tendencia_semanal_desde": "2026-12-23",
      "origen_valor": "intradiario"
     },
     {
@@ -218,13 +220,14 @@
      "nombre": "Bolsa",
      "compra": null,
      "venta": 1662.32,
-     "fecha_actualizacion": "2026-12-31T22:55:00.000Z",
+     "fecha_actualizacion": "2027-01-01T22:55:00.000Z",
      "fecha_dato": "2026-12-30",
-     "variacion": 0,
+     "variacion": 1.12,
+     "variacion_desde": "2026-12-29",
      "spread_vs_oficial": 0.4,
      "spread_vs_mayorista": 1.98,
-     "tendencia_semanal_pct": -0.15,
-     "tendencia_semanal_desde": "2026-12-24",
+     "tendencia_semanal_pct": 0.12,
+     "tendencia_semanal_desde": "2026-12-23",
      "origen_valor": "cierre_historico"
     },
     {
@@ -232,27 +235,29 @@
      "nombre": "Contado con liquidación",
      "compra": null,
      "venta": 1762.29,
-     "fecha_actualizacion": "2026-12-31T22:55:00.000Z",
+     "fecha_actualizacion": "2027-01-01T22:55:00.000Z",
      "fecha_dato": "2026-12-30",
-     "variacion": 0,
+     "variacion": 1.32,
+     "variacion_desde": "2026-12-29",
      "spread_vs_oficial": 6.44,
      "spread_vs_mayorista": 8.12,
-     "tendencia_semanal_pct": 0.22,
-     "tendencia_semanal_desde": "2026-12-24",
+     "tendencia_semanal_pct": 0.01,
+     "tendencia_semanal_desde": "2026-12-23",
      "origen_valor": "cierre_historico"
     },
     {
      "tipo": "cripto",
      "nombre": "Cripto",
      "compra": null,
-     "venta": 1768.73,
-     "fecha_actualizacion": "2027-01-01T01:20:00.000Z",
-     "fecha_dato": "2026-12-31",
-     "variacion": 0,
-     "spread_vs_oficial": 6.82,
-     "spread_vs_mayorista": 8.51,
-     "tendencia_semanal_pct": 0.74,
-     "tendencia_semanal_desde": "2026-12-24",
+     "venta": 1764.05,
+     "fecha_actualizacion": "2027-01-02T01:10:00.000Z",
+     "fecha_dato": "2027-01-01",
+     "variacion": -0.04,
+     "variacion_desde": null,
+     "spread_vs_oficial": 6.54,
+     "spread_vs_mayorista": 8.22,
+     "tendencia_semanal_pct": 0.37,
+     "tendencia_semanal_desde": "2026-12-25",
      "origen_valor": "intradiario"
     },
     {
@@ -263,6 +268,7 @@
      "fecha_actualizacion": "2026-12-30T20:16:00.000Z",
      "fecha_dato": "2026-12-30",
      "variacion": 0.06,
+     "variacion_desde": "2026-12-29",
      "spread_vs_oficial": -1.55,
      "spread_vs_mayorista": 0,
      "tendencia_semanal_pct": 0.06,
@@ -277,6 +283,7 @@
      "fecha_actualizacion": "2026-12-30T18:44:00.000Z",
      "fecha_dato": "2026-12-30",
      "variacion": -0.03,
+     "variacion_desde": "2026-12-29",
      "spread_vs_oficial": 0,
      "spread_vs_mayorista": 1.58,
      "tendencia_semanal_pct": -0.05,
@@ -291,19 +298,20 @@
      "fecha_actualizacion": "2026-12-30T19:45:00.000Z",
      "fecha_dato": "2026-12-30",
      "variacion": 0,
+     "variacion_desde": "2026-12-29",
      "spread_vs_oficial": 29.94,
      "spread_vs_mayorista": 31.99,
      "tendencia_semanal_pct": 0,
-     "tendencia_semanal_desde": "2026-12-24",
+     "tendencia_semanal_desde": "2026-12-23",
      "origen_valor": "cierre_historico"
     }
    ],
    "fuente": "Ámbito Financiero (via DolarAPI)",
    "fuente_url": "https://dolarapi.com",
-   "actualizado_al": "2027-01-01T01:20:00.000Z",
+   "actualizado_al": "2027-01-02T01:10:00.000Z",
    "freshness": "current",
-   "advertencia": "La cotización servida está desfasada respecto del último cierre disponible en Blue (dato del 2026-12-30, último cierre 2026-12-31). Para esas fechas conviene citar dolar_historico.",
-   "nota_spread": "spread_vs_oficial mide la venta de cada tipo contra la venta del oficial minorista (el promedio minorista de bancos que publica Ámbito, que suele coincidir con el promedio vendedor del BCRA (Com. B 9791, serie bcra:4) aunque algunos días difiere en unos pesos; no es el precio del Banco Nación, que dolar_cotizaciones sirve aparte como 'bna' (sin histórico)), un precio de mostrador que incluye el margen compra-venta de los bancos (~3-4%). Por eso el blue, el MEP/bolsa y el mayorista pueden dar spread NEGATIVO sin que eso signifique que cotizan por debajo del oficial de referencia. Para medir la brecha contra un precio sin ese margen usá spread_vs_mayorista (base: la venta del dólar mayorista, el cierre divisa de Ámbito, que suele coincidir con la divisa del Banco Nación y no es el tipo de cambio de referencia Com. A 3500 del BCRA, serie bcra:5); sale null si la respuesta no trae ese tipo. En esta respuesta hay spreads entre días distintos, porque cada tipo trae su último día con rueda: Cripto (dato del 2026-12-31) contra el oficial del 2026-12-30 y el mayorista del 2026-12-30.",
+   "advertencia": "Hay brechas calculadas entre días distintos, que no son la brecha de un mismo día: Blue (2026-12-31) contra el oficial del 2026-12-30 y el mayorista del 2026-12-30.",
+   "nota_spread": "spread_vs_oficial mide la venta de cada tipo contra la venta del oficial minorista (el promedio minorista de bancos que publica Ámbito, que suele coincidir con el promedio vendedor del BCRA (Com. B 9791, serie bcra:4) aunque algunos días difiere en unos pesos; no es el precio del Banco Nación, que dolar_cotizaciones sirve aparte como 'bna' (sin histórico)), un precio de mostrador que incluye el margen compra-venta de los bancos (~3-4%). Por eso el blue, el MEP/bolsa y el mayorista pueden dar spread NEGATIVO sin que eso signifique que cotizan por debajo del oficial de referencia. Para medir la brecha contra un precio sin ese margen usá spread_vs_mayorista (base: la venta del dólar mayorista, el cierre divisa de Ámbito, que suele coincidir con la divisa del Banco Nación y no es el tipo de cambio de referencia Com. A 3500 del BCRA, serie bcra:5); sale null si la respuesta no trae ese tipo. En esta respuesta hay spreads entre días distintos, porque cada tipo trae su último día con rueda: Blue (dato del 2026-12-31) contra el oficial del 2026-12-30 y el mayorista del 2026-12-30; Cripto (dato del 2027-01-01) contra el oficial del 2026-12-30 y el mayorista del 2026-12-30.",
    "tipos": [
     {
      "tipo": "oficial",
@@ -324,7 +332,7 @@
      ],
      "definicion": "Dólar Banco Nación (pizarra del BNA)",
      "tiene_historico": false,
-     "nota": "Cotización de mostrador del Banco de la Nación Argentina. La fuente (Ámbito/DolarAPI) la agregó a mitad de 2026 y la venimos capturando desde el 2026-06-23, pero NO tiene serie histórica: dolar_historico(tipo='bna') no está disponible — para el histórico usá tipo='oficial'. Su 'tendencia_semanal_pct' SÍ se publica: se mide contra su propio feed intradiario de hace 7 días —la misma serie de la que sale el valor servido—, no contra dolar_historico. Como no hay serie histórica de bna ese baseline no se puede auditar con dolar_historico, pero la fecha usada va igual en 'tendencia_semanal_desde'.",
+     "nota": "Cotización de mostrador del Banco de la Nación Argentina. La fuente (Ámbito/DolarAPI) la agregó a mitad de 2026 y la venimos capturando desde el 2026-06-23, pero NO tiene serie histórica: dolar_historico(tipo='bna') no está disponible — para el histórico usá tipo='oficial'. Su 'tendencia_semanal_pct' SÍ se publica: se mide contra su propio feed intradiario de siete días antes de la fecha del dato —la misma serie de la que sale el valor servido—, no contra dolar_historico. Como no hay serie histórica de bna ese baseline no se puede auditar con dolar_historico, pero la fecha usada va igual en 'tendencia_semanal_desde'.",
      "cotiza_fines_de_semana": false
     },
     {
@@ -1289,8 +1297,7 @@
      "compra": 1598.15,
      "venta": 1655.73,
      "n_observaciones": 18,
-     "periodo_hasta": "2026-12-31",
-     "periodo_incompleto": true
+     "periodo_hasta": "2026-12-31"
     }
    ],
    "registros": 42,
@@ -1300,7 +1307,7 @@
    "nota_colapso": "Cada punto es el colapso 'last' de los días del período y va rotulado con el PRIMER día del período (fecha=2026-02-01 significa \"febrero 2026\" completo, no el valor del 1 de febrero); el último día nominal del período está en periodo_hasta. n_observaciones es la cantidad de días con fila en la serie que entraron al bucket (suman observaciones_totales; cuenta días, no valores por columna: mep y ccl traen compra nula todos los días, así que un bucket puede devolver compra=null con n_observaciones alto) y periodo_incompleto marca los buckets cuyo período no está cubierto entero por el rango consultado: no son comparables con los completos. Los huecos DENTRO de un período no se marcan ahí — se leen en n_observaciones y en cobertura.",
    "cobertura": {
     "desde": "2023-07-03",
-    "hasta": "2026-12-30",
+    "hasta": "2026-12-31",
     "dias_habiles_del_rango": 846,
     "dias_devueltos": 843,
     "dias_habiles_faltantes_total": 3,
@@ -1579,9 +1586,13 @@
      {
       "fecha": "2026-12-25",
       "motivo": "Navidad"
+     },
+     {
+      "fecha": "2026-12-31",
+      "motivo": "Asueto del BCRA con invitación a los bancos"
      }
     ],
-    "nota": "Esta serie cotiza lunes a viernes. Faltan 3 de los 846 días hábiles (lun-vie) de la ventana 2023-07-03 a 2026-12-30: cualquier promedio, volatilidad o conteo de días calculado sobre esta serie NO cubre esos días. Hubo 67 días hábiles sin mercado en la ventana (feriados, Día del Bancario o feriado bancario, en dias_sin_mercado): no tienen cotización propia, no se devuelven en 'datos' y no cuentan como días hábiles en cobertura_pct. La ventana arranca el 2023-07-03 (primer día con dato) y no el 2023-07-01 que pediste."
+    "nota": "Esta serie cotiza lunes a viernes. Faltan 3 de los 846 días hábiles (lun-vie) de la ventana 2023-07-03 a 2026-12-31: cualquier promedio, volatilidad o conteo de días calculado sobre esta serie NO cubre esos días. Hubo 68 días hábiles sin mercado en la ventana (feriados, Día del Bancario o feriado bancario, en dias_sin_mercado): no tienen cotización propia, no se devuelven en 'datos' y no cuentan como días hábiles en cobertura_pct. La ventana arranca el 2023-07-03 (primer día con dato) y no el 2023-07-01 que pediste."
    },
    "data_issues": [
     {
@@ -1893,8 +1904,7 @@
      "compra": null,
      "venta": 1662.32,
      "n_observaciones": 20,
-     "periodo_hasta": "2026-12-31",
-     "periodo_incompleto": true
+     "periodo_hasta": "2026-12-31"
     }
    ],
    "registros": 42,
@@ -1904,7 +1914,7 @@
    "nota_colapso": "Cada punto es el colapso 'last' de los días del período y va rotulado con el PRIMER día del período (fecha=2026-02-01 significa \"febrero 2026\" completo, no el valor del 1 de febrero); el último día nominal del período está en periodo_hasta. n_observaciones es la cantidad de días con fila en la serie que entraron al bucket (suman observaciones_totales; cuenta días, no valores por columna: mep y ccl traen compra nula todos los días, así que un bucket puede devolver compra=null con n_observaciones alto) y periodo_incompleto marca los buckets cuyo período no está cubierto entero por el rango consultado: no son comparables con los completos. Los huecos DENTRO de un período no se marcan ahí — se leen en n_observaciones y en cobertura.",
    "cobertura": {
     "desde": "2023-07-03",
-    "hasta": "2026-12-30",
+    "hasta": "2026-12-31",
     "dias_habiles_del_rango": 858,
     "dias_devueltos": 857,
     "dias_habiles_faltantes_total": 1,
@@ -2132,9 +2142,13 @@
      {
       "fecha": "2026-12-25",
       "motivo": "Navidad"
+     },
+     {
+      "fecha": "2026-12-31",
+      "motivo": "Jornada sin negociación ni liquidación en BYMA"
      }
     ],
-    "nota": "Esta serie cotiza lunes a viernes. Faltan 1 de los 858 días hábiles (lun-vie) de la ventana 2023-07-03 a 2026-12-30: cualquier promedio, volatilidad o conteo de días calculado sobre esta serie NO cubre esos días. Hubo 55 días hábiles sin mercado en la ventana (feriados, Día del Bancario o feriado bancario, en dias_sin_mercado): no tienen cotización propia, no se devuelven en 'datos' y no cuentan como días hábiles en cobertura_pct. La ventana arranca el 2023-07-03 (primer día con dato) y no el 2023-07-01 que pediste."
+    "nota": "Esta serie cotiza lunes a viernes. Faltan 1 de los 858 días hábiles (lun-vie) de la ventana 2023-07-03 a 2026-12-31: cualquier promedio, volatilidad o conteo de días calculado sobre esta serie NO cubre esos días. Hubo 56 días hábiles sin mercado en la ventana (feriados, Día del Bancario o feriado bancario, en dias_sin_mercado): no tienen cotización propia, no se devuelven en 'datos' y no cuentan como días hábiles en cobertura_pct. La ventana arranca el 2023-07-03 (primer día con dato) y no el 2023-07-01 que pediste."
    },
    "data_issues": [
     {
@@ -2460,7 +2474,7 @@
      "dato_atrasado": false,
      "frescura": {
       "estado": "al_dia",
-      "texto": "al día: el dato de diciembre de 2026 sale el 14 de enero de 2027",
+      "texto": "al día: el dato de diciembre de 2026 sale el 14 de enero",
       "fecha_esperada": "2027-01-14",
       "tipo_fecha": "oficial"
      },
@@ -2685,7 +2699,7 @@
      "representation_mode": "pct_change",
      "representation_mode_sugerido": null,
      "origen": {
-      "descargado_el": "2026-12-31T18:12:21-03:00",
+      "descargado_el": "2027-01-01T18:06:33-03:00",
       "fuente_web": "https://www.indec.gob.ar/indec/web/Nivel4-Tema-3-5-31",
       "archivos_origen": [
        "https://apis.datos.gob.ar/series/api/series/?ids=148.3_INIVELNAL_DICI_M_26",
@@ -2725,7 +2739,7 @@
      "dato_atrasado": false,
      "frescura": {
       "estado": "al_dia",
-      "texto": "al día: el dato de diciembre de 2026 sale el 14 de enero de 2027",
+      "texto": "al día: el dato de diciembre de 2026 sale el 14 de enero",
       "fecha_esperada": "2027-01-14",
       "tipo_fecha": "oficial"
      },
@@ -2950,7 +2964,7 @@
      "representation_mode": "pct_change_year",
      "representation_mode_sugerido": null,
      "origen": {
-      "descargado_el": "2026-12-31T18:12:21-03:00",
+      "descargado_el": "2027-01-01T18:06:33-03:00",
       "fuente_web": "https://www.indec.gob.ar/indec/web/Nivel4-Tema-3-5-31",
       "archivos_origen": [
        "https://apis.datos.gob.ar/series/api/series/?ids=148.3_INIVELNAL_DICI_M_26",
@@ -2982,7 +2996,7 @@
      "dato_atrasado": false,
      "frescura": {
       "estado": "al_dia",
-      "texto": "al día: el dato de diciembre de 2026 sale el 14 de enero de 2027",
+      "texto": "al día: el dato de diciembre de 2026 sale el 14 de enero",
       "fecha_esperada": "2027-01-14",
       "tipo_fecha": "oficial"
      },
@@ -3207,7 +3221,7 @@
      "representation_mode": "pct_change",
      "representation_mode_sugerido": null,
      "origen": {
-      "descargado_el": "2026-12-31T18:12:21-03:00",
+      "descargado_el": "2027-01-01T18:06:33-03:00",
       "fuente_web": "https://www.indec.gob.ar/indec/web/Nivel4-Tema-3-5-31",
       "archivos_origen": [
        "https://apis.datos.gob.ar/series/api/series/?ids=148.3_INUCLEONAL_DICI_M_19",
@@ -3450,7 +3464,7 @@
      "representation_mode": "value",
      "representation_mode_sugerido": "value — esta serie YA es una variación, no aplicar pct_change",
      "origen": {
-      "descargado_el": "2026-12-31T05:45:04-03:00",
+      "descargado_el": "2027-01-01T05:45:03-03:00",
       "fuente_web": "https://www.bcra.gob.ar/relevamiento-expectativas-mercado-rem/",
       "archivos_origen": [],
       "calculo": null
@@ -3474,7 +3488,7 @@
      "dato_atrasado": false,
      "frescura": {
       "estado": "al_dia",
-      "texto": "al día: el dato de noviembre de 2026 sale el 21 de enero de 2027",
+      "texto": "al día: el dato de noviembre de 2026 sale el 21 de enero",
       "fecha_esperada": "2027-01-21",
       "tipo_fecha": "oficial"
      },
@@ -3654,7 +3668,7 @@
      "representation_mode": "value",
      "representation_mode_sugerido": "pct_change_year — los índices se interpretan mejor como variación interanual",
      "origen": {
-      "descargado_el": "2026-12-31T18:12:21-03:00",
+      "descargado_el": "2027-01-01T18:06:33-03:00",
       "fuente_web": "https://www.indec.gob.ar/indec/web/Nivel4-Tema-3-9-48",
       "archivos_origen": [
        "https://apis.datos.gob.ar/series/api/series/?ids=143.3_NO_PR_2004_A_21"
@@ -3666,7 +3680,7 @@
       "via": "alias",
       "confianza": "alta"
      },
-     "nota": "Esta serie se publica con 2-3 meses de rezago respecto al período que mide. Su último dato es de 2026-10-01 (hace 91 días): citá esa fecha, no lo presentes como valor actual."
+     "nota": "Esta serie se publica con 2-3 meses de rezago respecto al período que mide. Su último dato es de 2026-10-01 (hace 92 días): citá esa fecha, no lo presentes como valor actual."
     },
     {
      "serie_id": "indec:45.2_ECTDT_0_T_33",
@@ -3681,7 +3695,7 @@
      "dato_atrasado": false,
      "frescura": {
       "estado": "al_dia",
-      "texto": "al día: el dato del cuarto trimestre de 2026 sale el 18 de marzo de 2027",
+      "texto": "al día: el dato del cuarto trimestre de 2026 sale el 18 de marzo",
       "fecha_esperada": "2027-03-18",
       "tipo_fecha": "oficial"
      },
@@ -3753,7 +3767,7 @@
      "representation_mode": "value",
      "representation_mode_sugerido": "value — las tasas/porcentajes se leen directamente, pct_change daría '% del %'",
      "origen": {
-      "descargado_el": "2026-12-31T18:12:21-03:00",
+      "descargado_el": "2027-01-01T18:06:33-03:00",
       "fuente_web": "https://www.indec.gob.ar/indec/web/Nivel4-Tema-4-31-58",
       "archivos_origen": [
        "https://apis.datos.gob.ar/series/api/series/?ids=45.2_ECTDT_0_T_33"
@@ -3982,7 +3996,7 @@
      "representation_mode": "value",
      "representation_mode_sugerido": null,
      "origen": {
-      "descargado_el": "2026-12-31T05:45:04-03:00",
+      "descargado_el": "2027-01-01T05:45:03-03:00",
       "fuente_web": "https://www.bcra.gob.ar/relevamiento-expectativas-mercado-rem/",
       "archivos_origen": [],
       "calculo": null
@@ -4004,7 +4018,7 @@
     "hasta": null
    },
    "warnings": [
-    "Serie 'indec:143.3_NO_PR_2004_A_21' (emae_original): Esta serie se publica con 2-3 meses de rezago respecto al período que mide. Su último dato es de 2026-10-01 (hace 91 días): citá esa fecha, no lo presentes como valor actual.",
+    "Serie 'indec:143.3_NO_PR_2004_A_21' (emae_original): Esta serie se publica con 2-3 meses de rezago respecto al período que mide. Su último dato es de 2026-10-01 (hace 92 días): citá esa fecha, no lo presentes como valor actual.",
     "Los bloques aplican representation_mode distintos (pct_change, pct_change_year, value); el campo de nivel superior reporta el pedido 'value'. Leé representation_mode de cada serie."
    ]
   },
@@ -4023,7 +4037,7 @@
      "dato_atrasado": false,
      "frescura": {
       "estado": "al_dia",
-      "texto": "al día: el dato del 29 de diciembre se espera para el 4 de enero de 2027",
+      "texto": "al día: el dato del 29 de diciembre de 2026 se espera para el 4 de enero",
       "fecha_esperada": "2027-01-04",
       "tipo_fecha": "estimada"
      },
@@ -4338,7 +4352,7 @@
      "representation_mode": "value",
      "representation_mode_sugerido": null,
      "origen": {
-      "descargado_el": "2026-12-31T04:30:01-03:00",
+      "descargado_el": "2027-01-01T04:30:01-03:00",
       "fuente_web": "https://www.bcra.gob.ar/PublicacionesEstadisticas/Principales_variables.asp",
       "archivos_origen": [
        "https://api.bcra.gob.ar/estadisticas/v4.0/Monetarias/1"
@@ -4355,7 +4369,7 @@
       "via": "alias",
       "confianza": "alta"
      },
-     "nota": "El BCRA publica esta serie con ~2 días hábiles de rezago — no es el cierre de hoy. Su último dato es del 2026-12-28 (hace 3 días): citá esa fecha, no lo presentes como valor actual."
+     "nota": "El BCRA publica esta serie con ~2 días hábiles de rezago — no es el cierre de hoy. Su último dato es del 2026-12-28 (hace 4 días): citá esa fecha, no lo presentes como valor actual."
     },
     {
      "serie_id": "bcra:1190",
@@ -4370,7 +4384,7 @@
      "dato_atrasado": false,
      "frescura": {
       "estado": "al_dia",
-      "texto": "al día: el dato del 30 de diciembre se espera para el 6 de enero de 2027",
+      "texto": "al día: el dato del 30 de diciembre de 2026 se espera para el 6 de enero",
       "fecha_esperada": "2027-01-06",
       "tipo_fecha": "estimada"
      },
@@ -4685,7 +4699,7 @@
      "representation_mode": "value",
      "representation_mode_sugerido": "value — las tasas/porcentajes se leen directamente, pct_change daría '% del %'",
      "origen": {
-      "descargado_el": "2026-12-31T04:30:42-03:00",
+      "descargado_el": "2027-01-01T04:30:40-03:00",
       "fuente_web": "https://www.bcra.gob.ar/PublicacionesEstadisticas/Principales_variables.asp",
       "archivos_origen": [
        "https://api.bcra.gob.ar/estadisticas/v4.0/Monetarias/1190"
@@ -4716,7 +4730,7 @@
      "dato_atrasado": false,
      "frescura": {
       "estado": "al_dia",
-      "texto": "al día: el BCRA ya publicó el valor oficial hasta el 15 de enero de 2027 (lo calcula por adelantado)",
+      "texto": "al día: el BCRA ya publicó el valor oficial hasta el 15 de enero (lo calcula por adelantado)",
       "fecha_esperada": "2027-01-16",
       "tipo_fecha": "estimada"
      },
@@ -5014,23 +5028,31 @@
        "n_observaciones": 31,
        "periodo_hasta": "2026-12-31",
        "datos_hasta": "2026-12-31"
+      },
+      {
+       "fecha": "2027-01-01",
+       "valor": 2264.49,
+       "n_observaciones": 1,
+       "periodo_hasta": "2027-01-31",
+       "datos_hasta": "2027-01-01",
+       "periodo_incompleto": true
       }
      ],
      "resumen": {
       "primer_valor": 290.93,
-      "ultimo_valor": 2263.41,
+      "ultimo_valor": 2264.49,
       "valor_minimo": 290.93,
-      "valor_maximo": 2263.41,
-      "promedio": 1353.7143,
-      "variacion_total_pct": 677.9913,
-      "datos_count": 42,
+      "valor_maximo": 2264.49,
+      "promedio": 1374.8951,
+      "variacion_total_pct": 678.3625,
+      "datos_count": 43,
       "tendencia": "sube",
       "tendencia_ventana": "tendencia = últimos 5 puntos de la serie mostrada; variacion_total_pct = cambio entre el primer y el último valor de esa MISMA serie mostrada (no se aplicó ninguna transformación, ambos campos describen exactamente los mismos datos)"
      },
      "representation_mode": "value",
      "representation_mode_sugerido": null,
      "origen": {
-      "descargado_el": "2026-12-31T04:30:01-03:00",
+      "descargado_el": "2027-01-01T04:30:02-03:00",
       "fuente_web": "https://www.bcra.gob.ar/PublicacionesEstadisticas/Principales_variables.asp",
       "archivos_origen": [
        "https://api.bcra.gob.ar/estadisticas/v4.0/Monetarias/31"
@@ -5047,7 +5069,7 @@
       "via": "alias",
       "confianza": "alta"
      },
-     "nota": "Valor oficial del BCRA. El sábado, el domingo y el lunes la UVA repite el mismo valor, y el día después de un feriado también repite: el BCRA la calcula con el CER del día hábil bancario anterior (14,05 × CER del día hábil anterior / CER del 31/3/2016, Com. \"A\" 6069), y esos tres días tienen el mismo día hábil anterior, normalmente el viernes. El martes el salto junta esos días. Para una cuota o un plazo fijo UVA se usa el valor publicado para esa fecha, aunque repita. El BCRA ya publicó el valor oficial hasta el 2027-01-15 (lo calcula por adelantado; no es una proyección). Estos datos llegan hasta hoy (2026-12-31), así que el último valor es el vigente; para los siguientes pedí fecha_hasta='2027-01-15'."
+     "nota": "Valor oficial del BCRA. El sábado, el domingo y el lunes la UVA repite el mismo valor, y el día después de un feriado también repite: el BCRA la calcula con el CER del día hábil bancario anterior (14,05 × CER del día hábil anterior / CER del 31/3/2016, Com. \"A\" 6069), y esos tres días tienen el mismo día hábil anterior, normalmente el viernes. El martes el salto junta esos días. Para una cuota o un plazo fijo UVA se usa el valor publicado para esa fecha, aunque repita. El BCRA ya publicó el valor oficial hasta el 2027-01-15 (lo calcula por adelantado; no es una proyección). Estos datos llegan hasta hoy (2027-01-01), así que el último valor es el vigente; para los siguientes pedí fecha_hasta='2027-01-15'."
     }
    ],
    "no_encontradas": [],
@@ -5059,9 +5081,10 @@
     "hasta": null
    },
    "warnings": [
-    "Serie 'bcra:1' (Reservas internacionales): El BCRA publica esta serie con ~2 días hábiles de rezago — no es el cierre de hoy. Su último dato es del 2026-12-28 (hace 3 días): citá esa fecha, no lo presentes como valor actual.",
+    "Serie 'bcra:1' (Reservas internacionales): El BCRA publica esta serie con ~2 días hábiles de rezago — no es el cierre de hoy. Su último dato es del 2026-12-28 (hace 4 días): citá esa fecha, no lo presentes como valor actual.",
     "Serie 'bcra:1' (Reservas internacionales): un período del colapso a mensual no está cubierto entero — diciembre 2026: datos del 2026-12-01 al 2026-12-28. Ese punto trae periodo_incompleto=true (datos_hasta dice hasta dónde llega) y su valor resume sólo lo que entró: no es el dato del período completo ni es comparable con los períodos enteros. Al citarlo, decí qué tramo cubre (p. ej. \"acumulada enero-septiembre\", no \"la del año\").",
-    "Serie 'bcra:1190' (Tasa de interés de depósitos a plazo fijo en pesos de personas humanas): un período del colapso a mensual no está cubierto entero — diciembre 2026: datos del 2026-12-01 al 2026-12-29. Ese punto trae periodo_incompleto=true (datos_hasta dice hasta dónde llega) y su valor resume sólo lo que entró: no es el dato del período completo ni es comparable con los períodos enteros. Al citarlo, decí qué tramo cubre (p. ej. \"acumulada enero-septiembre\", no \"la del año\")."
+    "Serie 'bcra:1190' (Tasa de interés de depósitos a plazo fijo en pesos de personas humanas): un período del colapso a mensual no está cubierto entero — diciembre 2026: datos del 2026-12-01 al 2026-12-29. Ese punto trae periodo_incompleto=true (datos_hasta dice hasta dónde llega) y su valor resume sólo lo que entró: no es el dato del período completo ni es comparable con los períodos enteros. Al citarlo, decí qué tramo cubre (p. ej. \"acumulada enero-septiembre\", no \"la del año\").",
+    "Serie 'bcra:31' (Unidad de valor adquisitivo (base 31.3.16=14.05)): un período del colapso a mensual no está cubierto entero — enero 2027: datos del 2027-01-01 al 2027-01-01. Ese punto trae periodo_incompleto=true (datos_hasta dice hasta dónde llega) y su valor resume sólo lo que entró: no es el dato del período completo ni es comparable con los períodos enteros. Al citarlo, decí qué tramo cubre (p. ej. \"acumulada enero-septiembre\", no \"la del año\")."
    ]
   },
   "largo_series": {
@@ -5078,7 +5101,7 @@
      "dato_atrasado": false,
      "frescura": {
       "estado": "al_dia",
-      "texto": "al día: el dato de diciembre de 2026 sale el 14 de enero de 2027",
+      "texto": "al día: el dato de diciembre de 2026 sale el 14 de enero",
       "fecha_esperada": "2027-01-14",
       "tipo_fecha": "oficial"
      },
@@ -5693,7 +5716,7 @@
      "representation_mode": "pct_change",
      "representation_mode_sugerido": null,
      "origen": {
-      "descargado_el": "2026-12-31T18:12:21-03:00",
+      "descargado_el": "2027-01-01T18:06:33-03:00",
       "fuente_web": "https://www.indec.gob.ar/indec/web/Nivel4-Tema-3-5-31",
       "archivos_origen": [
        "https://apis.datos.gob.ar/series/api/series/?ids=148.3_INIVELNAL_DICI_M_26",
@@ -5734,7 +5757,7 @@
      "dato_atrasado": false,
      "frescura": {
       "estado": "al_dia",
-      "texto": "al día: el dato del 30 de diciembre se espera para el 6 de enero de 2027",
+      "texto": "al día: el dato del 30 de diciembre de 2026 se espera para el 6 de enero",
       "fecha_esperada": "2027-01-06",
       "tipo_fecha": "estimada"
      },
@@ -6602,7 +6625,7 @@
      "representation_mode": "value",
      "representation_mode_sugerido": "value — las tasas/porcentajes se leen directamente, pct_change daría '% del %'",
      "origen": {
-      "descargado_el": "2026-12-31T04:30:42-03:00",
+      "descargado_el": "2027-01-01T04:30:40-03:00",
       "fuente_web": "https://www.bcra.gob.ar/PublicacionesEstadisticas/Principales_variables.asp",
       "archivos_origen": [
        "https://api.bcra.gob.ar/estadisticas/v4.0/Monetarias/1190"
@@ -6633,7 +6656,7 @@
      "dato_atrasado": false,
      "frescura": {
       "estado": "al_dia",
-      "texto": "al día: el BCRA ya publicó el valor oficial hasta el 15 de enero de 2027 (lo calcula por adelantado)",
+      "texto": "al día: el BCRA ya publicó el valor oficial hasta el 15 de enero (lo calcula por adelantado)",
       "fecha_esperada": "2027-01-16",
       "tipo_fecha": "estimada"
      },
@@ -7484,23 +7507,31 @@
        "n_observaciones": 31,
        "periodo_hasta": "2026-12-31",
        "datos_hasta": "2026-12-31"
+      },
+      {
+       "fecha": "2027-01-01",
+       "valor": 2264.49,
+       "n_observaciones": 1,
+       "periodo_hasta": "2027-01-31",
+       "datos_hasta": "2027-01-01",
+       "periodo_incompleto": true
       }
      ],
      "resumen": {
       "primer_valor": 17.26,
-      "ultimo_valor": 2263.41,
+      "ultimo_valor": 2264.49,
       "valor_minimo": 17.26,
-      "valor_maximo": 2263.41,
-      "promedio": 516.9129,
-      "variacion_total_pct": 13013.6153,
-      "datos_count": 121,
+      "valor_maximo": 2264.49,
+      "promedio": 531.2373,
+      "variacion_total_pct": 13019.8725,
+      "datos_count": 122,
       "tendencia": "sube",
       "tendencia_ventana": "tendencia = últimos 5 puntos de la serie mostrada; variacion_total_pct = cambio entre el primer y el último valor de esa MISMA serie mostrada (no se aplicó ninguna transformación, ambos campos describen exactamente los mismos datos)"
      },
      "representation_mode": "value",
      "representation_mode_sugerido": null,
      "origen": {
-      "descargado_el": "2026-12-31T04:30:01-03:00",
+      "descargado_el": "2027-01-01T04:30:02-03:00",
       "fuente_web": "https://www.bcra.gob.ar/PublicacionesEstadisticas/Principales_variables.asp",
       "archivos_origen": [
        "https://api.bcra.gob.ar/estadisticas/v4.0/Monetarias/31"
@@ -7517,7 +7548,7 @@
       "via": "alias",
       "confianza": "alta"
      },
-     "nota": "Valor oficial del BCRA. El sábado, el domingo y el lunes la UVA repite el mismo valor, y el día después de un feriado también repite: el BCRA la calcula con el CER del día hábil bancario anterior (14,05 × CER del día hábil anterior / CER del 31/3/2016, Com. \"A\" 6069), y esos tres días tienen el mismo día hábil anterior, normalmente el viernes. El martes el salto junta esos días. Para una cuota o un plazo fijo UVA se usa el valor publicado para esa fecha, aunque repita. El BCRA ya publicó el valor oficial hasta el 2027-01-15 (lo calcula por adelantado; no es una proyección). Estos datos llegan hasta hoy (2026-12-31), así que el último valor es el vigente; para los siguientes pedí fecha_hasta='2027-01-15'."
+     "nota": "Valor oficial del BCRA. El sábado, el domingo y el lunes la UVA repite el mismo valor, y el día después de un feriado también repite: el BCRA la calcula con el CER del día hábil bancario anterior (14,05 × CER del día hábil anterior / CER del 31/3/2016, Com. \"A\" 6069), y esos tres días tienen el mismo día hábil anterior, normalmente el viernes. El martes el salto junta esos días. Para una cuota o un plazo fijo UVA se usa el valor publicado para esa fecha, aunque repita. El BCRA ya publicó el valor oficial hasta el 2027-01-15 (lo calcula por adelantado; no es una proyección). Estos datos llegan hasta hoy (2027-01-01), así que el último valor es el vigente; para los siguientes pedí fecha_hasta='2027-01-15'."
     }
    ],
    "no_encontradas": [],
@@ -7530,6 +7561,7 @@
    },
    "warnings": [
     "Serie 'bcra:1190' (Tasa de interés de depósitos a plazo fijo en pesos de personas humanas): un período del colapso a mensual no está cubierto entero — diciembre 2026: datos del 2026-12-01 al 2026-12-29. Ese punto trae periodo_incompleto=true (datos_hasta dice hasta dónde llega) y su valor resume sólo lo que entró: no es el dato del período completo ni es comparable con los períodos enteros. Al citarlo, decí qué tramo cubre (p. ej. \"acumulada enero-septiembre\", no \"la del año\").",
+    "Serie 'bcra:31' (Unidad de valor adquisitivo (base 31.3.16=14.05)): un período del colapso a mensual no está cubierto entero — enero 2027: datos del 2027-01-01 al 2027-01-01. Ese punto trae periodo_incompleto=true (datos_hasta dice hasta dónde llega) y su valor resume sólo lo que entró: no es el dato del período completo ni es comparable con los períodos enteros. Al citarlo, decí qué tramo cubre (p. ej. \"acumulada enero-septiembre\", no \"la del año\").",
     "Serie 'indec:148.3_INIVELNAL_DICI_M_26' (Inflación mensual (variación % del IPC nacional, INDEC)): se pidió desde 2016-12-01 pero los datos disponibles arrancan en 2017-01-01. El rango fue truncado.",
     "Los bloques aplican representation_mode distintos (pct_change, value); el campo de nivel superior reporta el pedido 'value'. Leé representation_mode de cada serie."
    ]
@@ -9423,8 +9455,7 @@
      "compra": null,
      "venta": 1662.32,
      "n_observaciones": 20,
-     "periodo_hasta": "2026-12-31",
-     "periodo_incompleto": true
+     "periodo_hasta": "2026-12-31"
     }
    ],
    "registros": 82,
@@ -9434,7 +9465,7 @@
    "nota_colapso": "Cada punto es el colapso 'last' de los días del período y va rotulado con el PRIMER día del período (fecha=2026-02-01 significa \"febrero 2026\" completo, no el valor del 1 de febrero); el último día nominal del período está en periodo_hasta. n_observaciones es la cantidad de días con fila en la serie que entraron al bucket (suman observaciones_totales; cuenta días, no valores por columna: mep y ccl traen compra nula todos los días, así que un bucket puede devolver compra=null con n_observaciones alto) y periodo_incompleto marca los buckets cuyo período no está cubierto entero por el rango consultado: no son comparables con los completos. Los huecos DENTRO de un período no se marcan ahí — se leen en n_observaciones y en cobertura.",
    "cobertura": {
     "desde": "2020-03-20",
-    "hasta": "2026-12-30",
+    "hasta": "2026-12-31",
     "dias_habiles_del_rango": 1672,
     "dias_devueltos": 1671,
     "dias_habiles_faltantes_total": 1,
@@ -9444,10 +9475,6 @@
     "cobertura_pct": 99.94,
     "dias_no_habiles_con_dato": 213,
     "dias_sin_mercado": [
-     {
-      "fecha": "2023-04-06",
-      "motivo": "Jueves Santo (día no laborable)"
-     },
      {
       "fecha": "2023-04-07",
       "motivo": "Viernes Santo"
@@ -9691,9 +9718,13 @@
      {
       "fecha": "2026-12-25",
       "motivo": "Navidad"
+     },
+     {
+      "fecha": "2026-12-31",
+      "motivo": "Jornada sin negociación ni liquidación en BYMA"
      }
     ],
-    "nota": "Esta serie cotiza lunes a viernes. Faltan 1 de los 1672 días hábiles (lun-vie) de la ventana 2020-03-20 a 2026-12-30: cualquier promedio, volatilidad o conteo de días calculado sobre esta serie NO cubre esos días. Antes de 2021 los feriados nacionales cuentan como día hábil sin dato (el mercado no cotiza esos días): parte de esos faltantes son feriados y no huecos del collector. Hubo 97 días hábiles sin mercado en la ventana (feriados, Día del Bancario o feriado bancario, en dias_sin_mercado): no tienen cotización propia, no se devuelven en 'datos' y no cuentan como días hábiles en cobertura_pct. La ventana arranca el 2020-03-20 (primer día con dato) y no el 2020-03-01 que pediste."
+    "nota": "Esta serie cotiza lunes a viernes. Faltan 1 de los 1672 días hábiles (lun-vie) de la ventana 2020-03-20 a 2026-12-31: cualquier promedio, volatilidad o conteo de días calculado sobre esta serie NO cubre esos días. Antes de 2021 los feriados nacionales cuentan como día hábil sin dato (el mercado no cotiza esos días): parte de esos faltantes son feriados y no huecos del collector. Hubo 98 días hábiles sin mercado en la ventana (feriados, Día del Bancario o feriado bancario, en dias_sin_mercado): no tienen cotización propia, no se devuelven en 'datos' y no cuentan como días hábiles en cobertura_pct. La ventana arranca el 2020-03-20 (primer día con dato) y no el 2020-03-01 que pediste."
    },
    "data_issues": [
     {
@@ -9754,7 +9785,7 @@
     }
    ],
    "warnings": [
-    "Por tamaño se listan sólo los casos más recientes de data_issues (14 de 119), warnings (20 de 213), cobertura.dias_sin_mercado (62 de 97): un rango de fechas más corto los trae todos.",
+    "Por tamaño se listan sólo los casos más recientes de data_issues (14 de 119), warnings (20 de 213), cobertura.dias_sin_mercado (62 de 98): un rango de fechas más corto los trae todos.",
     "La fila del 2022-02-12 (sábado) tiene compra y venta idénticas a las del 2022-02-11. Esta serie no cotiza fines de semana: el valor parece copiado del día hábil anterior, no una rueda real.",
     "La fila del 2022-02-13 (domingo) tiene compra y venta idénticas a las del 2022-02-11. Esta serie no cotiza fines de semana: el valor parece copiado del día hábil anterior, no una rueda real.",
     "La fila del 2022-02-19 (sábado) tiene compra y venta idénticas a las del 2022-02-18. Esta serie no cotiza fines de semana: el valor parece copiado del día hábil anterior, no una rueda real.",
